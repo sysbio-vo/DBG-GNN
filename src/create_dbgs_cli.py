@@ -36,7 +36,7 @@ def get_args():
     """Get DBG construction args from the command line using argparse.
     """
     parser = argparse.ArgumentParser()
-    parser.add_argument('-i', '--indir', type=pathlib.Path,
+    parser.add_argument('-i', '--indir', type=str,
         help='directory with samples')
     parser.add_argument('-k', '--kmer_len', type=int, default=4,
         help='k-mer length to build the de Bruijn Graph')
@@ -52,7 +52,7 @@ def get_args():
         help='normalize node features', action='store_true')
     parser.add_argument('-t', '--threads', type=int, default=4,
         help='number of threads to build graphs in parallel')
-    parser.add_argument('-o', '--outdir', type=pathlib.Path,
+    parser.add_argument('-o', '--outdir', type=str,
         help='output directory to store DBGs')
     parser.add_argument('-v', '--verbose', 
         help='verbosity level', action='count', default=0) # TODO: add different levels of logging
@@ -345,6 +345,9 @@ def main():
 
     logger.info(f'filtering out samples with already built graphs')
     sample_paths = filter_out_built_graphs(sample_paths, args.outdir)
+
+    genome_sequences = get_labeled_reads_from_dir_with_samples(args.indir)
+    ut.write_pickle(genome_sequences, 'genome_sequences.pkl')
 
     logger.info(f'building graph in parallel with {args.threads} threads')
     # TODO: use tqdm here instead of inside of functions

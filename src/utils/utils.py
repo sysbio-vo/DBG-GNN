@@ -6,6 +6,8 @@ import logging
 import pathlib
 import datetime
 import functools
+import tqdm
+import pickle
 
 import tqdm
 import networkx as nx
@@ -32,6 +34,14 @@ def save_run_params_to_json(args, outdir: str, outfile_name: str='parameters.jso
     with open(params_out, "w") as out:
         args_str = {k: to_str_if_posix_path(v) for k, v in vars(args).items()} 
         json.dump(args_str, out, indent=4)
+def read_pickle(file: str) -> dict:
+    with open(file, 'rb') as f:
+        res_dict = pickle.load(f)
+    return res_dict
+
+def write_pickle(dat_dict: dict, outfile: str):
+    with open(outfile, 'wb') as f:
+        pickle.dump(dat_dict, f)
 
 def get_verbosity_level(int_level: int) -> int:
     # reverse order based on the number of `v`s provided in command line
@@ -66,7 +76,7 @@ def get_reads_from_gzed_fq(gzed_fq_path: str) -> list[str]:
     with gzip.open(gzed_fq_path, 'r') as f:
         fastq_reads = f.readlines()
         for i in range(0, len(fastq_reads), 4):
-            reads.append(str(fastq_reads[i + 1].rstrip()))
+            reads.append(str(fastq_reads[i + 1].decode('utf-8')).rstrip())
     return reads
 
 def get_reads_from_fq_or_gzed_fq(sample_path: str) -> list[str]:
