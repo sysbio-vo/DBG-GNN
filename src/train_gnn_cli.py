@@ -65,6 +65,8 @@ def get_args():
         help='stop a fold after this many epochs without a macro-F1 improvement')
     parser.add_argument('--function_tsv', type=pathlib.Path, default=None,
         help='optional sample-level function profile. First column is the graph filename stem')
+    parser.add_argument('--readout', choices=['mean', 'max', 'sum', 'attention'], default='mean',
+        help='sample pooling. mean dilutes a rare path; sum, max, and attention keep it')
 
     parser.add_argument('-lr', '--learning_rate', type=float, default=0.01,
         help="optimizer's learning rate")
@@ -400,6 +402,7 @@ def main():
             hidden_channels=hidden,
             seed=args.seed + fold,
             func_dim=func_dim,
+            readout=args.readout,
         )
         model.to(device)
         optimizer = torch.optim.Adam(model.parameters(), lr=args.learning_rate)

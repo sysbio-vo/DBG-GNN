@@ -1,15 +1,23 @@
 import torch
 import torch.nn.functional as F
 from torch.nn import ReLU, Linear
-from torch_geometric.nn import GATConv, GCNConv, global_mean_pool
+from torch_geometric.nn import (
+    GATConv, GCNConv, GlobalAttention, global_add_pool, global_max_pool, global_mean_pool,
+)
 
 
 class GCN_MLP(torch.nn.Module):
     def __init__(self, num_features, num_classes, hidden_channels: int = 32, 
-                 mlp_hidden_channels: int = 64, seed: int = 12345, func_dim: int = 0):
+                 mlp_hidden_channels: int = 64, seed: int = 12345, func_dim: int = 0,
+                 readout: str = "mean"):
         super(GCN_MLP, self).__init__()
         torch.manual_seed(seed)
         self.func_dim = func_dim
+        self.readout = readout
+        if readout == "attention":
+            self.attention = GlobalAttention(Linear(hidden_channels, 1))
+        elif readout not in ("mean", "max", "sum"):
+            raise ValueError(f"readout must be mean, max, sum, or attention, got {readout}")
         self.conv1 = GCNConv(num_features, hidden_channels)
         self.conv2 = GCNConv(hidden_channels, hidden_channels)
         self.conv3 = GCNConv(hidden_channels, hidden_channels)
@@ -31,7 +39,16 @@ class GCN_MLP(torch.nn.Module):
         x = self.conv3(x, edge_index, edge_weight)
 
         # 2. Readout layer. This vector is the sample embedding.
-        pooled = global_mean_pool(x, batch)  # [batch_size, hidden_channels]
+        # Mean divides a rare path by the node count. Sum keeps its contribution.
+        if self.readout == "max":
+            pooled = global_max_pool(x, batch)
+        elif self.readout == "sum":
+            # A rare path stays O(1) in the sum. Mean divides it by the node count.
+            pooled = global_add_pool(x, batch)
+        elif self.readout == "attention":
+            pooled = self.attention(x, batch)
+        else:
+            pooled = global_mean_pool(x, batch)
         features = pooled
         if self.func_dim:
             if func is None:

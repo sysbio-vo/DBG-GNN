@@ -147,6 +147,116 @@ class GraphBuildTests(unittest.TestCase):
         for key, value in self._weights(source).items():
             self.assertAlmostEqual(value, self._weights(deep)[key], places=5)
 
+    def test_unitigs_collapse_a_chain_and_keep_the_fork(self):
+        from create_dbgs_cli import build_graph_max
+
+        forbidden = {"TCGT", "CGTA", "GTAA", "GTAC"}
+        sequence = list("ACGT")
+        used = {"ACGT"}
+        while len(used) < 12:
+            extended = False
+            for base in "ACGT":
+                kmer = "".join(sequence[-3:]) + base
+                if kmer not in used and kmer not in forbidden:
+                    used.add(kmer)
+                    sequence.append(base)
+                    extended = True
+                    break
+            if not extended:
+                break
+        background = "".join(sequence)
+        fork = ["TCGTAA"] * 4 + ["TCGTAC"] * 4
+        with tempfile.TemporaryDirectory() as tmp:
+            build_graph_max(
+                "CAMDA20_MetaSUB_CSD16_BBB_000", 1, [background] + fork,
+                outdir=tmp, kmer_len=4, normalization_method="source",
+                node_feature_method="rope", normalize_node_features=True,
+                compact_unitigs=True,
+            )
+            with open(Path(tmp) / "CAMDA20_MetaSUB_CSD16_BBB_000.labeled_dbg", "rb") as handle:
+                graph = pickle.load(handle)
+        self.assertEqual(graph.num_nodes, 4)
+        self.assertEqual(graph.num_edges, 2)
+        self.assertEqual(graph.x.shape[1], 34)
+        weights = [float(item) for item in graph.weight.view(-1)]
+        self.assertEqual(weights, [1.0, 1.0])
+        long_unitigs = [float(item) for item in graph.x[:, -2] if float(item) > 3]
+        self.assertEqual(len(long_unitigs), 1)
+        with tempfile.TemporaryDirectory() as tmp:
+            build_graph_max(
+                "CAMDA20_MetaSUB_CSD16_AAA_000", 0, [background, "TCGTAA"],
+                outdir=tmp, kmer_len=4, normalization_method="source",
+                node_feature_method="rope", normalize_node_features=True,
+                compact_unitigs=True,
+            )
+            with open(Path(tmp) / "CAMDA20_MetaSUB_CSD16_AAA_000.labeled_dbg", "rb") as handle:
+                path_graph = pickle.load(handle)
+        self.assertEqual(path_graph.num_nodes, 2)
+        self.assertEqual(path_graph.num_edges, 0)
+        self.assertEqual(int(path_graph.weight.numel()), 0)
+
+    def test_skip_n_links_kept_kmers_and_keeps_isolated_nodes(self):
+        from create_dbgs_cli import build_graph_max
+
+        with tempfile.TemporaryDirectory() as tmp:
+            build_graph_max(
+                "gap", 0, ["ACGTNACGT"], outdir=tmp, kmer_len=4,
+                normalization_method="source", node_feature_method="rope",
+                normalize_node_features=True, skip_N=True,
+            )
+            build_graph_max(
+                "alone", 0, ["AAAA"], outdir=tmp, kmer_len=4,
+                normalization_method="source", node_feature_method="rope",
+                skip_N=True,
+            )
+            build_graph_max(
+                "with_n", 0, ["ACGTNAC"], outdir=tmp, kmer_len=4,
+                normalization_method="source", node_feature_method="subkmer_freq",
+                skip_N=False,
+            )
+            with open(Path(tmp) / "gap.labeled_dbg", "rb") as handle:
+                gap = pickle.load(handle)
+            with open(Path(tmp) / "alone.labeled_dbg", "rb") as handle:
+                alone = pickle.load(handle)
+            with open(Path(tmp) / "with_n.labeled_dbg", "rb") as handle:
+                with_n = pickle.load(handle)
+        self.assertAlmostEqual(self._edge_weight(gap, "ACGT", "ACGT"), 1.0)
+        self.assertEqual(alone.num_nodes, 1)
+        self.assertEqual(alone.num_edges, 0)
+        self.assertEqual(alone.kmer, ["AAAA"])
+        self.assertEqual(with_n.num_nodes, 4)
+
+    def test_packed_k31_matches_distinct_kmers(self):
+        from create_dbgs_cli import build_graph_max
+
+        k = 31
+        rng = random.Random(1)
+        reads = ["".join(rng.choices("ACGT", k=80)) for _ in range(200)]
+        distinct = {
+            read[start:start + k]
+            for read in reads
+            for start in range(len(read) - k + 1)
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            build_graph_max(
+                "k31", 0, reads, outdir=tmp, kmer_len=k,
+                normalization_method="source", node_feature_method="rope",
+                normalize_node_features=True, skip_N=True,
+            )
+            with open(Path(tmp) / "k31.labeled_dbg", "rb") as handle:
+                graph = pickle.load(handle)
+        self.assertEqual(graph.num_nodes, len(distinct))
+        self.assertEqual(len(graph.kmer), graph.num_nodes)
+        self.assertEqual(graph.x.shape[1], 32)
+        totals = {}
+        weights = graph.weight.view(-1)
+        for edge in range(graph.edge_index.shape[1]):
+            src = graph.kmer[int(graph.edge_index[0, edge])]
+            self.assertEqual(len(src), k)
+            totals[src] = totals.get(src, 0.0) + float(weights[edge])
+        for total in totals.values():
+            self.assertAlmostEqual(total, 1.0, places=5)
+
 
 def _biased_reads(seed, weights, n_reads=12, length=80):
     rng = random.Random(seed)
