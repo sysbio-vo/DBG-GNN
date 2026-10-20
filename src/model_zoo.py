@@ -6,22 +6,23 @@ from torch_geometric.nn import GATConv, GCNConv, global_mean_pool
 
 class GCN_MLP(torch.nn.Module):
     def __init__(self, num_features, num_classes, hidden_channels: int = 32, 
-                 mlp_hidden_channels: int = 64, seed: int = 12345):
+                 mlp_hidden_channels: int = 64, seed: int = 12345, func_dim: int = 0):
         super(GCN_MLP, self).__init__()
         torch.manual_seed(seed)
+        self.func_dim = func_dim
         self.conv1 = GCNConv(num_features, hidden_channels)
         self.conv2 = GCNConv(hidden_channels, hidden_channels)
         self.conv3 = GCNConv(hidden_channels, hidden_channels)
 
         self.relu = ReLU()
 
-        self.lin_layer1 = Linear(hidden_channels, mlp_hidden_channels)
+        self.lin_layer1 = Linear(hidden_channels + func_dim, mlp_hidden_channels)
         self.lin_layer2 = Linear(mlp_hidden_channels, mlp_hidden_channels)
         self.lin_layer3 = Linear(mlp_hidden_channels, mlp_hidden_channels)
 
         self.lin_layer4 = Linear(mlp_hidden_channels, num_classes)
 
-    def forward(self, x, edge_index, edge_weight, batch):
+    def forward(self, x, edge_index, edge_weight, batch, func=None, return_embedding=False):
         # 1. Obtain node embeddings 
         x = self.conv1(x, edge_index, edge_weight)
         x = x.relu()
@@ -29,11 +30,16 @@ class GCN_MLP(torch.nn.Module):
         x = x.relu()
         x = self.conv3(x, edge_index, edge_weight)
 
-        # 2. Readout layer
-        x = global_mean_pool(x, batch)  # [batch_size, hidden_channels]
+        # 2. Readout layer. This vector is the sample embedding.
+        pooled = global_mean_pool(x, batch)  # [batch_size, hidden_channels]
+        features = pooled
+        if self.func_dim:
+            if func is None:
+                func = pooled.new_zeros(pooled.size(0), self.func_dim)
+            features = torch.cat([pooled, func], dim=-1)
 
         # 3. Apply a final classifier
-        x = F.dropout(x, p=0.5, training=self.training)
+        x = F.dropout(features, p=0.5, training=self.training)
         
         x = self.lin_layer1(x)
         x = self.relu(x)
@@ -42,7 +48,9 @@ class GCN_MLP(torch.nn.Module):
         x = self.lin_layer3(x)
         x = self.relu(x)
         x = self.lin_layer4(x)
-        
+
+        if return_embedding:
+            return x, pooled
         return x
 
 

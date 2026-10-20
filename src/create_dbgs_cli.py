@@ -1,12 +1,12 @@
 import os
+import re
 import json
 import pickle
 import logging
 import pathlib
 import argparse
 import functools
-import itertools
-from collections import Counter, defaultdict
+from collections import defaultdict
 from collections.abc import Iterable
 # from tqdm import tqdm # TODO: use correctly with multiprocessing
 from multiprocessing import Pool
@@ -17,15 +17,21 @@ import networkx as nx
 from torch_geometric.utils.convert import from_networkx
 
 import utils.utils as ut
-from node_embedding_methods.sub_k_mer_freq import node_feature_method_selector
+from node_embedding_methods.sub_k_mer_freq import (
+    DNA_ALPHABET,
+    DNA5_ALPHABET,
+    kmer_to_index,
+    node_feature_method_selector,
+)
 
 
 logging.basicConfig(**ut.LOGGER_CONFIGURATION)
 logger = logging.getLogger(__name__)
 
-# TODO: move constants to utils
-DNA_ALPHABET = ('A', 'T', 'G', 'C')
-DNA5_ALPHABET = ('A', 'T', 'G', 'C', 'N')
+# Mate marker must sit immediately before the fastq extension: sample_1.fastq.gz.
+# Names like sample_1_subsampled_20_percent.fastq stay single-end.
+_FASTQ_EXTS = (".fastq.gz", ".fastq", ".fq.gz", ".fq")
+_MATE_STEM = re.compile(r"^(?P<base>.+)_(?P<mate>[12])$")
 
 
 # supported sample exts
@@ -44,9 +50,11 @@ def get_args():
         help='sub k-mer length to initialize node features')
     parser.add_argument('-N', '--skip_N',
         help='skip k-mers with padding nucleotide N', action='store_true')
-    parser.add_argument('-n', '--normalization_method', choices=['sum', 'max'],
-        help='edge weight normalization method', default='max')
-    parser.add_argument('-f', '--node_feature_method', choices=['subkmer_freq', 'subkmer_freq_positional'],
+    parser.add_argument('-n', '--normalization_method', choices=['source', 'sum', 'max'],
+        help='edge weight normalization. source: each node outgoing weights sum to 1',
+        default='source')
+    parser.add_argument('-f', '--node_feature_method',
+        choices=['subkmer_freq', 'subkmer_freq_positional', 'rope'],
         help='node feature initialization method', default='subkmer_freq')
     parser.add_argument('-m', '--normalize_node_features',
         help='normalize node features', action='store_true')
@@ -70,18 +78,39 @@ def generate_kmers(sequence: str, k: int, skip_N: bool = True) -> list:
 
 
 
-def create_kmer_index(k: int, alphabet: tuple=DNA_ALPHABET) -> dict:
-    all_words = itertools.combinations_with_replacement(alphabet, k)
-    all_words = map(lambda nucleotides: ''.join(nucleotides), all_words)
+def fastq_stem(filename: str) -> str:
+    for ext in _FASTQ_EXTS:
+        if filename.endswith(ext):
+            return filename[:-len(ext)]
+    return os.path.splitext(filename)[0]
 
-    return {kmer: idx for idx, kmer in enumerate(all_words)}
+
+def paired_base(stem: str) -> str | None:
+    match = _MATE_STEM.match(stem)
+    if match is None:
+        return None
+    return match.group("base")
 
 
-# TODO urgent: finalize refactoring
-def kmer_to_index(kmer: str, kmer_index: dict) -> int:
-    """Converts a kmer (string) to an index.
-    """
-    return kmer_to_index[kmer]        
+def group_paired_samples(sample_files: list[str]) -> list[list[str]]:
+    """Pair `_1` and `_2` fastqs that share a base name into one sample."""
+    groups = {}
+    order = []
+    for path in sorted(sample_files):
+        base = paired_base(fastq_stem(os.path.basename(path)))
+        key = base if base is not None else path
+        if key not in groups:
+            groups[key] = []
+            order.append(key)
+        groups[key].append(path)
+    return [groups[key] for key in order]
+
+
+def output_stem(sample) -> str:
+    paths = sample if isinstance(sample, (list, tuple)) else [sample]
+    stem = fastq_stem(os.path.basename(paths[0]))
+    base = paired_base(stem)
+    return base if base is not None else stem
 
 
 def get_labeled_reads_from_dir_with_samples(indir: str, filesize_lim_mb: int = None) -> dict:
@@ -124,68 +153,58 @@ def get_labeled_reads_from_dir_with_samples(indir: str, filesize_lim_mb: int = N
 
     return reads_for_samples
 
-def samples_from_indir(indir: str) -> tuple[list, dict]:
-    """Get list of sample files and city label to its integer id map.
-    """
-    id_to_code, code_to_id = ut.parse_train_labels(data_path=indir, save_to_json=False) # id_to_code not used here
-    num_classes = len(code_to_id)
-    logger.info(f'{num_classes = }')
-    
-    sample_files = []
-    files_in_dir = os.listdir(indir)
-    for file in files_in_dir:
-        logger.info(f'processing file {file}')
+def samples_from_indir(indir: str, outdir: str = None) -> tuple[list, dict]:
+    """Get paired sample file lists and a sorted city label map.
 
+    City codes are sorted before numbering so a rebuild writes the same
+    `code_to_id.json`. The integer stored on an already built graph is not
+    recomputed from this map.
+    """
+    id_to_code, code_to_id = ut.parse_train_labels(
+        data_path=indir, outdir=outdir, save_to_json=outdir is not None)
+    logger.info(f'{len(code_to_id) = }')
+
+    sample_files = []
+    for file in os.listdir(indir):
+        logger.info(f'processing file {file}')
         file_ext = '.' + file.split('.', maxsplit=1)[1]
         if file_ext not in SUPPORTED_SAMPLE_EXTS:
             logger.info(f'skipping {file} because not a sample')
             continue
-
         sample_files.append(os.path.join(indir, file))
-    
-    return sample_files, code_to_id
 
-def filter_out_built_graphs(sample_paths: list[str], outdir: str):
+    return group_paired_samples(sample_files), code_to_id
 
-    # DEBUG function
-
+def filter_out_built_graphs(sample_paths: list, outdir: str):
     filtered_samples = []
     for sample in sample_paths:
-        sample_basename = os.path.basename(sample)
-        sample_no_ext = os.path.splitext(sample_basename)[0]
-        built_graph_path = sample_no_ext + '.labeled_dbg'
-        built_graph_full_path = os.path.join(outdir, built_graph_path)
-
-        print(f'{built_graph_full_path = } DEBUG')
+        built_graph_full_path = os.path.join(outdir, output_stem(sample) + '.labeled_dbg')
         if os.path.exists(built_graph_full_path):
-            print(f'{built_graph_full_path} skipping')
+            logger.info(f'skipping {built_graph_full_path}')
             continue
-        print(f'{built_graph_full_path} using')
         filtered_samples.append(sample)
-
     return filtered_samples
 
-def get_labelled_reads_from_file(sample: str, code_to_id: dict):
-    """Get reads from a fastq or gzed fastq sample and get sample location integer id.  
-    """
-    logger.info(f'processing file {sample}')
-    city_code = os.path.basename(sample).split('_')[3] # TODO: specific to CAMDA dataset
-    sample_name = os.path.splitext(os.path.basename(sample))[0]
-    logger.info(f'{sample_name = } DEBUG')
+def get_labelled_reads_from_file(sample, code_to_id: dict):
+    """Read one sample. A sample may be a single fastq or both mates."""
+    paths = list(sample) if isinstance(sample, (list, tuple)) else [sample]
+    sample_name = output_stem(paths)
+    city_code = sample_name.split('_')[3]  # CAMDA: CAMDA20_MetaSUB_CSD16_<city>_...
+    logger.info(f'{sample_name = }')
 
     int_label = int(code_to_id[city_code])
-
-    reads = ut.get_reads_from_fq_or_gzed_fq(sample)
-    logger.info(f'returning labelled reads')
-
+    reads = []
+    for path in paths:
+        logger.info(f'reading {path}')
+        reads.extend(ut.get_reads_from_fq_or_gzed_fq(path))
     return sample_name, int_label, reads
 
 
-def get_labelled_reads_and_build_graph(sample: str, code_to_id: dict, 
+def get_labelled_reads_and_build_graph(sample, code_to_id: dict, 
                                        skip_N: bool = True, outdir: str = None, 
                                        kmer_len: int = 4,
                                        subkmer_len: int = 2,
-                                       normalization_method: str = 'max',
+                                       normalization_method: str = 'source',
                                        savefile_ext: str = None,
                                        log_every_n_reads: int = 100_000,
                                        edge_weight_dtype: torch.dtype = torch.float32,
@@ -218,7 +237,7 @@ def build_graph_max(sample_name: str, city_code: int, seqs: list[str],
                     skip_N: bool = True, outdir: str = None, 
                     kmer_len: int = 4,
                     subkmer_len: int = 2,
-                    normalization_method: str = 'max',
+                    normalization_method: str = 'source',
                     savefile_ext: str = None,
                     log_every_n_reads: int = 100_000,
                     edge_weight_dtype: torch.dtype = torch.float32,
@@ -305,18 +324,29 @@ def build_graph_max(sample_name: str, city_code: int, seqs: list[str],
     G.add_nodes_from(nodes)
 
     logger.info(f'{sample_name}: normalizing transition count by {normalization_method}')
-    # TODO: normalize only by the weights aggregated from a source node, not from the whole graph
-    normalization_val = get_normalization_val(transition_counts.values(), method=normalization_method)
+    source_total = defaultdict(float)
+    normalization_val = None
+    if normalization_method == 'source':
+        for (src, _dst), count in transition_counts.items():
+            source_total[src] += count
+    elif transition_counts:
+        normalization_val = get_normalization_val(transition_counts.values(), method=normalization_method)
 
     logger.info(f'{sample_name}: adding edges with edge weights of precision {edge_weight_dtype}')
-    for key in transition_counts.keys():
-        G.add_edge(key[0], key[1], 
-                   weight=torch.as_tensor(transition_counts[key] / normalization_val, dtype=edge_weight_dtype))
+    for (src, dst), count in transition_counts.items():
+        if normalization_method == 'source':
+            total = source_total[src]
+            value = count / total if total else 0.0
+        else:
+            value = count / normalization_val
+        G.add_edge(src, dst, weight=torch.as_tensor(value, dtype=edge_weight_dtype))
 
     logger.info(f'{sample_name}: saving as torch graph')
     torch_graph = from_networkx(G)
-    torch_graph['y'] = torch.tensor([city_code])
-    torch_graph['sample_name'] = sample_name
+    # Node order matches from_networkx, which numbers G.nodes() in insertion order.
+    torch_graph.kmer = list(G.nodes())
+    torch_graph.y = torch.tensor([city_code])
+    torch_graph.sample_name = sample_name
 
     logger.info(f'{sample_name}: saving graph for sample {sample_name}')
 
@@ -341,7 +371,8 @@ def main():
     logger.setLevel(ut.get_verbosity_level(args.verbose))
 
     logger.info(f'getting samples from {args.indir}')
-    sample_paths, city_code_to_id = samples_from_indir(args.indir)
+    label_dir = None if args.outdir is None else str(args.outdir)
+    sample_paths, city_code_to_id = samples_from_indir(args.indir, outdir=label_dir)
 
     logger.info(f'filtering out samples with already built graphs')
     sample_paths = filter_out_built_graphs(sample_paths, args.outdir)

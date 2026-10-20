@@ -63,10 +63,10 @@ def get_reads_from_fq(fq_path: str) -> list[str]:
 
 def get_reads_from_gzed_fq(gzed_fq_path: str) -> list[str]:
     reads = []
-    with gzip.open(gzed_fq_path, 'r') as f:
+    with gzip.open(gzed_fq_path, 'rt') as f:
         fastq_reads = f.readlines()
         for i in range(0, len(fastq_reads), 4):
-            reads.append(str(fastq_reads[i + 1].rstrip()))
+            reads.append(fastq_reads[i + 1].rstrip())
     return reads
 
 def get_reads_from_fq_or_gzed_fq(sample_path: str) -> list[str]:
@@ -102,7 +102,7 @@ def parse_train_labels(data_path: str, outdir: str = None, save_to_json=True,
 
         unique_codes.add(city_id)
 
-    unique_codes_list = list(unique_codes)
+    unique_codes_list = sorted(unique_codes)
 
 
     id_to_code = {}
