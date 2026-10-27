@@ -53,37 +53,80 @@ def get_dbgs_from_dir(indir: str, infile_ext: str = GRAPH_EXT) -> list[object]:
             dbgs.append(dbg)
     return dbgs
 
-def get_reads_from_fq(fq_path: str) -> list[str]:
-    reads = []
-    with open(fq_path, 'r') as f:
-        fastq_reads = f.readlines()
-        for i in range(0, len(fastq_reads), 4):
-            reads.append(str(fastq_reads[i + 1].rstrip()))
-    return reads
+_READ_EXTS = (
+    ".fastq.gz", ".fq.gz", ".fasta.gz", ".fa.gz",
+    ".fastq", ".fq", ".fasta", ".fa",
+)
 
-def get_reads_from_gzed_fq(gzed_fq_path: str) -> list[str]:
-    reads = []
-    with gzip.open(gzed_fq_path, 'rt') as f:
-        fastq_reads = f.readlines()
-        for i in range(0, len(fastq_reads), 4):
-            reads.append(fastq_reads[i + 1].rstrip())
-    return reads
 
-def get_reads_from_fq_or_gzed_fq(sample_path: str) -> list[str]:
-    """Generic fastq reading function.
-    """
+def _iter_fastq_lines(handle):
+    """Yield sequence lines. The file is not read into a list first."""
+    while True:
+        header = handle.readline()
+        if not header:
+            return
+        sequence = handle.readline()
+        handle.readline()
+        handle.readline()
+        if not sequence:
+            return
+        yield sequence.rstrip("\r\n")
 
+
+def iter_reads_from_fq(fq_path: str):
+    with open(fq_path, "r") as handle:
+        yield from _iter_fastq_lines(handle)
+
+
+def iter_reads_from_gzed_fq(gzed_fq_path: str):
+    with gzip.open(gzed_fq_path, "rt") as handle:
+        yield from _iter_fastq_lines(handle)
+
+
+def iter_reads_from_fq_or_gzed_fq(sample_path: str):
     file_ext = sample_path.split(os.extsep, 1)[1]
-
-    print(f'{file_ext = }')
-
+    print(f"{file_ext = }")
     match file_ext:
-        case 'fastq':
-            return get_reads_from_fq(sample_path)
-        case 'fastq.gz':
-            return get_reads_from_gzed_fq(sample_path)
+        case "fastq":
+            yield from iter_reads_from_fq(sample_path)
+        case "fastq.gz":
+            yield from iter_reads_from_gzed_fq(sample_path)
         case _:
             raise ValueError(f"{sample_path}: sample extension is not supported")
+
+
+def get_reads_from_fq(fq_path: str) -> list[str]:
+    return list(iter_reads_from_fq(fq_path))
+
+
+def get_reads_from_gzed_fq(gzed_fq_path: str) -> list[str]:
+    return list(iter_reads_from_gzed_fq(gzed_fq_path))
+
+
+def get_reads_from_fq_or_gzed_fq(sample_path: str) -> list[str]:
+    """Generic fastq reading function."""
+    return list(iter_reads_from_fq_or_gzed_fq(sample_path))
+
+
+def sample_class_code(filename: str) -> str:
+    """Class label from a sample filename.
+
+    CAMDA names keep the fourth underscore field (`BCN` in
+    `CAMDA20_MetaSUB_CSD16_BCN_...`). A name with fewer fields, such as a
+    Kyiv library `haib17CEM5241_HMGMHCCXY_SL343499`, uses the last field.
+    A trailing mate marker `_1` or `_2` is removed first so both mates share it.
+    """
+    name = os.path.basename(filename)
+    for ext in _READ_EXTS:
+        if name.endswith(ext):
+            name = name[: -len(ext)]
+            break
+    if len(name) > 2 and name[-2] == "_" and name[-1] in "12":
+        name = name[:-2]
+    parts = name.split("_")
+    if len(parts) > 3:
+        return parts[3]
+    return parts[-1]
 
 
 def parse_train_labels(data_path: str, outdir: str = None, save_to_json=True,
@@ -97,8 +140,8 @@ def parse_train_labels(data_path: str, outdir: str = None, save_to_json=True,
         if sample_ext not in data_exts:
             continue
 
-        # Example: CAMDA20_MetaSUB_CSD16_BCN_012_1_kneaddata_subsampled_20_percent.fastq
-        city_id = list(sample_filename.split('_'))[3]
+        # CAMDA: fourth field is the city. Otherwise the library id.
+        city_id = sample_class_code(sample_filename)
 
         unique_codes.add(city_id)
 

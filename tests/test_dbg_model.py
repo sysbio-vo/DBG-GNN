@@ -99,6 +99,26 @@ class GraphBuildTests(unittest.TestCase):
         paired = [group for group in groups if len(group) == 2][0]
         self.assertEqual(output_stem(paired), "CAMDA20_MetaSUB_CSD16_NYC_005")
 
+    def test_class_code_is_city_or_library(self):
+        from utils.utils import sample_class_code
+
+        self.assertEqual(
+            sample_class_code("CAMDA20_MetaSUB_CSD16_BCN_012_1_kneaddata_subsampled_20_percent.fastq"),
+            "BCN",
+        )
+        self.assertEqual(
+            sample_class_code("CAMDA20_MetaSUB_CSD16_NYC_005_1.fastq.gz"),
+            "NYC",
+        )
+        self.assertEqual(
+            sample_class_code("haib17CEM5241_HMGMHCCXY_SL343499_1.fastq.gz"),
+            "SL343499",
+        )
+        self.assertEqual(
+            sample_class_code("haib17CEM5241_HMGMHCCXY_SL343499_2.fastq.gz"),
+            "SL343499",
+        )
+
     def _edge_weight(self, graph, src, dst):
         weight = graph.weight.view(-1)
         for edge in range(graph.edge_index.shape[1]):
@@ -194,6 +214,59 @@ class GraphBuildTests(unittest.TestCase):
         self.assertEqual(path_graph.num_nodes, 2)
         self.assertEqual(path_graph.num_edges, 0)
         self.assertEqual(int(path_graph.weight.numel()), 0)
+
+    def test_min_count_drops_a_singleton(self):
+        from create_dbgs_cli import build_graph_max
+
+        with tempfile.TemporaryDirectory() as tmp:
+            build_graph_max(
+                "rare", 0, ["AAAAA", "AAAAA", "CCCC"], outdir=tmp, kmer_len=4,
+                node_feature_method="rope", min_count=2,
+            )
+            with open(Path(tmp) / "rare.labeled_dbg", "rb") as handle:
+                graph = pickle.load(handle)
+        self.assertEqual(graph.kmer, ["AAAA"])
+        self.assertEqual(graph.num_edges, 1)
+
+    def test_branches_keep_junction_probability_on_a_shared_vocabulary(self):
+        from create_dbgs_cli import align_to_shared_vocabulary, build_graph_max
+
+        def reads(arm_counts):
+            exits = {"A": "AC", "C": "AC", "G": "AG"}
+            sequences = []
+            for arm, count in arm_counts.items():
+                for index in range(count):
+                    sequences.append("TACGT" + arm + exits[arm][index % 2])
+            return sequences
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build_graph_max(
+                "heavy_a", 0, reads({"A": 8, "C": 2, "G": 2}), outdir=tmp, kmer_len=4,
+                node_feature_method="rope", normalize_node_features=True,
+                compact_unitigs=True, branch_only=True,
+            )
+            build_graph_max(
+                "heavy_c", 1, reads({"A": 2, "C": 8, "G": 2}), outdir=tmp, kmer_len=4,
+                node_feature_method="rope", normalize_node_features=True,
+                compact_unitigs=True, branch_only=True,
+            )
+            with open(root / "heavy_a.labeled_dbg", "rb") as handle:
+                heavy_a = pickle.load(handle)
+            with open(root / "heavy_c.labeled_dbg", "rb") as handle:
+                heavy_c = pickle.load(handle)
+        self.assertEqual(heavy_a.num_nodes, 4)
+        self.assertEqual(heavy_a.num_edges, 3)
+        self.assertAlmostEqual(self._edge_weight(heavy_a, "TACGT", "ACGTA"), 8 / 12)
+        self.assertAlmostEqual(self._edge_weight(heavy_a, "TACGT", "ACGTC"), 2 / 12)
+        self.assertAlmostEqual(self._edge_weight(heavy_a, "TACGT", "ACGTG"), 2 / 12)
+        aligned = align_to_shared_vocabulary([heavy_a, heavy_c])
+        self.assertEqual(aligned[0].kmer, aligned[1].kmer)
+        self.assertEqual(len(aligned[0].kmer), 4)
+        self.assertGreater(
+            self._edge_weight(aligned[0], "TACGT", "ACGTA"),
+            self._edge_weight(aligned[1], "TACGT", "ACGTA"),
+        )
 
     def test_skip_n_links_kept_kmers_and_keeps_isolated_nodes(self):
         from create_dbgs_cli import build_graph_max
@@ -349,6 +422,219 @@ class TrainingTests(unittest.TestCase):
             with gzip.open(path, "wt") as handle:
                 handle.write("@r0\nACGTACGT\n+\nIIIIIIII\n")
             self.assertEqual(get_reads_from_gzed_fq(str(path)), ["ACGTACGT"])
+
+
+class CohortGraphTests(unittest.TestCase):
+    def test_one_graph_keeps_a_column_per_sample(self):
+        from cohort_graph import build_cohort_graph, seeded_neighborhood
+
+        reads = ["ACGTACGTACGTACGTACGT"]
+        graph = build_cohort_graph({"alpha": reads, "beta": reads}, k=4)
+        self.assertEqual(graph.abundance.shape[1], 2)
+        self.assertEqual(graph.x.shape[1], 8)
+        self.assertGreater(float(graph.abundance[:, 0].sum()), 0)
+        self.assertGreater(float(graph.abundance[:, 1].sum()), 0)
+        self.assertTrue(seeded_neighborhood(graph, graph.unitig[0][:4], hops=0))
+
+    def test_held_out_genome_is_labeled_on_the_joint_graph(self):
+        from branch_tasks import evaluate_cohort, label_unitigs, simulate_cohort
+        from cohort_graph import build_cohort_graph
+
+        samples, truth = simulate_cohort(
+            n_genomes=2, length=500, reads_per_genome=40, k=15, seed=2,
+        )
+        graph = build_cohort_graph(samples, k=truth["k"])
+        labels, owners = label_unitigs(graph.unitig, truth, graph.abundance, graph.sample_names)
+        self.assertGreater(int((labels == 0).sum()), 0)
+        self.assertGreater(int((labels == 1).sum()), 0)
+        self.assertGreater(int((labels == 2).sum()), 0)
+        scores = evaluate_cohort(graph, labels, owners, truth["held_out"])
+        self.assertGreater(scores["n_test"], 0)
+        self.assertGreaterEqual(scores["logistic_macro_f1"], 0.0)
+        self.assertGreaterEqual(scores["n_variant_seeds"], 1)
+
+
+class FlankGraphTests(unittest.TestCase):
+    def test_extension_past_the_bait_keeps_both_alleles_and_drops_decoys(self):
+        from branch_tasks import _dna, _kmers_covering, _reads, _snp
+        from flank_graph import kmer_fraction, local_unitig_graph, recruit_flanks
+
+        genome = _dna(random.Random(1), 400)
+        snp_at = 200
+        varied = _snp(genome, snp_at)
+        k = 21
+        bait = genome[snp_at - 40:snp_at]
+        ancestral_only = _kmers_covering(genome, snp_at, k) - _kmers_covering(varied, snp_at, k)
+        variant_only = _kmers_covering(varied, snp_at, k) - _kmers_covering(genome, snp_at, k)
+        self.assertTrue(ancestral_only)
+        self.assertTrue(variant_only)
+        self.assertTrue(all(kmer not in bait for kmer in variant_only))
+
+        # The bait read ends on the SNP, so the allele is only on the next read.
+        downstream_at = snp_at - k
+        down_ancestral = genome[downstream_at:downstream_at + 80]
+        down_variant = varied[downstream_at:downstream_at + 80]
+        self.assertNotIn(bait, down_ancestral)
+        self.assertNotIn(bait, down_variant)
+
+        decoy_genome = _dna(random.Random(2), 400)
+        decoys = _reads(decoy_genome, 20, 80, random.Random(3), 0.0)
+        self.assertTrue(all(bait not in seq for seq in decoys))
+
+        records = [
+            ((bait,), "locus"),
+            ((down_ancestral,), "locus"),
+            ((down_variant,), "locus"),
+        ]
+        records.extend(((seq,), "decoy") for seq in decoys)
+        # Background reads from the locus. Far-away reads must stay unrecruited
+        # except through the two tip rounds, and every kept spelling is real sequence.
+        records.extend(
+            ((seq,), "locus") for seq in _reads(genome, 30, 80, random.Random(4), 0.0)
+        )
+        records.extend(
+            ((seq,), "locus") for seq in _reads(varied, 30, 80, random.Random(5), 0.0)
+        )
+
+        recruited = recruit_flanks(records, bait, k=k, steps=2)
+        self.assertFalse(recruited.stopped)
+        self.assertEqual(sum(tag == "decoy" for tag in recruited.tags), 0)
+        self.assertTrue(any(seq == down_variant for seq in recruited.windows))
+
+        graph = local_unitig_graph(recruited.windows, k)
+        self.assertGreater(graph.n_nodes, 0)
+        self.assertEqual(kmer_fraction(ancestral_only, graph.spellings), 1.0)
+        self.assertEqual(kmer_fraction(variant_only, graph.spellings), 1.0)
+        for spelling in graph.spellings:
+            self.assertTrue(spelling in genome or spelling in varied)
+
+    def test_absent_bait_recruits_nothing(self):
+        from flank_graph import local_unitig_graph, recruit_flanks
+
+        records = [(("ACGT" * 20,), "locus"), (("TGCA" * 20,), "locus")]
+        recruited = recruit_flanks(records, "N" * 40, k=21, steps=2)
+        self.assertEqual(recruited.n_reads, 0)
+        self.assertEqual(recruited.windows, [])
+        self.assertFalse(recruited.stopped)
+        graph = local_unitig_graph(recruited.windows, 21)
+        self.assertEqual(graph.n_nodes, 0)
+        self.assertEqual(graph.n_edges, 0)
+        self.assertEqual(graph.longest, 0)
+
+    def test_mate_jump_ignores_a_middle_match(self):
+        from flank_graph import local_unitig_graph, recruit_flanks
+
+        k = 21
+        read1 = "AC" * 60
+        bait = "AC" * 20
+        read2 = ("G" * 30) + ("T" * 40) + ("G" * 30)
+        self.assertIn(bait, read1)
+        self.assertNotIn(bait, read2)
+
+        def kmers(seq):
+            return {seq[index:index + k] for index in range(len(seq) - k + 1)}
+
+        self.assertFalse(kmers(read1) & kmers(read2))
+        marker = "AAACCCGGGTTTAAACCCGGGT"
+        decoy = ("T" * 30) + marker + ("T" * 30)
+        # The decoy shares the mate's middle k-mer and neither of its end k-mers.
+        self.assertIn("T" * k, decoy)
+        self.assertNotIn(read2[:k], decoy)
+        self.assertNotIn(read2[-k:], decoy)
+
+        records = [((read1, read2), "pair"), ((decoy,), "decoy")]
+        recruited = recruit_flanks(records, bait, k=k, steps=2)
+        self.assertFalse(recruited.stopped)
+        self.assertIn(read2, recruited.windows)
+        self.assertTrue(all(marker not in seq for seq in recruited.windows))
+        graph = local_unitig_graph(recruited.windows, k)
+        self.assertTrue(any("T" * k in spelling for spelling in graph.spellings))
+        self.assertTrue(all(marker not in spelling for spelling in graph.spellings))
+
+    def test_recruitment_stops_at_the_read_cap(self):
+        from flank_graph import recruit_flanks
+
+        bait = "ACGT" * 10
+        records = [((bait + "ACGT"), "x") for _ in range(5)]
+        recruited = recruit_flanks(records, bait, k=4, steps=2, max_reads=2)
+        self.assertTrue(recruited.stopped)
+        self.assertLessEqual(recruited.n_reads, 2)
+        self.assertEqual(recruited.per_round, [2])
+
+
+class NovelFlankTests(unittest.TestCase):
+    def test_one_hop_keeps_the_allele_and_drops_the_shared_tip(self):
+        from branch_tasks import _dna
+        from flank_graph import local_unitig_graph, recruit_flanks
+        from novel_flank import (
+            cut_unitigs,
+            flank_pass,
+            held_out_alleles,
+            kmers_found_in,
+            mutate,
+            score_spellings,
+            spelling_kmers,
+        )
+
+        genome = _dna(random.Random(1), 250)
+        k = 21
+        bait = genome[20:60]
+        snp_at = 80
+        catalog = mutate(genome, [snp_at])
+        held = held_out_alleles(genome, catalog, [snp_at], k)
+        self.assertTrue(held)
+        self.assertTrue(all(kmer not in catalog for kmer in held))
+
+        # Round 0 ends on a tip. Round 1 has the true continuation and a second
+        # genome that shares that tip and then diverges, so the allele is a
+        # separate unitig from the shared branch.
+        bait_read = genome[20:140]
+        tip = bait_read[-k:]
+        true_extension = genome[140 - k:200]
+        alt = next(base for base in "ACGT" if base != genome[140])
+        body = _dna(random.Random(2), 60)
+        decoy = tip + alt + body
+        self.assertIn(bait, bait_read)
+        self.assertTrue(all(kmer in bait_read for kmer in held))
+        self.assertNotIn(bait, decoy)
+        self.assertNotIn(bait, true_extension)
+        self.assertTrue(spelling_kmers([body], k).isdisjoint(spelling_kmers([genome], k)))
+
+        recruited = recruit_flanks(
+            [((bait_read,), "locus"), ((true_extension,), "locus"), ((decoy,), "decoy")],
+            bait, k=k, steps=1,
+        )
+        self.assertFalse(recruited.stopped)
+        self.assertIn(decoy, recruited.windows)
+        spellings = local_unitig_graph(recruited.windows, k).spellings
+        self.assertGreater(len(spellings), 1)
+        blocked = kmers_found_in(spelling_kmers(spellings, k), [body], k)
+        self.assertTrue(blocked)
+        before = score_spellings(spellings, k, held, spelling_kmers([genome], k), blocked)
+        kept = cut_unitigs(spellings, k, blocked)
+        after = score_spellings(kept, k, held, spelling_kmers([genome], k), blocked)
+        self.assertEqual(after["heldout_recall"], 1.0)
+        self.assertTrue(all(body[0:k] not in spelling for spelling in kept))
+        verdict = flank_pass(recruited.n_reads, recruited.stopped, before, after)
+        self.assertTrue(verdict["bars"]["cut"])
+        self.assertGreater(verdict["other_removed"], verdict["allele_removed"])
+
+
+class BubbleTrackTests(unittest.TestCase):
+    def test_each_planted_bubble_gets_its_label_and_shallow_abstains(self):
+        from bubble_track import STRAIN, evaluate_schedule
+
+        deep = evaluate_schedule(n_per_class=1, n_samples=8, shallow=False, seed=1)
+        self.assertGreaterEqual(deep["recalls"]["strain"], 0.8)
+        self.assertGreaterEqual(deep["recalls"]["repeat"], 0.8)
+        self.assertGreaterEqual(deep["recalls"]["error"], 0.8)
+        self.assertGreater(deep["n_strain_calls"], 0)
+
+        shallow = evaluate_schedule(n_per_class=1, n_samples=8, shallow=True, seed=1)
+        self.assertEqual(shallow["n_strain_calls"], 0)
+        few = evaluate_schedule(n_per_class=1, n_samples=2, shallow=True, seed=1)
+        self.assertEqual(few["n_strain_calls"], 0)
+        self.assertEqual(shallow["recalls"][STRAIN], 0.0)
 
 
 if __name__ == "__main__":
