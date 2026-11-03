@@ -1,0 +1,271 @@
+{
+  "gate_passed": false,
+  "gate_reason": "unseen W AUPRC 0.519 vs shuffle 0.501 (\u0394 0.019, need 0.05) and vs best baseline 0.516 (\u0394 0.007, need 0.03)",
+  "retrieve": {
+    "covered": {
+      "empty_fraction": 0.00018456995201181247,
+      "mean_entropy": 0.018768654127534198,
+      "mean_set_size": 3.1777408637873754,
+      "mean_top1_weight": 0.9942260489248571,
+      "n_empty": 1,
+      "n_fragments": 5418,
+      "recall": {
+        "r@1": 0.9987080103359173,
+        "r@10": 0.9998154300479882,
+        "r@20": 0.9998154300479882,
+        "r@5": 0.9998154300479882
+      }
+    },
+    "covered_by_length": {
+      "100": {
+        "empty_fraction": 0.0,
+        "mean_entropy": 0.008083129868644689,
+        "mean_set_size": 3.2432432432432434,
+        "mean_top1_weight": 0.9965599586935974,
+        "n_empty": 0,
+        "n_fragments": 1887,
+        "recall": {
+          "r@1": 0.9989401165871754,
+          "r@10": 1.0,
+          "r@20": 1.0,
+          "r@5": 1.0
+        }
+      },
+      "200": {
+        "empty_fraction": 0.0,
+        "mean_entropy": 0.004432587136029199,
+        "mean_set_size": 4.391194968553459,
+        "mean_top1_weight": 0.9978622052829375,
+        "n_empty": 0,
+        "n_fragments": 1590,
+        "recall": {
+          "r@1": 1.0,
+          "r@10": 1.0,
+          "r@20": 1.0,
+          "r@5": 1.0
+        }
+      },
+      "50": {
+        "empty_fraction": 0.0005151983513652757,
+        "mean_entropy": 0.040911917422904016,
+        "mean_set_size": 2.1200412158681092,
+        "mean_top1_weight": 0.988975751840857,
+        "n_empty": 1,
+        "n_fragments": 1941,
+        "recall": {
+          "r@1": 0.9974240082431737,
+          "r@10": 0.9994848016486347,
+          "r@20": 0.9994848016486347,
+          "r@5": 0.9994848016486347
+        }
+      }
+    },
+    "k": 20,
+    "max_evalue": 0.001,
+    "min_qcov": 50.0,
+    "n_test_fragments": 5418,
+    "n_train": 2330,
+    "note": "Covered parent recall is catalog retrieval, not oracle IDs. Unseen parent recall is 0 if the parent was excluded from the candidate database.",
+    "seconds": 15.0,
+    "seed": 20261103,
+    "sensitivity": 7.0,
+    "temperature": 10.0,
+    "unseen": {
+      "empty_fraction": 0.7454780361757106,
+      "mean_entropy": 0.8205212362426504,
+      "mean_set_size": 1.4490586932447398,
+      "mean_top1_weight": 0.69226879923496,
+      "n_empty": 4039,
+      "n_fragments": 5418,
+      "recall": {
+        "r@1": 0.0,
+        "r@10": 0.0,
+        "r@20": 0.0,
+        "r@5": 0.0
+      }
+    },
+    "unseen_by_length": {
+      "100": {
+        "empty_fraction": 0.7456279809220986,
+        "mean_entropy": 0.9108338546439756,
+        "mean_set_size": 1.5241123476417595,
+        "mean_top1_weight": 0.670014766268198,
+        "n_empty": 1407,
+        "n_fragments": 1887,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      },
+      "200": {
+        "empty_fraction": 0.5924528301886792,
+        "mean_entropy": 0.7074488904342958,
+        "mean_set_size": 2.3251572327044023,
+        "mean_top1_weight": 0.7344057885113948,
+        "n_empty": 942,
+        "n_fragments": 1590,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      },
+      "50": {
+        "empty_fraction": 0.8706852138073158,
+        "mean_entropy": 0.9397277033788163,
+        "mean_set_size": 0.6584234930448223,
+        "mean_top1_weight": 0.6260423720354219,
+        "n_empty": 1690,
+        "n_fragments": 1941,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      }
+    },
+    "unseen_by_nearest_train_pident": {
+      "30-50": {
+        "empty_fraction": 0.0,
+        "mean_entropy": 0.9058783695991445,
+        "mean_set_size": 6.3789592760181,
+        "mean_top1_weight": 0.6638285102150714,
+        "n_empty": 0,
+        "n_fragments": 884,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      },
+      "50-70": {
+        "empty_fraction": 0.0,
+        "mean_entropy": 1.360551181373387,
+        "mean_set_size": 10.610169491525424,
+        "mean_top1_weight": 0.5438290988659091,
+        "n_empty": 0,
+        "n_fragments": 118,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      },
+      "<30": {
+        "empty_fraction": 0.0,
+        "mean_entropy": 0.446958170266119,
+        "mean_set_size": 2.525333333333333,
+        "mean_top1_weight": 0.807337890956406,
+        "n_empty": 0,
+        "n_fragments": 375,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      },
+      ">=70": {
+        "empty_fraction": 0.0,
+        "mean_entropy": 1.2739764005583953,
+        "mean_set_size": 6.5,
+        "mean_top1_weight": 0.4453641700286082,
+        "n_empty": 0,
+        "n_fragments": 2,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      },
+      "empty": {
+        "empty_fraction": 1.0,
+        "mean_entropy": 0.0,
+        "mean_set_size": 0.0,
+        "mean_top1_weight": 0.0,
+        "n_empty": 4039,
+        "n_fragments": 4039,
+        "recall": {
+          "r@1": 0.0,
+          "r@10": 0.0,
+          "r@20": 0.0,
+          "r@5": 0.0
+        }
+      }
+    }
+  },
+  "seed": 20261103,
+  "settings": {
+    "covered": {
+      "jaccard": {
+        "auprc": 0.5161602334789976,
+        "auroc": 0.5065148619940185,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 0.91
+      },
+      "n_negatives": 195601,
+      "n_positives": 195601,
+      "shuffled": {
+        "auprc": 0.5203700223302405,
+        "auroc": 0.5236628076393852,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 0.89
+      },
+      "tophit": {
+        "auprc": 0.9995782230152197,
+        "auroc": 0.9995782230152197,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 1.0
+      },
+      "weighted": {
+        "auprc": 0.9995782230152197,
+        "auroc": 0.9995773777405123,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 1.0
+      }
+    },
+    "unseen": {
+      "jaccard": {
+        "auprc": 0.5161602334789976,
+        "auroc": 0.5065148619940185,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 0.91
+      },
+      "n_negatives": 195601,
+      "n_positives": 195601,
+      "shuffled": {
+        "auprc": 0.5007256436253464,
+        "auroc": 0.5007430472522063,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 0.6
+      },
+      "tophit": {
+        "auprc": 0.5126835415815022,
+        "auroc": 0.512674304583228,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 1.0
+      },
+      "weighted": {
+        "auprc": 0.5194831002278082,
+        "auroc": 0.5182738266338159,
+        "n": 391202,
+        "n_pos": 195601,
+        "p@100": 1.0
+      }
+    }
+  }
+}

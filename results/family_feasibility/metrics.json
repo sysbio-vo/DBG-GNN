@@ -1,0 +1,2817 @@
+{
+  "prevalence": {
+    "frag_15000": {
+      "n": 32894,
+      "n_length_at_least_50": 32065,
+      "counts": {
+        "A": 26465,
+        "E": 1956,
+        "B": 676,
+        "D": 3779,
+        "C": 18
+      },
+      "fractions": {
+        "A": 0.8045540220100931,
+        "B": 0.0205508603392716,
+        "C": 0.0005472122575545692,
+        "D": 0.11488417340548428,
+        "E": 0.059463731987596524
+      },
+      "fractions_length_at_least_50": {
+        "A": 0.8253547481677842,
+        "B": 0.02108217682831748,
+        "C": 0.0005613597380321223,
+        "D": 0.11785435833463277,
+        "E": 0.035147356931233435
+      },
+      "partial": 3650,
+      "partial_fraction": 0.11096248555967654,
+      "with_neighbor": 32740,
+      "with_confident_neighbor": 30666,
+      "ambiguous_bc": 694,
+      "ambiguous_with_confident_neighbor": 663,
+      "multi_domain_A": 8579,
+      "by_contig_bin": {
+        "2000-9999": {
+          "A": 3591,
+          "E": 594,
+          "B": 99,
+          "D": 496,
+          "C": 4
+        },
+        "10000-49999": {
+          "A": 18803,
+          "B": 475,
+          "D": 2648,
+          "E": 1007,
+          "C": 10
+        },
+        "500-1999": {
+          "A": 201,
+          "E": 148,
+          "B": 4,
+          "D": 18
+        },
+        "<500": {
+          "A": 23,
+          "E": 61
+        },
+        ">=50000": {
+          "A": 3847,
+          "D": 617,
+          "E": 146,
+          "B": 98,
+          "C": 4
+        }
+      }
+    },
+    "frag_2000": {
+      "n": 43839,
+      "n_length_at_least_50": 41048,
+      "counts": {
+        "E": 11555,
+        "A": 28620,
+        "B": 642,
+        "D": 3008,
+        "C": 14
+      },
+      "fractions": {
+        "A": 0.6528433586532539,
+        "B": 0.014644494628070897,
+        "C": 0.0003193503501448482,
+        "D": 0.06861470380255025,
+        "E": 0.2635780925659801
+      },
+      "fractions_length_at_least_50": {
+        "A": 0.6972325082829858,
+        "B": 0.01564022607678815,
+        "C": 0.00034106412005457026,
+        "D": 0.07328006236601052,
+        "E": 0.21350613915416097
+      },
+      "partial": 23907,
+      "partial_fraction": 0.5453363443509204,
+      "with_neighbor": 37806,
+      "with_confident_neighbor": 30440,
+      "ambiguous_bc": 656,
+      "ambiguous_with_confident_neighbor": 503,
+      "multi_domain_A": 7287,
+      "by_contig_bin": {
+        "<500": {
+          "E": 2823,
+          "A": 1015,
+          "B": 29,
+          "D": 14
+        },
+        "500-1999": {
+          "A": 7208,
+          "E": 4384,
+          "D": 491,
+          "B": 135,
+          "C": 1
+        },
+        "2000-9999": {
+          "A": 19232,
+          "E": 4247,
+          "B": 437,
+          "D": 2343,
+          "C": 11
+        },
+        "10000-49999": {
+          "E": 101,
+          "A": 1165,
+          "B": 41,
+          "D": 160,
+          "C": 2
+        }
+      }
+    },
+    "kyiv": {
+      "n": 222393,
+      "n_length_at_least_50": 154985,
+      "counts": {
+        "A": 20288,
+        "D": 2846,
+        "B": 515,
+        "E": 198739,
+        "C": 5
+      },
+      "fractions": {
+        "A": 0.09122589290130535,
+        "B": 0.002315720368896503,
+        "C": 2.248272202812139e-05,
+        "D": 0.012797165378406694,
+        "E": 0.8936387386293634
+      },
+      "fractions_length_at_least_50": {
+        "A": 0.1309029906119947,
+        "B": 0.0033229022163435173,
+        "C": 3.226118656644192e-05,
+        "D": 0.01836306739361874,
+        "E": 0.8473787785914766
+      },
+      "partial": 216473,
+      "partial_fraction": 0.9733804571187042,
+      "with_neighbor": 23747,
+      "with_confident_neighbor": 5343,
+      "ambiguous_bc": 520,
+      "ambiguous_with_confident_neighbor": 55,
+      "multi_domain_A": 1036,
+      "by_contig_bin": {
+        "2000-9999": {
+          "A": 668,
+          "D": 199,
+          "B": 22,
+          "E": 224
+        },
+        "500-1999": {
+          "A": 7280,
+          "D": 1509,
+          "B": 206,
+          "E": 8301,
+          "C": 1
+        },
+        "<500": {
+          "E": 190214,
+          "A": 12340,
+          "B": 287,
+          "D": 1138,
+          "C": 4
+        }
+      }
+    },
+    "refseq": {
+      "n": 30562,
+      "n_length_at_least_50": 29973,
+      "counts": {
+        "E": 589,
+        "A": 25759,
+        "D": 3513,
+        "B": 684,
+        "C": 17
+      },
+      "fractions": {
+        "A": 0.8428440547084615,
+        "B": 0.022380734245141025,
+        "C": 0.0005562463189581834,
+        "D": 0.11494666579412342,
+        "E": 0.019272298933315883
+      },
+      "fractions_length_at_least_50": {
+        "A": 0.8594067994528409,
+        "B": 0.022820538484636173,
+        "C": 0.0005671771260801388,
+        "D": 0.1172054849364428,
+        "E": 0.0
+      },
+      "partial": 0,
+      "partial_fraction": 0.0,
+      "with_neighbor": 30562,
+      "with_confident_neighbor": 29520,
+      "ambiguous_bc": 701,
+      "ambiguous_with_confident_neighbor": 682,
+      "multi_domain_A": 8677,
+      "by_contig_bin": {
+        ">=50000": {
+          "E": 588,
+          "A": 25714,
+          "D": 3482,
+          "B": 681,
+          "C": 17
+        },
+        "10000-49999": {
+          "D": 31,
+          "A": 45,
+          "B": 3,
+          "E": 1
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "cov0.3_ratio0.8": {
+      "refseq": {
+        "E": 589,
+        "A": 25301,
+        "D": 3279,
+        "B": 1356,
+        "C": 37
+      },
+      "kyiv": {
+        "A": 32527,
+        "D": 2447,
+        "B": 1373,
+        "E": 186022,
+        "C": 24
+      },
+      "frag_2000": {
+        "E": 9027,
+        "A": 30618,
+        "B": 1363,
+        "D": 2790,
+        "C": 41
+      }
+    },
+    "cov0.3_ratio0.9": {
+      "refseq": {
+        "E": 589,
+        "A": 25965,
+        "D": 3279,
+        "B": 712,
+        "C": 17
+      },
+      "kyiv": {
+        "A": 33187,
+        "D": 2447,
+        "B": 725,
+        "E": 186022,
+        "C": 12
+      },
+      "frag_2000": {
+        "E": 9027,
+        "A": 31289,
+        "B": 716,
+        "D": 2790,
+        "C": 17
+      }
+    },
+    "cov0.3_ratio0.95": {
+      "refseq": {
+        "E": 589,
+        "A": 26341,
+        "D": 3279,
+        "B": 345,
+        "C": 8
+      },
+      "kyiv": {
+        "A": 33522,
+        "D": 2447,
+        "B": 395,
+        "E": 186022,
+        "C": 7
+      },
+      "frag_2000": {
+        "E": 9027,
+        "A": 31684,
+        "B": 329,
+        "D": 2790,
+        "C": 9
+      }
+    },
+    "cov0.5_ratio0.8": {
+      "refseq": {
+        "E": 589,
+        "A": 25142,
+        "D": 3513,
+        "B": 1282,
+        "C": 36
+      },
+      "kyiv": {
+        "A": 19857,
+        "D": 2846,
+        "B": 940,
+        "E": 198739,
+        "C": 11
+      },
+      "frag_2000": {
+        "E": 11555,
+        "A": 28031,
+        "B": 1213,
+        "D": 3008,
+        "C": 32
+      }
+    },
+    "cov0.5_ratio0.95": {
+      "refseq": {
+        "E": 589,
+        "A": 26113,
+        "D": 3513,
+        "B": 339,
+        "C": 8
+      },
+      "kyiv": {
+        "A": 20525,
+        "D": 2846,
+        "B": 281,
+        "E": 198739,
+        "C": 2
+      },
+      "frag_2000": {
+        "E": 11555,
+        "A": 28961,
+        "B": 307,
+        "D": 3008,
+        "C": 8
+      }
+    },
+    "cov0.7_ratio0.8": {
+      "refseq": {
+        "E": 589,
+        "A": 24710,
+        "D": 4086,
+        "B": 1142,
+        "C": 35
+      },
+      "kyiv": {
+        "A": 11739,
+        "D": 3215,
+        "B": 679,
+        "E": 206756,
+        "C": 4
+      },
+      "frag_2000": {
+        "E": 14224,
+        "A": 25129,
+        "D": 3425,
+        "B": 1033,
+        "C": 28
+      }
+    },
+    "cov0.7_ratio0.9": {
+      "refseq": {
+        "E": 589,
+        "A": 25258,
+        "D": 4086,
+        "B": 613,
+        "C": 16
+      },
+      "kyiv": {
+        "A": 12046,
+        "D": 3215,
+        "B": 375,
+        "E": 206756,
+        "C": 1
+      },
+      "frag_2000": {
+        "E": 14224,
+        "A": 25620,
+        "D": 3425,
+        "B": 556,
+        "C": 14
+      }
+    },
+    "cov0.7_ratio0.95": {
+      "refseq": {
+        "E": 589,
+        "A": 25573,
+        "D": 4086,
+        "B": 306,
+        "C": 8
+      },
+      "kyiv": {
+        "A": 12211,
+        "D": 3215,
+        "B": 211,
+        "E": 206756
+      },
+      "frag_2000": {
+        "E": 14224,
+        "A": 25915,
+        "D": 3425,
+        "B": 267,
+        "C": 8
+      }
+    },
+    "nc_competitors": {
+      "refseq": {
+        "E": 589,
+        "A": 25766,
+        "D": 3506,
+        "B": 684,
+        "C": 17
+      },
+      "kyiv": {
+        "A": 20304,
+        "D": 2846,
+        "B": 515,
+        "E": 198723,
+        "C": 5
+      },
+      "frag_2000": {
+        "E": 11549,
+        "A": 28629,
+        "B": 642,
+        "D": 3005,
+        "C": 14
+      }
+    }
+  },
+  "gold_status_counts": {
+    "domain": 43719,
+    "multi_domain": 17055,
+    "single_family_gene": 1911,
+    "naturally_ambiguous": 1606,
+    "no_gold": 8701
+  },
+  "n_predictions": 27257,
+  "pooled": {
+    "all_gold": {
+      "sequence": {
+        "accuracy": 0.7089554976703232,
+        "macro_f1": 0.8396736410723858,
+        "n": 27257,
+        "n_families": 5683,
+        "prediction_rate": 0.7187878343177899,
+        "clan_accuracy": 0.7151190519866456
+      },
+      "neighbor": {
+        "accuracy": 0.7089921854936346,
+        "macro_f1": 0.8396786527143821,
+        "n": 27257,
+        "n_families": 5683,
+        "prediction_rate": 0.7187878343177899,
+        "clan_accuracy": 0.7151557398099571
+      },
+      "prior": {
+        "accuracy": 0.7088821220237004,
+        "macro_f1": 0.8392855294931083,
+        "n": 27257,
+        "n_families": 5683,
+        "prediction_rate": 0.7187878343177899,
+        "clan_accuracy": 0.7151190519866456
+      },
+      "homolog": {
+        "accuracy": 0.43365007154125546,
+        "macro_f1": 0.22941359270899417,
+        "n": 27257,
+        "n_families": 5683,
+        "prediction_rate": 0.487617859632388,
+        "clan_accuracy": 0.44494992112117987
+      },
+      "logistic": {
+        "accuracy": 0.7089921854936346,
+        "macro_f1": 0.8395057172042205,
+        "n": 27257,
+        "n_families": 5683,
+        "prediction_rate": 0.7187878343177899,
+        "clan_accuracy": 0.7151557398099571
+      },
+      "gnn": {
+        "accuracy": 0.7089188098470117,
+        "macro_f1": 0.8397280620861473,
+        "n": 27257,
+        "n_families": 5683,
+        "prediction_rate": 0.7187878343177899,
+        "clan_accuracy": 0.7151557398099571
+      }
+    },
+    "observed_A": {
+      "sequence": {
+        "accuracy": 0.987261472348698,
+        "macro_f1": 0.9907408371771342,
+        "n": 19547,
+        "n_families": 5364,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9951910779147696
+      },
+      "neighbor": {
+        "accuracy": 0.987261472348698,
+        "macro_f1": 0.9907408371771342,
+        "n": 19547,
+        "n_families": 5364,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9951910779147696
+      },
+      "prior": {
+        "accuracy": 0.9870568373663478,
+        "macro_f1": 0.9903099092915113,
+        "n": 19547,
+        "n_families": 5364,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9950887604235944
+      },
+      "homolog": {
+        "accuracy": 0.48227349465391106,
+        "macro_f1": 0.25269049262503696,
+        "n": 19547,
+        "n_families": 5364,
+        "prediction_rate": 0.5417199570266537,
+        "clan_accuracy": 0.4947050698316877
+      },
+      "logistic": {
+        "accuracy": 0.987261472348698,
+        "macro_f1": 0.9905587842224015,
+        "n": 19547,
+        "n_families": 5364,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9951910779147696
+      },
+      "gnn": {
+        "accuracy": 0.987261472348698,
+        "macro_f1": 0.9907860318532014,
+        "n": 19547,
+        "n_families": 5364,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9951910779147696
+      }
+    },
+    "observed_B": {
+      "sequence": {
+        "accuracy": 0.6046511627906976,
+        "macro_f1": 0.6140350877192983,
+        "n": 43,
+        "n_families": 38,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9069767441860465
+      },
+      "neighbor": {
+        "accuracy": 0.6046511627906976,
+        "macro_f1": 0.6140350877192983,
+        "n": 43,
+        "n_families": 38,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9069767441860465
+      },
+      "prior": {
+        "accuracy": 0.6046511627906976,
+        "macro_f1": 0.6052631578947368,
+        "n": 43,
+        "n_families": 38,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9069767441860465
+      },
+      "homolog": {
+        "accuracy": 0.32558139534883723,
+        "macro_f1": 0.2807017543859649,
+        "n": 43,
+        "n_families": 38,
+        "prediction_rate": 0.3953488372093023,
+        "clan_accuracy": 0.3488372093023256
+      },
+      "logistic": {
+        "accuracy": 0.6046511627906976,
+        "macro_f1": 0.6140350877192983,
+        "n": 43,
+        "n_families": 38,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9069767441860465
+      },
+      "gnn": {
+        "accuracy": 0.5581395348837209,
+        "macro_f1": 0.587719298245614,
+        "n": 43,
+        "n_families": 38,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9069767441860465
+      }
+    },
+    "observed_C": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.5
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 0.5,
+        "clan_accuracy": 0.5
+      },
+      "logistic": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.5
+      },
+      "gnn": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.5
+      }
+    },
+    "observed_BC": {
+      "sequence": {
+        "accuracy": 0.5777777777777777,
+        "macro_f1": 0.5982905982905983,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8666666666666667
+      },
+      "neighbor": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6153846153846154,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8888888888888888
+      },
+      "prior": {
+        "accuracy": 0.6222222222222222,
+        "macro_f1": 0.6153846153846154,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9111111111111111
+      },
+      "homolog": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.2905982905982906,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 0.4,
+        "clan_accuracy": 0.35555555555555557
+      },
+      "logistic": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6153846153846154,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8888888888888888
+      },
+      "gnn": {
+        "accuracy": 0.5555555555555556,
+        "macro_f1": 0.5897435897435898,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8888888888888888
+      }
+    },
+    "observed_BC_with_neighbor": {
+      "sequence": {
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.6842105263157895,
+        "n": 21,
+        "n_families": 19,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8571428571428571
+      },
+      "neighbor": {
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.7192982456140351,
+        "n": 21,
+        "n_families": 19,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9047619047619048
+      },
+      "prior": {
+        "accuracy": 0.7619047619047619,
+        "macro_f1": 0.7368421052631579,
+        "n": 21,
+        "n_families": 19,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9523809523809523
+      },
+      "homolog": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.29824561403508776,
+        "n": 21,
+        "n_families": 19,
+        "prediction_rate": 0.38095238095238093,
+        "clan_accuracy": 0.3333333333333333
+      },
+      "logistic": {
+        "accuracy": 0.7142857142857143,
+        "macro_f1": 0.7192982456140351,
+        "n": 21,
+        "n_families": 19,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9047619047619048
+      },
+      "gnn": {
+        "accuracy": 0.6190476190476191,
+        "macro_f1": 0.6666666666666666,
+        "n": 21,
+        "n_families": 19,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9047619047619048
+      }
+    },
+    "observed_D": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 30,
+        "n_families": 30,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 30,
+        "n_families": 30,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 30,
+        "n_families": 30,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.16666666666666666,
+        "macro_f1": 0.16666666666666666,
+        "n": 30,
+        "n_families": 30,
+        "prediction_rate": 0.23333333333333334,
+        "clan_accuracy": 0.16666666666666666
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 30,
+        "n_families": 30,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 30,
+        "n_families": 30,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "observed_E": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 7635,
+        "n_families": 2473,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 7635,
+        "n_families": 2473,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 7635,
+        "n_families": 2473,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.3108055009823183,
+        "macro_f1": 0.22084460242728998,
+        "n": 7635,
+        "n_families": 2473,
+        "prediction_rate": 0.35062213490504257,
+        "clan_accuracy": 0.3191879502292076
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 7635,
+        "n_families": 2473,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 7635,
+        "n_families": 2473,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "partial_BC": {
+      "sequence": {
+        "accuracy": 0.5777777777777777,
+        "macro_f1": 0.5982905982905983,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8666666666666667
+      },
+      "neighbor": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6153846153846154,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8888888888888888
+      },
+      "prior": {
+        "accuracy": 0.6222222222222222,
+        "macro_f1": 0.6153846153846154,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9111111111111111
+      },
+      "homolog": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.2905982905982906,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 0.4,
+        "clan_accuracy": 0.35555555555555557
+      },
+      "logistic": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6153846153846154,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8888888888888888
+      },
+      "gnn": {
+        "accuracy": 0.5555555555555556,
+        "macro_f1": 0.5897435897435898,
+        "n": 45,
+        "n_families": 39,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8888888888888888
+      }
+    },
+    "complete_BC": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "held_out_family": {
+      "sequence": {
+        "accuracy": 0.7407901316886147,
+        "macro_f1": 0.8560876083592446,
+        "n": 5999,
+        "n_families": 3315,
+        "prediction_rate": 0.7479579929988331,
+        "clan_accuracy": 0.7442907151191865
+      },
+      "neighbor": {
+        "accuracy": 0.7407901316886147,
+        "macro_f1": 0.8560876083592446,
+        "n": 5999,
+        "n_families": 3315,
+        "prediction_rate": 0.7479579929988331,
+        "clan_accuracy": 0.7442907151191865
+      },
+      "prior": {
+        "accuracy": 0.740456742790465,
+        "macro_f1": 0.8554842901088675,
+        "n": 5999,
+        "n_families": 3315,
+        "prediction_rate": 0.7479579929988331,
+        "clan_accuracy": 0.7439573262210368
+      },
+      "homolog": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 5999,
+        "n_families": 3315,
+        "prediction_rate": 0.06467744624104017,
+        "clan_accuracy": 0.009334889148191364
+      },
+      "logistic": {
+        "accuracy": 0.7406234372395399,
+        "macro_f1": 0.855785949234056,
+        "n": 5999,
+        "n_families": 3315,
+        "prediction_rate": 0.7479579929988331,
+        "clan_accuracy": 0.7441240206701116
+      },
+      "gnn": {
+        "accuracy": 0.7407901316886147,
+        "macro_f1": 0.8560876083592446,
+        "n": 5999,
+        "n_families": 3315,
+        "prediction_rate": 0.7479579929988331,
+        "clan_accuracy": 0.7442907151191865
+      }
+    },
+    "no_confident_neighbor": {
+      "sequence": {
+        "accuracy": 0.5518662142510906,
+        "macro_f1": 0.6743625978768634,
+        "n": 8252,
+        "n_families": 2945,
+        "prediction_rate": 0.5667716917111003,
+        "clan_accuracy": 0.5616820164808531
+      },
+      "neighbor": {
+        "accuracy": 0.5518662142510906,
+        "macro_f1": 0.6743625978768634,
+        "n": 8252,
+        "n_families": 2945,
+        "prediction_rate": 0.5667716917111003,
+        "clan_accuracy": 0.5616820164808531
+      },
+      "prior": {
+        "accuracy": 0.5515026660203587,
+        "macro_f1": 0.6736166926375238,
+        "n": 8252,
+        "n_families": 2945,
+        "prediction_rate": 0.5667716917111003,
+        "clan_accuracy": 0.5614396509936985
+      },
+      "homolog": {
+        "accuracy": 0.37518177411536596,
+        "macro_f1": 0.28092380997339794,
+        "n": 8252,
+        "n_families": 2945,
+        "prediction_rate": 0.4501938923897237,
+        "clan_accuracy": 0.38984488608822104
+      },
+      "logistic": {
+        "accuracy": 0.5519873969946679,
+        "macro_f1": 0.6743984855663014,
+        "n": 8252,
+        "n_families": 2945,
+        "prediction_rate": 0.5667716917111003,
+        "clan_accuracy": 0.5618031992244304
+      },
+      "gnn": {
+        "accuracy": 0.5517450315075133,
+        "macro_f1": 0.6742267744473218,
+        "n": 8252,
+        "n_families": 2945,
+        "prediction_rate": 0.5667716917111003,
+        "clan_accuracy": 0.5615608337372758
+      }
+    },
+    "low_contig": {
+      "sequence": {
+        "accuracy": 0.5322907083716651,
+        "macro_f1": 0.6763440178122285,
+        "n": 10870,
+        "n_families": 3427,
+        "prediction_rate": 0.545998160073597,
+        "clan_accuracy": 0.5410303587856485
+      },
+      "neighbor": {
+        "accuracy": 0.5322907083716651,
+        "macro_f1": 0.6763440178122285,
+        "n": 10870,
+        "n_families": 3427,
+        "prediction_rate": 0.545998160073597,
+        "clan_accuracy": 0.5410303587856485
+      },
+      "prior": {
+        "accuracy": 0.5321987120515179,
+        "macro_f1": 0.6759645918344281,
+        "n": 10870,
+        "n_families": 3427,
+        "prediction_rate": 0.545998160073597,
+        "clan_accuracy": 0.5409383624655014
+      },
+      "homolog": {
+        "accuracy": 0.39006439742410304,
+        "macro_f1": 0.2868445244955241,
+        "n": 10870,
+        "n_families": 3427,
+        "prediction_rate": 0.46347746090156394,
+        "clan_accuracy": 0.4026678932842686
+      },
+      "logistic": {
+        "accuracy": 0.5321987120515179,
+        "macro_f1": 0.6760035840022879,
+        "n": 10870,
+        "n_families": 3427,
+        "prediction_rate": 0.545998160073597,
+        "clan_accuracy": 0.5409383624655014
+      },
+      "gnn": {
+        "accuracy": 0.5321067157313707,
+        "macro_f1": 0.6765257187388789,
+        "n": 10870,
+        "n_families": 3427,
+        "prediction_rate": 0.545998160073597,
+        "clan_accuracy": 0.5410303587856485
+      }
+    },
+    "high_contig": {
+      "sequence": {
+        "accuracy": 0.9272727272727272,
+        "macro_f1": 0.9301389912086833,
+        "n": 825,
+        "n_families": 617,
+        "prediction_rate": 0.9284848484848485,
+        "clan_accuracy": 0.9272727272727272
+      },
+      "neighbor": {
+        "accuracy": 0.9272727272727272,
+        "macro_f1": 0.9301389912086833,
+        "n": 825,
+        "n_families": 617,
+        "prediction_rate": 0.9284848484848485,
+        "clan_accuracy": 0.9272727272727272
+      },
+      "prior": {
+        "accuracy": 0.926060606060606,
+        "macro_f1": 0.9279779971514168,
+        "n": 825,
+        "n_families": 617,
+        "prediction_rate": 0.9284848484848485,
+        "clan_accuracy": 0.9272727272727272
+      },
+      "homolog": {
+        "accuracy": 0.48727272727272725,
+        "macro_f1": 0.43964343598055106,
+        "n": 825,
+        "n_families": 617,
+        "prediction_rate": 0.5175757575757576,
+        "clan_accuracy": 0.49454545454545457
+      },
+      "logistic": {
+        "accuracy": 0.9272727272727272,
+        "macro_f1": 0.9301389912086833,
+        "n": 825,
+        "n_families": 617,
+        "prediction_rate": 0.9284848484848485,
+        "clan_accuracy": 0.9272727272727272
+      },
+      "gnn": {
+        "accuracy": 0.9272727272727272,
+        "macro_f1": 0.9301389912086833,
+        "n": 825,
+        "n_families": 617,
+        "prediction_rate": 0.9284848484848485,
+        "clan_accuracy": 0.9272727272727272
+      }
+    }
+  },
+  "per_genome_accuracy_bc": [
+    {
+      "genome_id": "GCF_000005845.2",
+      "n": 4,
+      "sequence": 0.75,
+      "neighbor": 1.0,
+      "logistic": 0.75,
+      "gnn": 0.5
+    },
+    {
+      "genome_id": "GCF_000006765.1",
+      "n": 2,
+      "sequence": 1.0,
+      "neighbor": 1.0,
+      "logistic": 1.0,
+      "gnn": 1.0
+    },
+    {
+      "genome_id": "GCF_000008525.1",
+      "n": 0,
+      "sequence": 0.0,
+      "neighbor": 0.0,
+      "logistic": 0.0,
+      "gnn": 0.0
+    },
+    {
+      "genome_id": "GCF_000009045.1",
+      "n": 4,
+      "sequence": 0.25,
+      "neighbor": 0.25,
+      "logistic": 0.5,
+      "gnn": 0.5
+    },
+    {
+      "genome_id": "GCF_000009725.1",
+      "n": 0,
+      "sequence": 0.0,
+      "neighbor": 0.0,
+      "logistic": 0.0,
+      "gnn": 0.0
+    },
+    {
+      "genome_id": "GCF_000011065.1",
+      "n": 7,
+      "sequence": 0.7142857142857143,
+      "neighbor": 0.7142857142857143,
+      "logistic": 0.7142857142857143,
+      "gnn": 0.7142857142857143
+    },
+    {
+      "genome_id": "GCF_000013425.1",
+      "n": 2,
+      "sequence": 1.0,
+      "neighbor": 1.0,
+      "logistic": 1.0,
+      "gnn": 0.5
+    },
+    {
+      "genome_id": "GCF_000195955.2",
+      "n": 2,
+      "sequence": 0.5,
+      "neighbor": 0.5,
+      "logistic": 0.5,
+      "gnn": 0.5
+    }
+  ],
+  "frag_15000": {
+    "all_gold": {
+      "sequence": {
+        "accuracy": 0.9421433625428618,
+        "macro_f1": 0.9601868672218729,
+        "n": 18373,
+        "n_families": 4795,
+        "prediction_rate": 0.9438850487127851,
+        "clan_accuracy": 0.9432319163990639
+      },
+      "neighbor": {
+        "accuracy": 0.9420889348500517,
+        "macro_f1": 0.9601818291056861,
+        "n": 18373,
+        "n_families": 4795,
+        "prediction_rate": 0.9438850487127851,
+        "clan_accuracy": 0.9432319163990639
+      },
+      "prior": {
+        "accuracy": 0.942197790235672,
+        "macro_f1": 0.9600219960169933,
+        "n": 18373,
+        "n_families": 4795,
+        "prediction_rate": 0.9438850487127851,
+        "clan_accuracy": 0.9432319163990639
+      },
+      "homolog": {
+        "accuracy": 0.49278833070266154,
+        "macro_f1": 0.2586942177106083,
+        "n": 18373,
+        "n_families": 4795,
+        "prediction_rate": 0.521362869427965,
+        "clan_accuracy": 0.5011157677026071
+      },
+      "logistic": {
+        "accuracy": 0.9420889348500517,
+        "macro_f1": 0.9599661511982371,
+        "n": 18373,
+        "n_families": 4795,
+        "prediction_rate": 0.9438850487127851,
+        "clan_accuracy": 0.9431774887062537
+      },
+      "gnn": {
+        "accuracy": 0.9421433625428618,
+        "macro_f1": 0.9601868672218729,
+        "n": 18373,
+        "n_families": 4795,
+        "prediction_rate": 0.9438850487127851,
+        "clan_accuracy": 0.9432319163990639
+      }
+    },
+    "observed_A": {
+      "sequence": {
+        "accuracy": 0.9982690976228941,
+        "macro_f1": 0.9976439312031997,
+        "n": 17332,
+        "n_families": 4700,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9993653357950611
+      },
+      "neighbor": {
+        "accuracy": 0.9982690976228941,
+        "macro_f1": 0.9976439312031997,
+        "n": 17332,
+        "n_families": 4700,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9993653357950611
+      },
+      "prior": {
+        "accuracy": 0.9982114008769906,
+        "macro_f1": 0.9974187538982352,
+        "n": 17332,
+        "n_families": 4700,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9993076390491576
+      },
+      "homolog": {
+        "accuracy": 0.5042118624509577,
+        "macro_f1": 0.2639865721039302,
+        "n": 17332,
+        "n_families": 4700,
+        "prediction_rate": 0.5328871451650127,
+        "clan_accuracy": 0.5126932840987768
+      },
+      "logistic": {
+        "accuracy": 0.9982114008769906,
+        "macro_f1": 0.9974187538982352,
+        "n": 17332,
+        "n_families": 4700,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9993076390491576
+      },
+      "gnn": {
+        "accuracy": 0.9982690976228941,
+        "macro_f1": 0.9976439312031997,
+        "n": 17332,
+        "n_families": 4700,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9993653357950611
+      }
+    },
+    "observed_B": {
+      "sequence": {
+        "accuracy": 0.875,
+        "macro_f1": 0.8571428571428571,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "neighbor": {
+        "accuracy": 0.75,
+        "macro_f1": 0.8095238095238095,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 0.125,
+        "macro_f1": 0.14285714285714285,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 0.25,
+        "clan_accuracy": 0.25
+      },
+      "logistic": {
+        "accuracy": 0.875,
+        "macro_f1": 0.8571428571428571,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "gnn": {
+        "accuracy": 0.875,
+        "macro_f1": 0.8571428571428571,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      }
+    },
+    "observed_C": {
+      "sequence": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.5
+      },
+      "neighbor": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.5
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "logistic": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.5
+      },
+      "gnn": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.5
+      }
+    },
+    "observed_BC": {
+      "sequence": {
+        "accuracy": 0.8,
+        "macro_f1": 0.8333333333333334,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      },
+      "neighbor": {
+        "accuracy": 0.7,
+        "macro_f1": 0.7916666666666666,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 0.3,
+        "macro_f1": 0.25,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 0.4,
+        "clan_accuracy": 0.4
+      },
+      "logistic": {
+        "accuracy": 0.8,
+        "macro_f1": 0.8333333333333334,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      },
+      "gnn": {
+        "accuracy": 0.8,
+        "macro_f1": 0.8333333333333334,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      }
+    },
+    "observed_BC_with_neighbor": {
+      "sequence": {
+        "accuracy": 0.8,
+        "macro_f1": 0.8333333333333334,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      },
+      "neighbor": {
+        "accuracy": 0.7,
+        "macro_f1": 0.7916666666666666,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 0.3,
+        "macro_f1": 0.25,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 0.4,
+        "clan_accuracy": 0.4
+      },
+      "logistic": {
+        "accuracy": 0.8,
+        "macro_f1": 0.8333333333333334,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      },
+      "gnn": {
+        "accuracy": 0.8,
+        "macro_f1": 0.8333333333333334,
+        "n": 10,
+        "n_families": 8,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9
+      }
+    },
+    "observed_D": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 22,
+        "n_families": 22,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 22,
+        "n_families": 22,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 22,
+        "n_families": 22,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.09090909090909091,
+        "macro_f1": 0.09090909090909091,
+        "n": 22,
+        "n_families": 22,
+        "prediction_rate": 0.09090909090909091,
+        "clan_accuracy": 0.09090909090909091
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 22,
+        "n_families": 22,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 22,
+        "n_families": 22,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "observed_E": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1009,
+        "n_families": 670,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1009,
+        "n_families": 670,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1009,
+        "n_families": 670,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.3072348860257681,
+        "macro_f1": 0.27511683541508347,
+        "n": 1009,
+        "n_families": 670,
+        "prediction_rate": 0.333994053518335,
+        "clan_accuracy": 0.3121902874132805
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1009,
+        "n_families": 670,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1009,
+        "n_families": 670,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "partial_BC": {
+      "sequence": {
+        "accuracy": 0.75,
+        "macro_f1": 0.8095238095238095,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.875
+      },
+      "neighbor": {
+        "accuracy": 0.75,
+        "macro_f1": 0.8095238095238095,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.875
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 0.375,
+        "macro_f1": 0.2857142857142857,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 0.5,
+        "clan_accuracy": 0.5
+      },
+      "logistic": {
+        "accuracy": 0.75,
+        "macro_f1": 0.8095238095238095,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.875
+      },
+      "gnn": {
+        "accuracy": 0.75,
+        "macro_f1": 0.8095238095238095,
+        "n": 8,
+        "n_families": 7,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.875
+      }
+    },
+    "complete_BC": {
+      "sequence": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "neighbor": {
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "logistic": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "gnn": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 2,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      }
+    },
+    "held_out_family": {
+      "sequence": {
+        "accuracy": 0.9401061410159212,
+        "macro_f1": 0.9658128429841739,
+        "n": 3957,
+        "n_families": 2704,
+        "prediction_rate": 0.9423805913570887,
+        "clan_accuracy": 0.9406115744250695
+      },
+      "neighbor": {
+        "accuracy": 0.9401061410159212,
+        "macro_f1": 0.9658128429841739,
+        "n": 3957,
+        "n_families": 2704,
+        "prediction_rate": 0.9423805913570887,
+        "clan_accuracy": 0.9406115744250695
+      },
+      "prior": {
+        "accuracy": 0.939853424311347,
+        "macro_f1": 0.9654430204989668,
+        "n": 3957,
+        "n_families": 2704,
+        "prediction_rate": 0.9423805913570887,
+        "clan_accuracy": 0.9403588577204953
+      },
+      "homolog": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 3957,
+        "n_families": 2704,
+        "prediction_rate": 0.02148091988880465,
+        "clan_accuracy": 0.004043467273186757
+      },
+      "logistic": {
+        "accuracy": 0.939853424311347,
+        "macro_f1": 0.9654430204989668,
+        "n": 3957,
+        "n_families": 2704,
+        "prediction_rate": 0.9423805913570887,
+        "clan_accuracy": 0.9403588577204953
+      },
+      "gnn": {
+        "accuracy": 0.9401061410159212,
+        "macro_f1": 0.9658128429841739,
+        "n": 3957,
+        "n_families": 2704,
+        "prediction_rate": 0.9423805913570887,
+        "clan_accuracy": 0.9406115744250695
+      }
+    },
+    "no_confident_neighbor": {
+      "sequence": {
+        "accuracy": 0.7786333012512031,
+        "macro_f1": 0.8124215072198598,
+        "n": 1039,
+        "n_families": 738,
+        "prediction_rate": 0.7834456207892204,
+        "clan_accuracy": 0.782483156881617
+      },
+      "neighbor": {
+        "accuracy": 0.7786333012512031,
+        "macro_f1": 0.8124215072198598,
+        "n": 1039,
+        "n_families": 738,
+        "prediction_rate": 0.7834456207892204,
+        "clan_accuracy": 0.782483156881617
+      },
+      "prior": {
+        "accuracy": 0.7776708373435997,
+        "macro_f1": 0.8106148224863459,
+        "n": 1039,
+        "n_families": 738,
+        "prediction_rate": 0.7834456207892204,
+        "clan_accuracy": 0.7815206929740135
+      },
+      "homolog": {
+        "accuracy": 0.34456207892204044,
+        "macro_f1": 0.3198159488809895,
+        "n": 1039,
+        "n_families": 738,
+        "prediction_rate": 0.3849855630413859,
+        "clan_accuracy": 0.35803657362848895
+      },
+      "logistic": {
+        "accuracy": 0.7776708373435997,
+        "macro_f1": 0.8106148224863459,
+        "n": 1039,
+        "n_families": 738,
+        "prediction_rate": 0.7834456207892204,
+        "clan_accuracy": 0.7815206929740135
+      },
+      "gnn": {
+        "accuracy": 0.7786333012512031,
+        "macro_f1": 0.8124215072198598,
+        "n": 1039,
+        "n_families": 738,
+        "prediction_rate": 0.7834456207892204,
+        "clan_accuracy": 0.782483156881617
+      }
+    },
+    "low_contig": {
+      "sequence": {
+        "accuracy": 0.5359477124183006,
+        "macro_f1": 0.562015503875969,
+        "n": 306,
+        "n_families": 258,
+        "prediction_rate": 0.5392156862745098,
+        "clan_accuracy": 0.5392156862745098
+      },
+      "neighbor": {
+        "accuracy": 0.5359477124183006,
+        "macro_f1": 0.562015503875969,
+        "n": 306,
+        "n_families": 258,
+        "prediction_rate": 0.5392156862745098,
+        "clan_accuracy": 0.5392156862745098
+      },
+      "prior": {
+        "accuracy": 0.5359477124183006,
+        "macro_f1": 0.562015503875969,
+        "n": 306,
+        "n_families": 258,
+        "prediction_rate": 0.5392156862745098,
+        "clan_accuracy": 0.5392156862745098
+      },
+      "homolog": {
+        "accuracy": 0.39869281045751637,
+        "macro_f1": 0.38979328165374677,
+        "n": 306,
+        "n_families": 258,
+        "prediction_rate": 0.4542483660130719,
+        "clan_accuracy": 0.4150326797385621
+      },
+      "logistic": {
+        "accuracy": 0.5359477124183006,
+        "macro_f1": 0.562015503875969,
+        "n": 306,
+        "n_families": 258,
+        "prediction_rate": 0.5392156862745098,
+        "clan_accuracy": 0.5392156862745098
+      },
+      "gnn": {
+        "accuracy": 0.5359477124183006,
+        "macro_f1": 0.562015503875969,
+        "n": 306,
+        "n_families": 258,
+        "prediction_rate": 0.5392156862745098,
+        "clan_accuracy": 0.5392156862745098
+      }
+    },
+    "high_contig": {
+      "sequence": {
+        "accuracy": 0.9652877463134543,
+        "macro_f1": 0.9717906909585351,
+        "n": 15326,
+        "n_families": 4314,
+        "prediction_rate": 0.9664622210622471,
+        "clan_accuracy": 0.966005480882161
+      },
+      "neighbor": {
+        "accuracy": 0.9652224977162991,
+        "macro_f1": 0.9717845780569015,
+        "n": 15326,
+        "n_families": 4314,
+        "prediction_rate": 0.9664622210622471,
+        "clan_accuracy": 0.966005480882161
+      },
+      "prior": {
+        "accuracy": 0.9652224977162991,
+        "macro_f1": 0.9715378144886907,
+        "n": 15326,
+        "n_families": 4314,
+        "prediction_rate": 0.9664622210622471,
+        "clan_accuracy": 0.9659402322850059
+      },
+      "homolog": {
+        "accuracy": 0.5016312149288791,
+        "macro_f1": 0.28103795379030483,
+        "n": 15326,
+        "n_families": 4314,
+        "prediction_rate": 0.5289051285397364,
+        "clan_accuracy": 0.5103092783505154
+      },
+      "logistic": {
+        "accuracy": 0.9652224977162991,
+        "macro_f1": 0.9715378144886907,
+        "n": 15326,
+        "n_families": 4314,
+        "prediction_rate": 0.9664622210622471,
+        "clan_accuracy": 0.9659402322850059
+      },
+      "gnn": {
+        "accuracy": 0.9652877463134543,
+        "macro_f1": 0.9717906909585351,
+        "n": 15326,
+        "n_families": 4314,
+        "prediction_rate": 0.9664622210622471,
+        "clan_accuracy": 0.966005480882161
+      }
+    }
+  },
+  "bacillota_holdout": {
+    "all_gold": {
+      "sequence": {
+        "accuracy": 0.7362903225806452,
+        "macro_f1": 0.8461123941303362,
+        "n": 6200,
+        "n_families": 2250,
+        "prediction_rate": 0.75,
+        "clan_accuracy": 0.7445161290322581
+      },
+      "neighbor": {
+        "accuracy": 0.7362903225806452,
+        "macro_f1": 0.8461123941303362,
+        "n": 6200,
+        "n_families": 2250,
+        "prediction_rate": 0.75,
+        "clan_accuracy": 0.7445161290322581
+      },
+      "prior": {
+        "accuracy": 0.7364516129032258,
+        "macro_f1": 0.8460476500713892,
+        "n": 6200,
+        "n_families": 2250,
+        "prediction_rate": 0.75,
+        "clan_accuracy": 0.7445161290322581
+      },
+      "homolog": {
+        "accuracy": 0.5077419354838709,
+        "macro_f1": 0.3886906576548557,
+        "n": 6200,
+        "n_families": 2250,
+        "prediction_rate": 0.5661290322580645,
+        "clan_accuracy": 0.5201612903225806
+      },
+      "logistic": {
+        "accuracy": 0.7364516129032258,
+        "macro_f1": 0.8461540473777865,
+        "n": 6200,
+        "n_families": 2250,
+        "prediction_rate": 0.75,
+        "clan_accuracy": 0.7446774193548387
+      },
+      "gnn": {
+        "accuracy": 0.7362903225806452,
+        "macro_f1": 0.8461123941303362,
+        "n": 6200,
+        "n_families": 2250,
+        "prediction_rate": 0.75,
+        "clan_accuracy": 0.7445161290322581
+      }
+    },
+    "observed_A": {
+      "sequence": {
+        "accuracy": 0.9829741379310345,
+        "macro_f1": 0.9849376250585701,
+        "n": 4640,
+        "n_families": 2118,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9933189655172414
+      },
+      "neighbor": {
+        "accuracy": 0.9829741379310345,
+        "macro_f1": 0.9849376250585701,
+        "n": 4640,
+        "n_families": 2118,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9933189655172414
+      },
+      "prior": {
+        "accuracy": 0.9827586206896551,
+        "macro_f1": 0.9843081003497252,
+        "n": 4640,
+        "n_families": 2118,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.993103448275862
+      },
+      "homolog": {
+        "accuracy": 0.5467672413793103,
+        "macro_f1": 0.4188233708098567,
+        "n": 4640,
+        "n_families": 2118,
+        "prediction_rate": 0.6086206896551725,
+        "clan_accuracy": 0.559051724137931
+      },
+      "logistic": {
+        "accuracy": 0.9829741379310345,
+        "macro_f1": 0.9849376250585701,
+        "n": 4640,
+        "n_families": 2118,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9933189655172414
+      },
+      "gnn": {
+        "accuracy": 0.9829741379310345,
+        "macro_f1": 0.9849376250585701,
+        "n": 4640,
+        "n_families": 2118,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.9933189655172414
+      }
+    },
+    "observed_B": {
+      "sequence": {
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.4444444444444444,
+        "n": 9,
+        "n_families": 9,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7777777777777778
+      },
+      "neighbor": {
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.4444444444444444,
+        "n": 9,
+        "n_families": 9,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7777777777777778
+      },
+      "prior": {
+        "accuracy": 0.5555555555555556,
+        "macro_f1": 0.5555555555555556,
+        "n": 9,
+        "n_families": 9,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7777777777777778
+      },
+      "homolog": {
+        "accuracy": 0.5555555555555556,
+        "macro_f1": 0.5555555555555556,
+        "n": 9,
+        "n_families": 9,
+        "prediction_rate": 0.6666666666666666,
+        "clan_accuracy": 0.5555555555555556
+      },
+      "logistic": {
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.4444444444444444,
+        "n": 9,
+        "n_families": 9,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7777777777777778
+      },
+      "gnn": {
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.4444444444444444,
+        "n": 9,
+        "n_families": 9,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7777777777777778
+      }
+    },
+    "observed_C": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 1,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "homolog": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 1,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "logistic": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 1,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 1.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1,
+        "n_families": 1,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "observed_BC": {
+      "sequence": {
+        "accuracy": 0.4,
+        "macro_f1": 0.4,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7
+      },
+      "neighbor": {
+        "accuracy": 0.4,
+        "macro_f1": 0.4,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7
+      },
+      "prior": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8
+      },
+      "homolog": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 0.7,
+        "clan_accuracy": 0.6
+      },
+      "logistic": {
+        "accuracy": 0.5,
+        "macro_f1": 0.5,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8
+      },
+      "gnn": {
+        "accuracy": 0.4,
+        "macro_f1": 0.4,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7
+      }
+    },
+    "observed_BC_with_neighbor": {
+      "sequence": {
+        "accuracy": 0.5,
+        "macro_f1": 0.5,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.6666666666666666
+      },
+      "neighbor": {
+        "accuracy": 0.5,
+        "macro_f1": 0.5,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.6666666666666666
+      },
+      "prior": {
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8333333333333334
+      },
+      "homolog": {
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 0.8333333333333334,
+        "clan_accuracy": 0.6666666666666666
+      },
+      "logistic": {
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.6666666666666666,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8333333333333334
+      },
+      "gnn": {
+        "accuracy": 0.5,
+        "macro_f1": 0.5,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.6666666666666666
+      }
+    },
+    "observed_D": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.3333333333333333,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 0.5,
+        "clan_accuracy": 0.3333333333333333
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 6,
+        "n_families": 6,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "observed_E": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1544,
+        "n_families": 807,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1544,
+        "n_families": 807,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1544,
+        "n_families": 807,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.3905440414507772,
+        "macro_f1": 0.3292052739499801,
+        "n": 1544,
+        "n_families": 807,
+        "prediction_rate": 0.4378238341968912,
+        "clan_accuracy": 0.40349740932642486
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1544,
+        "n_families": 807,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 1544,
+        "n_families": 807,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "partial_BC": {
+      "sequence": {
+        "accuracy": 0.4,
+        "macro_f1": 0.4,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7
+      },
+      "neighbor": {
+        "accuracy": 0.4,
+        "macro_f1": 0.4,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7
+      },
+      "prior": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8
+      },
+      "homolog": {
+        "accuracy": 0.6,
+        "macro_f1": 0.6,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 0.7,
+        "clan_accuracy": 0.6
+      },
+      "logistic": {
+        "accuracy": 0.5,
+        "macro_f1": 0.5,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.8
+      },
+      "gnn": {
+        "accuracy": 0.4,
+        "macro_f1": 0.4,
+        "n": 10,
+        "n_families": 10,
+        "prediction_rate": 1.0,
+        "clan_accuracy": 0.7
+      }
+    },
+    "complete_BC": {
+      "sequence": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "neighbor": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "prior": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "homolog": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "logistic": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      },
+      "gnn": {
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "n": 0,
+        "n_families": 0,
+        "prediction_rate": 0.0,
+        "clan_accuracy": 0.0
+      }
+    },
+    "held_out_family": {
+      "sequence": {
+        "accuracy": 0.7987730061349694,
+        "macro_f1": 0.8740025223432564,
+        "n": 1630,
+        "n_families": 978,
+        "prediction_rate": 0.8079754601226994,
+        "clan_accuracy": 0.803680981595092
+      },
+      "neighbor": {
+        "accuracy": 0.7987730061349694,
+        "macro_f1": 0.8740025223432564,
+        "n": 1630,
+        "n_families": 978,
+        "prediction_rate": 0.8079754601226994,
+        "clan_accuracy": 0.803680981595092
+      },
+      "prior": {
+        "accuracy": 0.7987730061349694,
+        "macro_f1": 0.8740025223432564,
+        "n": 1630,
+        "n_families": 978,
+        "prediction_rate": 0.8079754601226994,
+        "clan_accuracy": 0.803680981595092
+      },
+      "homolog": {
+        "accuracy": 0.12024539877300613,
+        "macro_f1": 0.07979716829410081,
+        "n": 1630,
+        "n_families": 978,
+        "prediction_rate": 0.18650306748466258,
+        "clan_accuracy": 0.13067484662576687
+      },
+      "logistic": {
+        "accuracy": 0.7987730061349694,
+        "macro_f1": 0.8740025223432564,
+        "n": 1630,
+        "n_families": 978,
+        "prediction_rate": 0.8079754601226994,
+        "clan_accuracy": 0.803680981595092
+      },
+      "gnn": {
+        "accuracy": 0.7987730061349694,
+        "macro_f1": 0.8740025223432564,
+        "n": 1630,
+        "n_families": 978,
+        "prediction_rate": 0.8079754601226994,
+        "clan_accuracy": 0.803680981595092
+      }
+    },
+    "no_confident_neighbor": {
+      "sequence": {
+        "accuracy": 0.5567136725935009,
+        "macro_f1": 0.6581533779519714,
+        "n": 1631,
+        "n_families": 920,
+        "prediction_rate": 0.5800122624156959,
+        "clan_accuracy": 0.5714285714285714
+      },
+      "neighbor": {
+        "accuracy": 0.5567136725935009,
+        "macro_f1": 0.6581533779519714,
+        "n": 1631,
+        "n_families": 920,
+        "prediction_rate": 0.5800122624156959,
+        "clan_accuracy": 0.5714285714285714
+      },
+      "prior": {
+        "accuracy": 0.5567136725935009,
+        "macro_f1": 0.6581533779519714,
+        "n": 1631,
+        "n_families": 920,
+        "prediction_rate": 0.5800122624156959,
+        "clan_accuracy": 0.5708154506437768
+      },
+      "homolog": {
+        "accuracy": 0.45861434702636417,
+        "macro_f1": 0.4020875560080029,
+        "n": 1631,
+        "n_families": 920,
+        "prediction_rate": 0.5450643776824035,
+        "clan_accuracy": 0.4751686082158185
+      },
+      "logistic": {
+        "accuracy": 0.5567136725935009,
+        "macro_f1": 0.6581533779519714,
+        "n": 1631,
+        "n_families": 920,
+        "prediction_rate": 0.5800122624156959,
+        "clan_accuracy": 0.5714285714285714
+      },
+      "gnn": {
+        "accuracy": 0.5567136725935009,
+        "macro_f1": 0.6581533779519714,
+        "n": 1631,
+        "n_families": 920,
+        "prediction_rate": 0.5800122624156959,
+        "clan_accuracy": 0.5714285714285714
+      }
+    },
+    "low_contig": {
+      "sequence": {
+        "accuracy": 0.5509581881533101,
+        "macro_f1": 0.6582769870042842,
+        "n": 2296,
+        "n_families": 1183,
+        "prediction_rate": 0.5744773519163763,
+        "clan_accuracy": 0.5657665505226481
+      },
+      "neighbor": {
+        "accuracy": 0.5509581881533101,
+        "macro_f1": 0.6582769870042842,
+        "n": 2296,
+        "n_families": 1183,
+        "prediction_rate": 0.5744773519163763,
+        "clan_accuracy": 0.5657665505226481
+      },
+      "prior": {
+        "accuracy": 0.5513937282229965,
+        "macro_f1": 0.6585587565168229,
+        "n": 2296,
+        "n_families": 1183,
+        "prediction_rate": 0.5744773519163763,
+        "clan_accuracy": 0.5653310104529616
+      },
+      "homolog": {
+        "accuracy": 0.47909407665505227,
+        "macro_f1": 0.4196801201777507,
+        "n": 2296,
+        "n_families": 1183,
+        "prediction_rate": 0.5666376306620209,
+        "clan_accuracy": 0.4943379790940767
+      },
+      "logistic": {
+        "accuracy": 0.5509581881533101,
+        "macro_f1": 0.6582769870042842,
+        "n": 2296,
+        "n_families": 1183,
+        "prediction_rate": 0.5744773519163763,
+        "clan_accuracy": 0.5657665505226481
+      },
+      "gnn": {
+        "accuracy": 0.5509581881533101,
+        "macro_f1": 0.6582769870042842,
+        "n": 2296,
+        "n_families": 1183,
+        "prediction_rate": 0.5744773519163763,
+        "clan_accuracy": 0.5657665505226481
+      }
+    },
+    "high_contig": {
+      "sequence": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.9423076923076923,
+        "n": 176,
+        "n_families": 156,
+        "prediction_rate": 0.9375,
+        "clan_accuracy": 0.9375
+      },
+      "neighbor": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.9423076923076923,
+        "n": 176,
+        "n_families": 156,
+        "prediction_rate": 0.9375,
+        "clan_accuracy": 0.9375
+      },
+      "prior": {
+        "accuracy": 0.9318181818181818,
+        "macro_f1": 0.9358974358974359,
+        "n": 176,
+        "n_families": 156,
+        "prediction_rate": 0.9375,
+        "clan_accuracy": 0.9375
+      },
+      "homolog": {
+        "accuracy": 0.4659090909090909,
+        "macro_f1": 0.45363247863247863,
+        "n": 176,
+        "n_families": 156,
+        "prediction_rate": 0.4772727272727273,
+        "clan_accuracy": 0.4715909090909091
+      },
+      "logistic": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.9423076923076923,
+        "n": 176,
+        "n_families": 156,
+        "prediction_rate": 0.9375,
+        "clan_accuracy": 0.9375
+      },
+      "gnn": {
+        "accuracy": 0.9375,
+        "macro_f1": 0.9423076923076923,
+        "n": 176,
+        "n_families": 156,
+        "prediction_rate": 0.9375,
+        "clan_accuracy": 0.9375
+      }
+    }
+  },
+  "context_counts": {
+    "both_right": 14,
+    "rescued": 1,
+    "both_wrong": 6,
+    "prior_agrees_with_wrong_hit": 2,
+    "n": 21
+  },
+  "open_neighbor_on_D": {
+    "n": 21,
+    "top1": 0.0,
+    "top5": 0.14285714285714285
+  },
+  "examples": {
+    "rescued": [
+      {
+        "gene_id": "frag_2000|GCF_000005845.2|m2000_NC_000913.3_682|5",
+        "genome_id": "GCF_000005845.2",
+        "gold": "PF01546",
+        "sequence": "PF07687",
+        "neighbor": "PF01546",
+        "prior": "PF01546",
+        "homolog": null,
+        "logistic": "PF07687",
+        "gnn": "PF07687",
+        "n_confident_neighbors": 1,
+        "partial": true,
+        "length_aa": 209
+      }
+    ],
+    "misled": [],
+    "both_wrong": [
+      {
+        "gene_id": "frag_2000|GCF_000005845.2|m2000_NC_000913.3_2043|0",
+        "genome_id": "GCF_000005845.2",
+        "gold": "PF00696",
+        "sequence": "PF22468",
+        "neighbor": "PF22468",
+        "prior": "PF01842",
+        "homolog": "PF00696",
+        "logistic": "PF22468",
+        "gnn": "PF22468",
+        "n_confident_neighbors": 0,
+        "partial": true,
+        "length_aa": 154
+      },
+      {
+        "gene_id": "frag_2000|GCF_000006765.1|m2000_NC_002516.2_2184|1",
+        "genome_id": "GCF_000006765.1",
+        "gold": "PF12679",
+        "sequence": "PF13346",
+        "neighbor": "PF13346",
+        "prior": "PF13346",
+        "homolog": null,
+        "logistic": "PF13346",
+        "gnn": "PF13346",
+        "n_confident_neighbors": 0,
+        "partial": true,
+        "length_aa": 223
+      },
+      {
+        "gene_id": "frag_2000|GCF_000009045.1|m2000_NC_000964.3_682|0",
+        "genome_id": "GCF_000009045.1",
+        "gold": "PF13426",
+        "sequence": "PF13188",
+        "neighbor": "PF13188",
+        "prior": "PF13426",
+        "homolog": null,
+        "logistic": "PF13188",
+        "gnn": "PF13188",
+        "n_confident_neighbors": 0,
+        "partial": true,
+        "length_aa": 99
+      },
+      {
+        "gene_id": "frag_2000|GCF_000009045.1|m2000_NC_000964.3_831|1",
+        "genome_id": "GCF_000009045.1",
+        "gold": "PF02163",
+        "sequence": "PF17820",
+        "neighbor": "PF17820",
+        "prior": "PF13180",
+        "homolog": "PF02163",
+        "logistic": "PF17820",
+        "gnn": "PF17820",
+        "n_confident_neighbors": 1,
+        "partial": true,
+        "length_aa": 271
+      }
+    ],
+    "no_context": [
+      {
+        "gene_id": "frag_2000|GCF_000005845.2|m2000_NC_000913.3_89|0",
+        "genome_id": "GCF_000005845.2",
+        "gold": "PF02163",
+        "sequence": "PF17820",
+        "neighbor": "PF17820",
+        "prior": "PF17820",
+        "homolog": "PF02163",
+        "logistic": "PF17820",
+        "gnn": "PF17820",
+        "n_confident_neighbors": 0,
+        "partial": true,
+        "length_aa": 227
+      },
+      {
+        "gene_id": "frag_2000|GCF_000005845.2|m2000_NC_000913.3_1239|0",
+        "genome_id": "GCF_000005845.2",
+        "gold": "PF13247",
+        "sequence": "PF00037",
+        "neighbor": "PF00037",
+        "prior": "PF00037",
+        "homolog": "PF13247",
+        "logistic": "PF00037",
+        "gnn": "PF12797",
+        "n_confident_neighbors": 0,
+        "partial": true,
+        "length_aa": 112
+      },
+      {
+        "gene_id": "frag_2000|GCF_000005845.2|m2000_NC_000913.3_1878|0",
+        "genome_id": "GCF_000005845.2",
+        "gold": "PF00702",
+        "sequence": "PF13419",
+        "neighbor": "PF13419",
+        "prior": "PF00702",
+        "homolog": null,
+        "logistic": "PF13419",
+        "gnn": "PF13419",
+        "n_confident_neighbors": 0,
+        "partial": true,
+        "length_aa": 99
+      },
+      {
+        "gene_id": "frag_2000|GCF_000005845.2|m2000_NC_000913.3_1884|0",
+        "genome_id": "GCF_000005845.2",
+        "gold": "PF00132",
+        "sequence": "PF00132",
+        "neighbor": "PF00132",
+        "prior": "PF00132",
+        "homolog": "PF12804",
+        "logistic": "PF00132",
+        "gnn": "PF00132",
+        "n_confident_neighbors": 0,
+        "partial": true,
+        "length_aa": 67
+      }
+    ]
+  },
+  "dbg": {
+    "high_coverage": {
+      "n_reads": 318,
+      "n_unitigs": 1,
+      "n_edges": 0,
+      "left_unitigs": 1,
+      "right_unitigs": 1,
+      "connected": true
+    },
+    "low_coverage": {
+      "n_reads": 64,
+      "n_unitigs": 64,
+      "n_edges": 0,
+      "left_unitigs": 32,
+      "right_unitigs": 32,
+      "connected": false
+    },
+    "note": "Error-free tiles of one real window. Not a metagenome-wide graph."
+  },
+  "homologs_loaded": 73161,
+  "decision": {
+    "label": "CONDITIONAL GO",
+    "reason": "The ambiguous subset is too small to judge whether context helps. The next experiment is the same benchmark on more held-out genomes, not a new architecture.",
+    "ambiguous_fraction": 0.02338771561071631,
+    "context_gain": 0.04761904761904767,
+    "ambiguous_n": 21,
+    "gnn_gain": -0.09523809523809523,
+    "gnn_genome_fraction": 0.0
+  },
+  "mean_genome_bc": {
+    "sequence": {
+      "mean_accuracy": 0.7142857142857143,
+      "std_accuracy": 0.0,
+      "n_genomes": 1
+    },
+    "neighbor": {
+      "mean_accuracy": 0.7142857142857143,
+      "std_accuracy": 0.0,
+      "n_genomes": 1
+    },
+    "logistic": {
+      "mean_accuracy": 0.7142857142857143,
+      "std_accuracy": 0.0,
+      "n_genomes": 1
+    },
+    "gnn": {
+      "mean_accuracy": 0.7142857142857143,
+      "std_accuracy": 0.0,
+      "n_genomes": 1
+    }
+  }
+}

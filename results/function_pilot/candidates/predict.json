@@ -1,0 +1,6 @@
+{
+  "decision": "NO-GO",
+  "gate_passed": false,
+  "go": null,
+  "reason": "poor candidate retrieval: unseen W AUPRC 0.519 vs shuffle 0.501 (\u0394 0.019, need 0.05) and vs best baseline 0.516 (\u0394 0.007, need 0.03). Do not train a GNN. Do not run GO prediction as a success claim."
+}

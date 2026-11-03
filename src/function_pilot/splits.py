@@ -118,6 +118,8 @@ def search_sequences(
     tmp: Path,
     mmseqs: Path,
     threads: int = 4,
+    max_seqs: int | None = None,
+    sensitivity: float | None = None,
 ) -> None:
     if tmp.exists():
         shutil.rmtree(tmp)
@@ -135,4 +137,8 @@ def search_sequences(
         "--format-output",
         "query,target,pident,qcov,evalue,bits",
     ]
+    if max_seqs is not None:
+        command.extend(["--max-seqs", str(max_seqs)])
+    if sensitivity is not None:
+        command.extend(["-s", str(sensitivity)])
     subprocess.run(command, check=True, capture_output=True, text=True)

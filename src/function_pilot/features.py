@@ -49,6 +49,28 @@ def neighbor_term_scores(
     return [value / weight_sum for value in totals]
 
 
+def mixed_neighbor_scores(
+    candidates: list[tuple[tuple[str, float], ...]],
+    adjacency: dict[str, list[tuple[str, int]]],
+    train_labels: dict[str, set[str]],
+    terms: list[str],
+) -> list[list[float]]:
+    """sum_p q(p) neighbor_term_scores(p). Empty candidate lists stay zeros."""
+    rows = []
+    cache: dict[str, list[float]] = {}
+    n_terms = len(terms)
+    for choice in candidates:
+        mixed = [0.0] * n_terms
+        for node, weight in choice:
+            if node not in cache:
+                cache[node] = neighbor_term_scores(node, adjacency, train_labels, terms)
+            scores = cache[node]
+            for index, value in enumerate(scores):
+                mixed[index] += weight * value
+        rows.append(mixed)
+    return rows
+
+
 def has_train_neighbour(
     node: str,
     adjacency: dict[str, list[tuple[str, int]]],

@@ -1,0 +1,155 @@
+{
+  "decision": "NO-GO",
+  "fasta": "/scratch2/sysbio/dbg_gnn/flank_graph/zymo_even/refs/ZymoBIOMICS.STD.refseq.v2/Genomes/Escherichia_coli_complete_genome.fasta",
+  "k": 31,
+  "n_samples": 8,
+  "n_strains": 3,
+  "reason": "Coverage cosine already ranks same-strain accessory-to-core pairs at AUPRC 0.971 (\u2265 0.70). Simple co-abundance solves the task. Do not learn compatibility edges.",
+  "seconds": 440.9980628050034,
+  "test_covary": {
+    "classes": {
+      "accessory": 2957,
+      "ambiguous": 106177,
+      "core": 219,
+      "decoy": 443,
+      "shared": 35906
+    },
+    "features": {
+      "composition": {
+        "auprc": 0.34563493024159214,
+        "auroc": 0.5160043522602817,
+        "n": 647583,
+        "n_neg": 432152,
+        "n_pos": 215431
+      },
+      "coverage": {
+        "auprc": 0.33045326821967635,
+        "auroc": 0.4936872124569172,
+        "n": 647583,
+        "n_neg": 432152,
+        "n_pos": 215431
+      },
+      "pe": {
+        "auprc": 0.33266932578526615,
+        "auroc": 0.5,
+        "n": 647583,
+        "n_neg": 432152,
+        "n_pos": 215431
+      },
+      "topology": {
+        "auprc": 0.33266932578526615,
+        "auroc": 0.5,
+        "n": 647583,
+        "n_neg": 432152,
+        "n_pos": 215431
+      }
+    },
+    "n_reads": 253126,
+    "n_unitigs": 145702
+  },
+  "test_independent": {
+    "classes": {
+      "accessory": 993,
+      "ambiguous": 37455,
+      "core": 80,
+      "decoy": 461,
+      "shared": 14277
+    },
+    "features": {
+      "composition": {
+        "auprc": 0.3288352003068999,
+        "auroc": 0.4880688433302296,
+        "n": 79440,
+        "n_neg": 53182,
+        "n_pos": 26258
+      },
+      "coverage": {
+        "auprc": 0.971383864429993,
+        "auroc": 0.9832818005793243,
+        "n": 79440,
+        "n_neg": 53182,
+        "n_pos": 26258
+      },
+      "pe": {
+        "auprc": 0.3305387713997986,
+        "auroc": 0.5,
+        "n": 79440,
+        "n_neg": 53182,
+        "n_pos": 26258
+      },
+      "topology": {
+        "auprc": 0.3305387713997986,
+        "auroc": 0.5,
+        "n": 79440,
+        "n_neg": 53182,
+        "n_pos": 26258
+      }
+    },
+    "models": {
+      "gbt": {
+        "auprc": 0.9858417052718021,
+        "auroc": 0.9922415592638125,
+        "n": 79440,
+        "n_neg": 53182,
+        "n_pos": 26258
+      },
+      "logistic": {
+        "auprc": 0.9844568726749433,
+        "auroc": 0.9910099492102044,
+        "n": 79440,
+        "n_neg": 53182,
+        "n_pos": 26258
+      }
+    },
+    "n_reads": 78842,
+    "n_unitigs": 53266,
+    "shuffle_coverage": {
+      "auprc": 0.3309048531436742,
+      "auroc": 0.5011259158378695,
+      "n": 79440,
+      "n_neg": 53182,
+      "n_pos": 26258
+    }
+  },
+  "train": {
+    "classes": {
+      "accessory": 975,
+      "ambiguous": 37755,
+      "core": 91,
+      "decoy": 443,
+      "shared": 14334
+    },
+    "features": {
+      "composition": {
+        "auprc": 0.34745387729958477,
+        "auroc": 0.4788871663625827,
+        "n": 88725,
+        "n_neg": 57200,
+        "n_pos": 31525
+      },
+      "coverage": {
+        "auprc": 0.9791421246309605,
+        "auroc": 0.9878716436616515,
+        "n": 88725,
+        "n_neg": 57200,
+        "n_pos": 31525
+      },
+      "pe": {
+        "auprc": 0.3553113553113553,
+        "auroc": 0.5,
+        "n": 88725,
+        "n_neg": 57200,
+        "n_pos": 31525
+      },
+      "topology": {
+        "auprc": 0.3553113553113553,
+        "auroc": 0.5,
+        "n": 88725,
+        "n_neg": 57200,
+        "n_pos": 31525
+      }
+    },
+    "n_reads": 78842,
+    "n_unitigs": 53598
+  }
+}

@@ -80,6 +80,31 @@ def fmax(y_true: np.ndarray, y_score: np.ndarray) -> dict[str, float]:
     return best
 
 
+def coverage_at_precision(
+    y_true: np.ndarray,
+    y_score: np.ndarray,
+    precision_target: float,
+) -> dict[str, float]:
+    """Highest annotation coverage among thresholds with micro-precision ≥ target."""
+    best_cov = 0.0
+    best_t = 1.0
+    achieved = False
+    for threshold in np.linspace(0.01, 1.0, 100):
+        packed = classification_at_threshold(y_true, y_score, float(threshold))
+        if packed["precision"] < precision_target:
+            continue
+        achieved = True
+        if packed["coverage"] > best_cov:
+            best_cov = packed["coverage"]
+            best_t = float(threshold)
+    return {
+        "coverage": best_cov if achieved else 0.0,
+        "threshold": best_t,
+        "precision_target": float(precision_target),
+        "achieved": achieved,
+    }
+
+
 def score_pack(y_true: np.ndarray, y_score: np.ndarray, threshold: float) -> dict[str, float]:
     packed = classification_at_threshold(y_true, y_score, threshold)
     packed["micro_auprc"] = _safe_ap(y_true, y_score)

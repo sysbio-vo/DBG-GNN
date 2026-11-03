@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "genes": 701,
+    "with_neighbor": 682,
+    "neighbor_outside_conflict": 212,
+    "prior_outside_conflict": 210,
+    "winner_not_in_candidate_list": 195,
+    "conflict_not_fully_in_candidates": 203,
+    "neighbor_agrees_with_region_winner": 431,
+    "prior_agrees_with_region_winner": 284,
+    "prior_prefers_other_rival": 188,
+    "neighbor_prefers_other_rival": 39,
+    "no_confident_neighbor": 19
+  },
+  "note": "On complete RefSeq proteins already in category B or C. The region winner is the higher-scoring family inside the competing region. Agreement is not an external gold label. Co-occurrence excludes the scored genome."
+}

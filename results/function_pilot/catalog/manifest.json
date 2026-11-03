@@ -1,0 +1,16 @@
+{
+  "contigs": "/scratch2/sysbio/dbg_gnn/function_pilot_catalog/metaspades/contigs.fasta",
+  "labeled_fraction": 0.6076,
+  "max_rss_mb": 1448.9,
+  "mmseqs": "/home/nepotlet/miniconda3/pkgs/mmseqs2-17.b804f-hd6d6fdc_1/bin/mmseqs",
+  "n_edges": 586534,
+  "n_labeled_orfs": 31810,
+  "n_labeled_string": 17931,
+  "n_orfs": 52353,
+  "n_refs": 29093,
+  "n_string": 29400,
+  "obo_data_version": "releases/2026-07-26",
+  "seconds": 1393.9,
+  "seed": 20261103,
+  "stride": 20
+}
