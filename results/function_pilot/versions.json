@@ -1,0 +1,9 @@
+{
+  "mmseqs": "/home/nepotlet/miniconda3/pkgs/mmseqs2-17.b804f-hd6d6fdc_1/bin/mmseqs",
+  "numpy": "2.0.1",
+  "obo_data_version": "releases/2026-07-26",
+  "python": "3.12.4",
+  "sklearn": "1.5.1",
+  "string_version": "12.5",
+  "taxon_id": "272620"
+}

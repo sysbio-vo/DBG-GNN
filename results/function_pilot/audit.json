@@ -1,0 +1,113 @@
+{
+  "blockers": [],
+  "gaf": {
+    "aspect": {
+      "C": 4201,
+      "F": 9061,
+      "P": 6149
+    },
+    "assigned_by": {
+      "CACAO": 1,
+      "GOC": 442,
+      "IntAct": 1,
+      "InterPro": 5706,
+      "RHEA": 80,
+      "RNAcentral": 121,
+      "TreeGrafter": 3135,
+      "UniProt": 9925
+    },
+    "evidence": {
+      "EXP": 4,
+      "IDA": 7,
+      "IEA": 19383,
+      "IPI": 1,
+      "ISS": 16
+    },
+    "header": {
+      "Contact Email": "goa@ebi.ac.uk",
+      "Date downloaded from QuickGO": "2026-11-03",
+      "Filtering parameters selected to generate file": "",
+      "Project_name": "EBI GO Annotation program (GOA)",
+      "URL": "https://www.ebi.ac.uk/GOA",
+      "date-generated": "2026-11-03",
+      "gaf-version": "2.2",
+      "generated-by": "UniProt",
+      "http": "//purl.obolibrary.org/obo/go/releases/2026-07-26/extensions/go-plus.ofn",
+      "https": "//www.ebi.ac.uk/QuickGO/annotations?taxonId=272620&taxonUsage=exact&downloadLimit=100000"
+    },
+    "n_experimental": 12,
+    "n_iea": 19383,
+    "n_proteins": 4127,
+    "n_rows": 19411,
+    "n_terms": 2883,
+    "taxon": {
+      "taxon:272620": 19411
+    }
+  },
+  "hs11286_gaf": "/scratch/sysbio/dh24/protein_databases/GO/klebsiella_pneumonaie/KLEPH-uniprot.gaf",
+  "hs11286_note": "KLEPH-uniprot.gaf is taxon 1125630 (HS11286) and is not used as labels.",
+  "info_seq_equal": true,
+  "labeled_fraction": 0.6893,
+  "length_max": 3944,
+  "length_median": 288.0,
+  "length_min": 19,
+  "mapping": {
+    "labeled_fraction": 0.6893,
+    "n_ambiguous": 0,
+    "n_mapped_with_mf": 3292,
+    "n_string": 4776,
+    "n_unique_mapped": 4764,
+    "n_unmapped": 12,
+    "n_with_uniprot": 4764
+  },
+  "min_labeled_fraction": 0.5,
+  "missing_files": [],
+  "n_proteins": 4776,
+  "n_sequences": 4776,
+  "network": {
+    "channel_nonzero_directed": {
+      "coexpression": 454588,
+      "cooccurence": 723166,
+      "database": 259562,
+      "experimental": 207824,
+      "fusion": 4178,
+      "neighborhood": 410404,
+      "textmining": 547394
+    },
+    "degree_max": 1997,
+    "degree_mean": 299.1,
+    "degree_median": 273,
+    "degree_min": 1,
+    "degree_p90": 544.0,
+    "isolated_vs_info": 21,
+    "n_directed_rows": 1422050,
+    "n_duplicate_direction": 711025,
+    "n_nodes": 4755,
+    "n_undirected": 711025,
+    "score_max": 999,
+    "score_mean": 278.0,
+    "score_median": 210,
+    "score_min": 150,
+    "self_loops": 0,
+    "thresholds": {
+      "150": {
+        "edges": 711025,
+        "nodes": 4755
+      },
+      "400": {
+        "edges": 108286,
+        "nodes": 4727
+      },
+      "700": {
+        "edges": 31666,
+        "nodes": 4088
+      }
+    }
+  },
+  "obo_data_version": "releases/2026-07-26",
+  "organism": "Klebsiella pneumoniae subsp. pneumoniae MGH 78578",
+  "proceed": true,
+  "string_dir": "/scratch/sysbio/dh24/protein_databases/STRING/klebsiella_pneumoniae",
+  "string_version": "12.5",
+  "taxon_id": "272620"
+}
