@@ -1,0 +1,9 @@
+{
+  "reason": "Repeated complete SRR27257358 mate 1 transfer failed ENA published MD5 despite unchanged ENA metadata, before any held-out model predictions",
+  "removed": "SRR27257358",
+  "added": "SRR27257445",
+  "same_city": "Santiago",
+  "replacement_site": "hospital sotero del rio",
+  "assigned_fold": 0,
+  "selection": "Smallest compressed eligible reserve in Santiago with a previously assigned site"
+}

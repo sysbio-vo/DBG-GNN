@@ -40,3 +40,7 @@ python train_gnn_cli.py \
 --verbose
 ```
 Explore other parameters via `python train_gnn_cli.py --help`.
+
+## Four-city geolocation benchmark
+
+[Reproduce the four-city MetaSUB benchmark](benchmarks/metasub/README.md) for the public cohort, host screening, fixed GCN/GAT sweep and matched sequence-count baselines.

@@ -1,15 +1,18 @@
+from functools import partial
+
 import torch
 import torch.nn.functional as F
 from torch.nn import ReLU, Linear
 from torch_geometric.nn import (
     GATConv, GCNConv, GlobalAttention, global_add_pool, global_max_pool, global_mean_pool,
 )
+from torch_geometric.utils import add_remaining_self_loops
 
 
 class GCN_MLP(torch.nn.Module):
     def __init__(self, num_features, num_classes, hidden_channels: int = 32, 
                  mlp_hidden_channels: int = 64, seed: int = 12345, func_dim: int = 0,
-                 readout: str = "mean"):
+                 readout: str = "mean", convolution: str = "gcn"):
         super(GCN_MLP, self).__init__()
         torch.manual_seed(seed)
         self.func_dim = func_dim
@@ -18,9 +21,16 @@ class GCN_MLP(torch.nn.Module):
             self.attention = GlobalAttention(Linear(hidden_channels, 1))
         elif readout not in ("mean", "max", "sum"):
             raise ValueError(f"readout must be mean, max, sum, or attention, got {readout}")
-        self.conv1 = GCNConv(num_features, hidden_channels)
-        self.conv2 = GCNConv(hidden_channels, hidden_channels)
-        self.conv3 = GCNConv(hidden_channels, hidden_channels)
+        self.convolution = convolution
+        if convolution == "gcn":
+            conv = GCNConv
+        elif convolution == "gat":
+            conv = partial(GATConv, edge_dim=1, add_self_loops=False)
+        else:
+            raise ValueError(f"unknown convolution: {convolution}")
+        self.conv1 = conv(num_features, hidden_channels)
+        self.conv2 = conv(hidden_channels, hidden_channels)
+        self.conv3 = conv(hidden_channels, hidden_channels)
 
         self.relu = ReLU()
 
@@ -31,6 +41,11 @@ class GCN_MLP(torch.nn.Module):
         self.lin_layer4 = Linear(mlp_hidden_channels, num_classes)
 
     def forward(self, x, edge_index, edge_weight, batch, func=None, return_embedding=False):
+        if getattr(self, "convolution", "gcn") == "gat":
+            # Preserve observed homopolymer counts when adding missing identity edges.
+            edge_index, edge_weight = add_remaining_self_loops(
+                edge_index, edge_weight.view(-1), fill_value=1.0, num_nodes=x.size(0))
+            edge_weight = edge_weight.view(-1, 1)
         # 1. Obtain node embeddings 
         x = self.conv1(x, edge_index, edge_weight)
         x = x.relu()
