@@ -1,0 +1,24 @@
+{
+  "run_id": "SRR27257461",
+  "source_pairs": 4877005,
+  "screened_pairs": 150000,
+  "passed_pairs": 144568,
+  "retained_pairs": 100000,
+  "batches": [
+    {
+      "screened": 150000,
+      "passed": 144568,
+      "log": "SRR27257461.kneaddata.1.log"
+    }
+  ],
+  "seed": "255880219089047695418966674595320564440",
+  "rng": "NumPy PCG64; shuffled source ordinal array",
+  "numpy": "2.4.6",
+  "reference": "GRCh38_noalt_as",
+  "bowtie2_options": "--very-sensitive-local",
+  "host_filter": "KneadData --decontaminate-pairs strict --bypass-trim --bypass-trf",
+  "sha256_r1": "c4443f53bfd6efa8a00b87be67d8dc0c18e94584d93a1c75895fa5b43727dcb1",
+  "sha256_r2": "dfa5a2c43f38c92b467119b494993bf7a0e0543e57b7ba03f88f8c86d20d71b9",
+  "wall_seconds": 15.27,
+  "max_child_rss_kib": 3431924
+}

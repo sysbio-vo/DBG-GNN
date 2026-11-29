@@ -1,0 +1,14 @@
+{
+  "model": "gcn_k4_s2",
+  "reference": "counts_5mer",
+  "diff": -0.171875,
+  "ci_low": -0.3066893646375554,
+  "ci_high": -0.03645023634453793,
+  "model_only_correct": 7,
+  "reference_only_correct": 18,
+  "n": 64,
+  "resamples": 10000,
+  "seed": 2020,
+  "unit": "site within city",
+  "interval": "percentile"
+}

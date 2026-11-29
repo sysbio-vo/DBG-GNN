@@ -14,3 +14,12 @@ The primary contrast pairs the weighted GCN (k=4, sub-k=2) with 5-mer logistic r
 `cohort.csv` is the frozen analysis manifest. `freeze_cohort.py DATA` reconstructs the initial accession join using consortium metadata at commit 1d738748b28b12b88c8fc3f5fe3eb3c4754bba1f and the ENA study report. `cohort-revision.json` records the sole accession substitution after repeated checksum failures before model evaluation. Compare source checksums with `sources.sha256` when regenerating the cohort. `reference.sha256` pins the archive and six index files. `data/logs` and `data/graphs` preserve per-library provenance. Use `plot_benchmark.py RESULTS FIGURES` to regenerate figures from the complete measurements.
 
 Source: https://www.ebi.ac.uk/ena/browser/view/PRJNA732392
+
+The committed `graphs/`, `logs/`, `metadata/`, `results/` and `figures/` contain the compact inputs, screening receipts, held-out predictions, training traces and publication figures. The figure CSVs preserve the plotted values. Refit from the saved graphs or regenerate the figures with:
+
+```sh
+python src/metasub_benchmark.py --data benchmarks/metasub --out /path/to/new-results --device cuda
+python benchmarks/metasub/plot_benchmark.py benchmarks/metasub/results /path/to/new-figures
+```
+
+`check_filter.py` verifies strict rejection when either mate maps to a tiny artificial host reference. `run_models.py DATA RESULTS` watches screened reads as they arrive, builds graphs and starts the fixed sweep once the cohort is ready.

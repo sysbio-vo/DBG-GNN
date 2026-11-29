@@ -1,0 +1,5 @@
+city,both_correct,gcn_only,counts_only,both_incorrect
+Berlin,1,3,6,6
+New York,11,1,2,2
+Sacramento,6,3,5,2
+Santiago,4,0,5,7
