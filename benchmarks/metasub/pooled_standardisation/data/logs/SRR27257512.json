@@ -1,0 +1,70 @@
+{
+  "run_id": "SRR27257512",
+  "source_pairs": 3471442,
+  "screened_pairs": 431552,
+  "pairs_after_fastp": 171091,
+  "pairs_removed_by_fastp": 260461,
+  "reads_with_adapter_trimmed": 597880,
+  "adapter_dimer_pairs": 158612,
+  "too_short_pairs": 101844,
+  "human_pairs": 60730,
+  "human_fraction_of_trimmed": 0.35496,
+  "retained_pairs": 100000,
+  "retained_bases": 27922356,
+  "mean_retained_read_length": 139.61,
+  "batches": [
+    {
+      "screened": 180000,
+      "pairs_in": 180000,
+      "pairs_out": 71414,
+      "adapters_detected": [
+        "GATCGGAAGAGCGGTTCAGCAGGAATGCCGAG",
+        "GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT"
+      ],
+      "reads_with_adapter_trimmed": 249383,
+      "adapter_dimer_pairs": 66330,
+      "too_short_pairs": 42254,
+      "adapter_bases_trimmed": 30001292,
+      "mean_length_after": [
+        140,
+        140
+      ],
+      "insert_size_peak": 142,
+      "human_pairs": 25216,
+      "kept_candidates": 46198
+    },
+    {
+      "screened": 251552,
+      "pairs_in": 251552,
+      "pairs_out": 99677,
+      "adapters_detected": [
+        "GATCGGAAGAGCGGTTCAGCAGGAATGCCGAG",
+        "GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT"
+      ],
+      "reads_with_adapter_trimmed": 348497,
+      "adapter_dimer_pairs": 92282,
+      "too_short_pairs": 59590,
+      "adapter_bases_trimmed": 41897580,
+      "mean_length_after": [
+        140,
+        140
+      ],
+      "insert_size_peak": 168,
+      "human_pairs": 35514,
+      "kept_candidates": 64163
+    }
+  ],
+  "seed": "6028666487071850664439348336256173645",
+  "order": "NumPy PCG64 shuffle of source pair indices",
+  "fastp": "fastp 1.4.0",
+  "fastp_options": "--detect_adapter_for_pe --trim_poly_x --length_required 50",
+  "bowtie2": "bowtie2-align-s-v256 version 2.5.5",
+  "bowtie2_options": "--very-sensitive-local, mates aligned as single reads",
+  "host_rule": "pair removed if either mate aligns",
+  "reference": "GRCh38_noalt_as",
+  "strand_asymmetry_5mer": 0.0055,
+  "numpy": "2.3.5",
+  "sha256_r1": "a5e9aa862b9bf4373bab08c0183707f80874e027ed043a70dbda405f1795fecc",
+  "sha256_r2": "87410b066adcc62e8f1aeb0e9344c51fa448d448570111158a5f81a847382102",
+  "wall_seconds": 25.8
+}

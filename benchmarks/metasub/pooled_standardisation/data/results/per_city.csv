@@ -1,0 +1,49 @@
+model,city,correct,n,recall
+counts_4mer,Berlin,8,16,0.5
+counts_4mer,New York,13,16,0.8125
+counts_4mer,Sacramento,10,16,0.625
+counts_4mer,Santiago,9,16,0.5625
+counts_5mer,Berlin,8,16,0.5
+counts_5mer,New York,13,16,0.8125
+counts_5mer,Sacramento,12,16,0.75
+counts_5mer,Santiago,10,16,0.625
+counts_6mer,Berlin,11,16,0.6875
+counts_6mer,New York,14,16,0.875
+counts_6mer,Sacramento,13,16,0.8125
+counts_6mer,Santiago,12,16,0.75
+gcn_k4_s1,Berlin,2,16,0.125
+gcn_k4_s1,New York,8,16,0.5
+gcn_k4_s1,Sacramento,6,16,0.375
+gcn_k4_s1,Santiago,4,16,0.25
+gcn_k4_s2,Berlin,4,16,0.25
+gcn_k4_s2,New York,11,16,0.6875
+gcn_k4_s2,Sacramento,9,16,0.5625
+gcn_k4_s2,Santiago,5,16,0.3125
+gcn_k5_s1,Berlin,6,16,0.375
+gcn_k5_s1,New York,6,16,0.375
+gcn_k5_s1,Sacramento,3,16,0.1875
+gcn_k5_s1,Santiago,2,16,0.125
+gcn_k5_s2,Berlin,1,16,0.0625
+gcn_k5_s2,New York,8,16,0.5
+gcn_k5_s2,Sacramento,6,16,0.375
+gcn_k5_s2,Santiago,5,16,0.3125
+gat_k4_s1,Berlin,7,16,0.4375
+gat_k4_s1,New York,13,16,0.8125
+gat_k4_s1,Sacramento,7,16,0.4375
+gat_k4_s1,Santiago,3,16,0.1875
+gat_k4_s2,Berlin,8,16,0.5
+gat_k4_s2,New York,11,16,0.6875
+gat_k4_s2,Sacramento,8,16,0.5
+gat_k4_s2,Santiago,4,16,0.25
+gat_k5_s1,Berlin,8,16,0.5
+gat_k5_s1,New York,8,16,0.5
+gat_k5_s1,Sacramento,9,16,0.5625
+gat_k5_s1,Santiago,8,16,0.5
+gat_k5_s2,Berlin,9,16,0.5625
+gat_k5_s2,New York,10,16,0.625
+gat_k5_s2,Sacramento,7,16,0.4375
+gat_k5_s2,Santiago,6,16,0.375
+gcn_unit_k4_s2,Berlin,6,16,0.375
+gcn_unit_k4_s2,New York,0,16,0.0
+gcn_unit_k4_s2,Sacramento,3,16,0.1875
+gcn_unit_k4_s2,Santiago,5,16,0.3125
