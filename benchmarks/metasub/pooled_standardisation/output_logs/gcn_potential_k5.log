@@ -1,0 +1,19 @@
+settings per fold (dropout, edge scaling): [(0.5, 'mean1'), (0.0, 'mean1'), (0.5, 'mean1'), (0.5, 'max'), (0.5, 'mean1')]; regression C per fold: [1.0, 0.01, 0.1, 1.0, 0.01]
+1. SHUFFLED WIRING (ten runs each: for the shuffles, two random shuffles x five seeds)
+true de Bruijn wiring (reference)                          [49, 49, 54, 51, 52, 53, 53, 49, 50, 51]  mean 51.1/64 (80%)
+   edge weights moved to random edges, shuffle 1           [46, 52, 51, 54, 50]  mean 50.6/64 (79%)
+   edge weights moved to random edges, shuffle 2           [52, 50, 53, 49, 50]  mean 50.8/64 (79%)
+edge weights moved to random edges                         mean 50.7/64 (79%), range 46-54
+   edges rewired to random target nodes, shuffle 1         [46, 48, 51, 48, 49]  mean 48.4/64 (76%)
+   edges rewired to random target nodes, shuffle 2         [53, 51, 48, 50, 50]  mean 50.4/64 (79%)
+edges rewired to random target nodes                       mean 49.4/64 (77%), range 46-53
+   node features moved to random nodes, shuffle 1          [47, 48, 49, 48, 46]  mean 47.6/64 (74%)
+   node features moved to random nodes, shuffle 2          [43, 47, 47, 50, 52]  mean 47.8/64 (75%)
+node features moved to random nodes                        mean 47.7/64 (75%), range 43-52
+   all node features identical (no k-mer identity), shuffle 1 [27, 29, 30, 27, 34]  mean 29.4/64 (46%)
+   all node features identical (no k-mer identity), shuffle 2 [30, 30, 27, 29, 32]  mean 29.6/64 (46%)
+all node features identical (no k-mer identity)            mean 29.5/64 (46%), range 27-34
+3. ABUNDANCE ON THE NODES (ten seeds each)
+node feature added: k-mer abundance (mean 1)               [53, 53, 50, 49, 52, 50, 52, 52, 51, 49]  mean 51.1/64 (80%)
+node feature added: abundance, log-ratio standardised      [51, 50, 48, 46, 47, 48, 44, 47, 51, 53]  mean 48.5/64 (76%)
+2. LEARNING CURVE (training swabs drawn at random, equal numbers per city; five draws per size)

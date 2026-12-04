@@ -1,0 +1,16 @@
+settings per fold (dropout, edge scaling): [(0.5, 'max'), (0.0, 'mean1'), (0.5, 'mean1'), (0.5, 'max'), (0.5, 'max')]; regression C per fold: [1.0, 1.0, 0.1, 1.0, 1.0]
+1. SHUFFLED WIRING (ten runs each: for the shuffles, two random shuffles x five seeds)
+true de Bruijn wiring (reference)                          [46, 48, 48, 50, 49, 47, 45, 46, 48, 47]  mean 47.4/64 (74%)
+   edge weights moved to random edges, shuffle 1           [49, 50, 49, 48, 49]  mean 49.0/64 (77%)
+   edge weights moved to random edges, shuffle 2           [49, 46, 48, 48, 49]  mean 48.0/64 (75%)
+edge weights moved to random edges                         mean 48.5/64 (76%), range 46-50
+   edges rewired to random target nodes, shuffle 1         [50, 50, 50, 51, 47]  mean 49.6/64 (78%)
+   edges rewired to random target nodes, shuffle 2         [45, 51, 48, 48, 47]  mean 47.8/64 (75%)
+edges rewired to random target nodes                       mean 48.7/64 (76%), range 45-51
+   node features moved to random nodes, shuffle 1          [46, 43, 45, 47, 44]  mean 45.0/64 (70%)
+   node features moved to random nodes, shuffle 2          [47, 47, 44, 44, 47]  mean 45.8/64 (72%)
+node features moved to random nodes                        mean 45.4/64 (71%), range 43-47
+   all node features identical (no k-mer identity), shuffle 1 [31, 31, 33, 31, 34]  mean 32.0/64 (50%)
+   all node features identical (no k-mer identity), shuffle 2 [33, 34, 33, 34, 32]  mean 33.2/64 (52%)
+all node features identical (no k-mer identity)            mean 32.6/64 (51%), range 31-34
+saved data/results_fixed/gcn_potential_k4_canon_shuffle.json
