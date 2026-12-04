@@ -1,0 +1,192 @@
+{
+ "true de Bruijn wiring (reference)": [
+  51,
+  50,
+  47,
+  47,
+  48,
+  49,
+  51,
+  47,
+  45,
+  46
+ ],
+ "   edge weights moved to random edges, shuffle 1": [
+  53,
+  50,
+  50,
+  50,
+  50
+ ],
+ "   edge weights moved to random edges, shuffle 2": [
+  48,
+  51,
+  51,
+  47,
+  46
+ ],
+ "edge weights moved to random edges": [
+  53,
+  50,
+  50,
+  50,
+  50,
+  48,
+  51,
+  51,
+  47,
+  46
+ ],
+ "   edges rewired to random target nodes, shuffle 1": [
+  51,
+  48,
+  52,
+  49,
+  55
+ ],
+ "   edges rewired to random target nodes, shuffle 2": [
+  44,
+  47,
+  50,
+  50,
+  48
+ ],
+ "edges rewired to random target nodes": [
+  51,
+  48,
+  52,
+  49,
+  55,
+  44,
+  47,
+  50,
+  50,
+  48
+ ],
+ "   node features moved to random nodes, shuffle 1": [
+  51,
+  52,
+  49,
+  49,
+  47
+ ],
+ "   node features moved to random nodes, shuffle 2": [
+  47,
+  51,
+  48,
+  47,
+  50
+ ],
+ "node features moved to random nodes": [
+  51,
+  52,
+  49,
+  49,
+  47,
+  47,
+  51,
+  48,
+  47,
+  50
+ ],
+ "   all node features identical (no k-mer identity), shuffle 1": [
+  27,
+  32,
+  29,
+  26,
+  25
+ ],
+ "   all node features identical (no k-mer identity), shuffle 2": [
+  29,
+  30,
+  26,
+  31,
+  27
+ ],
+ "all node features identical (no k-mer identity)": [
+  27,
+  32,
+  29,
+  26,
+  25,
+  29,
+  30,
+  26,
+  31,
+  27
+ ],
+ "node feature added: k-mer abundance (mean 1)": [
+  52,
+  49,
+  52,
+  54,
+  52,
+  49,
+  47,
+  47,
+  53,
+  51
+ ],
+ "node feature added: abundance, log-ratio standardised": [
+  48,
+  54,
+  49,
+  49,
+  47,
+  49,
+  45,
+  50,
+  50,
+  51
+ ],
+ "learning_curve": {
+  "16": {
+   "gcn": [
+    32,
+    31,
+    41,
+    40,
+    38
+   ],
+   "regression": [
+    43,
+    40,
+    45,
+    50,
+    46
+   ]
+  },
+  "32": {
+   "gcn": [
+    48,
+    44,
+    40,
+    43,
+    41
+   ],
+   "regression": [
+    54,
+    50,
+    56,
+    56,
+    54
+   ]
+  },
+  "48": {
+   "gcn": [
+    49,
+    48,
+    45,
+    44,
+    48
+   ],
+   "regression": [
+    56,
+    54,
+    55,
+    56,
+    54
+   ]
+  }
+ }
+}
