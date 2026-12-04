@@ -1,0 +1,169 @@
+{
+  "contrasts": {
+    "unitig vs kmer31 (compaction vs its own 31-mers)": {
+      "a": "unitig",
+      "b": "kmer31",
+      "diff": -0.015625,
+      "ci_low": -0.06066176470588235,
+      "ci_high": 0.03125,
+      "a_only_correct": 1,
+      "b_only_correct": 2
+    },
+    "unitig vs random_groups (real unitigs vs random same-size groups)": {
+      "a": "unitig",
+      "b": "random_groups",
+      "diff": 0.0625,
+      "ci_low": 0.014705882352941176,
+      "ci_high": 0.12549019607843137,
+      "a_only_correct": 4,
+      "b_only_correct": 0
+    },
+    "sgc_cv vs sgc_perm_cv (smoothing on the real vs a permuted graph)": {
+      "a": "sgc_cv",
+      "b": "sgc_perm_cv",
+      "diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "a_only_correct": 0,
+      "b_only_correct": 0
+    },
+    "sgc_cv vs unitig (does smoothing add to unitig coverage?)": {
+      "a": "sgc_cv",
+      "b": "unitig",
+      "diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "a_only_correct": 0,
+      "b_only_correct": 0
+    },
+    "component vs component_rand (graph components vs random groups)": {
+      "a": "component",
+      "b": "component_rand",
+      "diff": -0.015625,
+      "ci_low": -0.109375,
+      "ci_high": 0.07601102941176462,
+      "a_only_correct": 4,
+      "b_only_correct": 5
+    },
+    "component vs unitig": {
+      "a": "component",
+      "b": "unitig",
+      "diff": -0.015625,
+      "ci_low": -0.12007609577922079,
+      "ci_high": 0.08035827248409484,
+      "a_only_correct": 5,
+      "b_only_correct": 6
+    },
+    "unitig vs ref_counts_6": {
+      "a": "unitig",
+      "b": "ref_counts_6",
+      "diff": 0.0625,
+      "ci_low": -0.018101768667993505,
+      "ci_high": 0.15309939600840336,
+      "a_only_correct": 6,
+      "b_only_correct": 2
+    },
+    "sgc_cv vs ref_counts_6": {
+      "a": "sgc_cv",
+      "b": "ref_counts_6",
+      "diff": 0.0625,
+      "ci_low": -0.018101768667993505,
+      "ci_high": 0.15309939600840336,
+      "a_only_correct": 6,
+      "b_only_correct": 2
+    },
+    "component vs ref_counts_6": {
+      "a": "component",
+      "b": "ref_counts_6",
+      "diff": 0.046875,
+      "ci_low": -0.07048611111111111,
+      "ci_high": 0.16160754686489978,
+      "a_only_correct": 9,
+      "b_only_correct": 6
+    },
+    "unitig vs ref_cosine_21": {
+      "a": "unitig",
+      "b": "ref_cosine_21",
+      "diff": 0.015625,
+      "ci_low": -0.07352941176470588,
+      "ci_high": 0.10979480996944228,
+      "a_only_correct": 5,
+      "b_only_correct": 4
+    },
+    "sgc_cv vs ref_cosine_21": {
+      "a": "sgc_cv",
+      "b": "ref_cosine_21",
+      "diff": 0.015625,
+      "ci_low": -0.07352941176470588,
+      "ci_high": 0.10979480996944228,
+      "a_only_correct": 5,
+      "b_only_correct": 4
+    },
+    "component vs ref_cosine_21": {
+      "a": "component",
+      "b": "ref_cosine_21",
+      "diff": 0.0,
+      "ci_low": -0.10417138009049773,
+      "ci_high": 0.09895833333333333,
+      "a_only_correct": 6,
+      "b_only_correct": 6
+    }
+  },
+  "graph_stats": {
+    "0": {
+      "unitigs": 4414922,
+      "solid_kmers": 236412365,
+      "links": 3128028,
+      "components": 3096828,
+      "largest_component_unitigs": 257620,
+      "unitigs_in_singletons": 3012071,
+      "median_mapped_fraction": 0.4950057022007297
+    },
+    "1": {
+      "unitigs": 4432332,
+      "solid_kmers": 241562863,
+      "links": 3042728,
+      "components": 3159723,
+      "largest_component_unitigs": 299988,
+      "unitigs_in_singletons": 3071196,
+      "median_mapped_fraction": 0.48732046558483266
+    },
+    "2": {
+      "unitigs": 4340861,
+      "solid_kmers": 236323454,
+      "links": 3029194,
+      "components": 3065000,
+      "largest_component_unitigs": 246936,
+      "unitigs_in_singletons": 2979305,
+      "median_mapped_fraction": 0.48041954654651225
+    },
+    "3": {
+      "unitigs": 4483301,
+      "solid_kmers": 238708892,
+      "links": 3244654,
+      "components": 3117473,
+      "largest_component_unitigs": 253410,
+      "unitigs_in_singletons": 3031336,
+      "median_mapped_fraction": 0.4735178873424549
+    },
+    "4": {
+      "unitigs": 4622149,
+      "solid_kmers": 248864515,
+      "links": 3262992,
+      "components": 3252110,
+      "largest_component_unitigs": 303651,
+      "unitigs_in_singletons": 3158582,
+      "median_mapped_fraction": 0.4960369805090383
+    }
+  },
+  "k": 31,
+  "min_multiplicity": 2,
+  "kmer_scaled": 20,
+  "rs": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "script_sha256": "3d10edde09c0aa30bc7d38c54d7c537cbccf4ea047bd4247f8f13cdd14a3669a"
+}

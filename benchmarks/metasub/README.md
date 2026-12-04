@@ -23,3 +23,9 @@ python benchmarks/metasub/plot_benchmark.py benchmarks/metasub/results /path/to/
 ```
 
 `check_filter.py` verifies strict rejection when either mate maps to a tiny artificial host reference. `run_models.py DATA RESULTS` watches screened reads as they arrive, builds graphs and starts the fixed sweep once the cohort is ready.
+
+## Adapter-trimmed rerun and graph-structure tests (manuscript)
+
+The analysis reported in the manuscript, with fastp adapter trimming before host screening and the
+experiments that test graph structure against k-mer counts, is in [`trimmed/`](trimmed/README.md).
+Every manuscript figure and table is indexed in [`manuscript/`](manuscript/README.md).

@@ -1,0 +1,67 @@
+{
+  "contrasts": {
+    "gcn_real vs gcn_shuffled (does true adjacency help?)": {
+      "a": "gcn_real/ensemble",
+      "b": "gcn_shuffled/ensemble",
+      "diff": -0.0625,
+      "ci_low": -0.15795052889576883,
+      "ci_high": 0.029521435978237337,
+      "a_only_correct": 3,
+      "b_only_correct": 7
+    },
+    "gcn_real vs gcn_noedge (do edges help at all?)": {
+      "a": "gcn_real/ensemble",
+      "b": "gcn_noedge/ensemble",
+      "diff": 0.109375,
+      "ci_low": 0.000636022501105712,
+      "ci_high": 0.22286321271929824,
+      "a_only_correct": 10,
+      "b_only_correct": 3
+    },
+    "gcn_real vs nodes_std (GCN vs linear model on the same node signal)": {
+      "a": "gcn_real/ensemble",
+      "b": "nodes_std",
+      "diff": -0.203125,
+      "ci_low": -0.3003472222222222,
+      "ci_high": -0.10293709150326803,
+      "a_only_correct": 2,
+      "b_only_correct": 15
+    },
+    "edges_cos vs nodes_cos (adjacency counts vs node counts, linear)": {
+      "a": "edges_cos",
+      "b": "nodes_cos",
+      "diff": 0.0,
+      "ci_low": -0.08011244882568411,
+      "ci_high": 0.08467633928571423,
+      "a_only_correct": 4,
+      "b_only_correct": 4
+    },
+    "edges2_cos vs nodes_cos": {
+      "a": "edges2_cos",
+      "b": "nodes_cos",
+      "diff": 0.0,
+      "ci_low": -0.08011244882568411,
+      "ci_high": 0.08467633928571423,
+      "a_only_correct": 4,
+      "b_only_correct": 4
+    }
+  },
+  "universe": 2987,
+  "hyperparameters": {
+    "hidden": 32,
+    "layers": 3,
+    "epochs": 200,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.5,
+    "graphs_per_step": 8,
+    "seeds": 3,
+    "min_edge_count": 2,
+    "m": 6,
+    "w": 10,
+    "identity": true
+  },
+  "torch": "2.13.0+cu130",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "script_sha256": "fa1aea117a6e66d5ef09b1f9dce17032236f01be0f0071407ac3c04f5f10b3b5"
+}

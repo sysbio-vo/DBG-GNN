@@ -1,0 +1,91 @@
+|U| = 2,987 minimizers; median edges (>=2) per swab 524,414
+kernels built in 18s
+fold 0 nodes_std: C=1000
+fold 0 nodes_cos: C=100000
+fold 0 edges_cos: C=100000
+fold 0 edges2_cos: C=100000
+/home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/work/runtime/venv/lib/python3.12/site-packages/torch_geometric/utils/_scatter.py:91: UserWarning: The usage of `scatter(reduce='max')` can be accelerated via the 'torch-scatter' package, but it was not found
+  warnings.warn(
+[W1201 10:21:26.028739836 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 564133888 bytes (free: 480313344, total: 8186822656).
+fold 0 gcn_real seed 0: final train loss 0.050, train acc 1.00, 449s
+fold 0 gcn_real seed 1: final train loss 0.063, train acc 0.98, 452s
+fold 0 gcn_real seed 2: final train loss 0.055, train acc 0.96, 455s
+fold 0 gcn_shuffled seed 0: final train loss 0.054, train acc 0.98, 364s
+fold 0 gcn_shuffled seed 1: final train loss 0.051, train acc 0.98, 322s
+fold 0 gcn_shuffled seed 2: final train loss 0.020, train acc 1.00, 334s
+fold 0 gcn_noedge seed 0: final train loss 0.037, train acc 1.00, 33s
+fold 0 gcn_noedge seed 1: final train loss 0.089, train acc 0.98, 16s
+fold 0 gcn_noedge seed 2: final train loss 0.034, train acc 1.00, 29s
+fold 1 nodes_std: C=1000
+fold 1 nodes_cos: C=100000
+fold 1 edges_cos: C=100000
+fold 1 edges2_cos: C=100000
+fold 1 gcn_real seed 0: final train loss 0.092, train acc 0.98, 342s
+fold 1 gcn_real seed 1: final train loss 0.013, train acc 1.00, 334s
+fold 1 gcn_real seed 2: final train loss 0.031, train acc 0.98, 331s
+fold 1 gcn_shuffled seed 0: final train loss 0.059, train acc 0.98, 343s
+fold 1 gcn_shuffled seed 1: final train loss 0.038, train acc 0.98, 329s
+fold 1 gcn_shuffled seed 2: final train loss 0.019, train acc 1.00, 333s
+fold 1 gcn_noedge seed 0: final train loss 0.064, train acc 0.98, 18s
+fold 1 gcn_noedge seed 1: final train loss 0.021, train acc 1.00, 33s
+fold 1 gcn_noedge seed 2: final train loss 0.022, train acc 1.00, 18s
+fold 2 nodes_std: C=1000
+fold 2 nodes_cos: C=100000
+fold 2 edges_cos: C=100000
+fold 2 edges2_cos: C=100000
+fold 2 gcn_real seed 0: final train loss 0.093, train acc 0.94, 380s
+fold 2 gcn_real seed 1: final train loss 0.061, train acc 0.98, 399s
+fold 2 gcn_real seed 2: final train loss 0.025, train acc 1.00, 410s
+fold 2 gcn_shuffled seed 0: final train loss 0.072, train acc 0.98, 393s
+fold 2 gcn_shuffled seed 1: final train loss 0.021, train acc 1.00, 408s
+fold 2 gcn_shuffled seed 2: final train loss 0.090, train acc 0.96, 390s
+fold 2 gcn_noedge seed 0: final train loss 0.040, train acc 1.00, 34s
+fold 2 gcn_noedge seed 1: final train loss 0.075, train acc 0.98, 26s
+fold 2 gcn_noedge seed 2: final train loss 0.080, train acc 0.96, 24s
+fold 3 nodes_std: C=1000
+fold 3 nodes_cos: C=100000
+fold 3 edges_cos: C=100000
+fold 3 edges2_cos: C=10000
+fold 3 gcn_real seed 0: final train loss 0.167, train acc 0.92, 359s
+fold 3 gcn_real seed 1: final train loss 0.104, train acc 0.96, 420s
+fold 3 gcn_real seed 2: final train loss 0.162, train acc 0.94, 460s
+fold 3 gcn_shuffled seed 0: final train loss 0.082, train acc 0.96, 358s
+fold 3 gcn_shuffled seed 1: final train loss 0.025, train acc 1.00, 337s
+fold 3 gcn_shuffled seed 2: final train loss 0.049, train acc 1.00, 344s
+fold 3 gcn_noedge seed 0: final train loss 0.065, train acc 1.00, 35s
+fold 3 gcn_noedge seed 1: final train loss 0.031, train acc 1.00, 28s
+fold 3 gcn_noedge seed 2: final train loss 0.047, train acc 1.00, 35s
+fold 4 nodes_std: C=1000
+fold 4 nodes_cos: C=100000
+fold 4 edges_cos: C=100000
+fold 4 edges2_cos: C=100000
+fold 4 gcn_real seed 0: final train loss 0.030, train acc 1.00, 354s
+fold 4 gcn_real seed 1: final train loss 0.020, train acc 1.00, 353s
+fold 4 gcn_real seed 2: final train loss 0.029, train acc 1.00, 215s
+fold 4 gcn_shuffled seed 0: final train loss 0.096, train acc 0.94, 215s
+fold 4 gcn_shuffled seed 1: final train loss 0.054, train acc 0.98, 215s
+fold 4 gcn_shuffled seed 2: final train loss 0.030, train acc 1.00, 215s
+fold 4 gcn_noedge seed 0: final train loss 0.067, train acc 0.96, 10s
+fold 4 gcn_noedge seed 1: final train loss 0.029, train acc 1.00, 9s
+fold 4 gcn_noedge seed 2: final train loss 0.036, train acc 1.00, 10s
+nodes_std                52/64
+nodes_cos                50/64
+edges_cos                50/64
+edges2_cos               50/64
+gcn_real/seed0           33/64
+gcn_real/seed1           38/64
+gcn_real/seed2           34/64
+gcn_real/ensemble        39/64
+gcn_shuffled/seed0       38/64
+gcn_shuffled/seed1       43/64
+gcn_shuffled/seed2       37/64
+gcn_shuffled/ensemble    43/64
+gcn_noedge/seed0         35/64
+gcn_noedge/seed1         31/64
+gcn_noedge/seed2         37/64
+gcn_noedge/ensemble      32/64
+gcn_real vs gcn_shuffled (does true adjacency help?): -6.2 pp [-15.8, +3.0]
+gcn_real vs gcn_noedge (do edges help at all?): +10.9 pp [+0.1, +22.3]
+gcn_real vs nodes_std (GCN vs linear model on the same node signal): -20.3 pp [-30.0, -10.3]
+edges_cos vs nodes_cos (adjacency counts vs node counts, linear): +0.0 pp [-8.0, +8.5]
+edges2_cos vs nodes_cos: +0.0 pp [-8.0, +8.5]

@@ -1,0 +1,15 @@
+{
+  "flowcell": "H75CGCCXY",
+  "n": 27,
+  "contrasts": {
+    "presence_12 vs counts_12": {
+      "a": "presence_12",
+      "b": "counts_12",
+      "diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "a_only_correct": 0,
+      "b_only_correct": 0
+    }
+  }
+}

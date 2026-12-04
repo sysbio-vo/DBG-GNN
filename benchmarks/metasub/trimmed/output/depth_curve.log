@@ -1,0 +1,16 @@
+depth 12500: agreement {'pairs_per_swab': 12500, 'distinct_12mers_median': 2500435.5, 'fraction_of_all_12mers_median': 0.14903756976127625, 'jaccard_same_swab_median': 0.09583725224746378, 'jaccard_same_city_median': 0.08288080244203219, 'jaccard_diff_city_median': 0.07925003274410541, 'jaccard_same_city_mean': 0.08603698362418409, 'jaccard_diff_city_mean': 0.07991368536561236, 'city_gap': 0.006123298258571733, 'noise_gap': 0.0115043599492088} (46s)
+depth 12500 counts_6: 53/64
+depth 12500 counts_12: 41/64
+depth 12500 presence_12: 43/64
+depth 25000: agreement {'pairs_per_swab': 25000, 'distinct_12mers_median': 4278171.5, 'fraction_of_all_12mers_median': 0.2549988925457001, 'jaccard_same_swab_median': 0.1569793882827895, 'jaccard_same_city_median': 0.13973241782113954, 'jaccard_diff_city_median': 0.13367641624168405, 'jaccard_same_city_mean': 0.14065719247478262, 'jaccard_diff_city_mean': 0.1326769219635924, 'city_gap': 0.007980270511190213, 'noise_gap': 0.01639229191001454} (61s)
+depth 25000 counts_6: 53/64
+depth 25000 counts_12: 44/64
+depth 25000 presence_12: 44/64
+depth 50000: agreement {'pairs_per_swab': 50000, 'distinct_12mers_median': 6857007.0, 'fraction_of_all_12mers_median': 0.40870946645736694, 'jaccard_same_swab_median': 0.24815043716058974, 'jaccard_same_city_median': 0.22586811016287864, 'jaccard_diff_city_median': 0.2159314913254931, 'jaccard_same_city_mean': 0.22235251828955604, 'jaccard_diff_city_mean': 0.2129008830772389, 'city_gap': 0.00945163521231715, 'noise_gap': 0.02178298390886446} (173s)
+depth 50000 counts_6: 53/64
+depth 50000 counts_12: 46/64
+depth 50000 presence_12: 45/64
+depth 100000: agreement {'pairs_per_swab': 100000, 'distinct_12mers_median': 10009598.5, 'fraction_of_all_12mers_median': 0.5966185629367828, 'jaccard_same_swab_median': 0.36830199957916465, 'jaccard_same_city_median': 0.3481064946211423, 'jaccard_diff_city_median': 0.33476536666902457, 'jaccard_same_city_mean': 0.33991791516008735, 'jaccard_diff_city_mean': 0.32992468069661884, 'city_gap': 0.009993234463468503, 'noise_gap': 0.02630813947703331} (298s)
+depth 100000 counts_6: 53/64
+depth 100000 counts_12: 49/64
+depth 100000 presence_12: 45/64

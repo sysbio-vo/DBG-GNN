@@ -1,0 +1,26 @@
+27 swabs: Sacramento 16, Santiago 11
+pooled kernels for fold 0 ready
+pooled kernels for fold 1 ready
+pooled kernels for fold 2 ready
+pooled kernels for fold 3 ready
+pooled kernels for fold 4 ready
+counts_6         25/27  bal-acc 0.92  log-loss 0.112
+counts_12        21/27  bal-acc 0.73  log-loss 0.445
+presence_12      21/27  bal-acc 0.73  log-loss 0.487
+cosine_21        17/27  bal-acc 0.55  log-loss 0.563
+jaccard_21       16/27  bal-acc 0.50  log-loss 0.685
+kmer31           23/27  bal-acc 0.82  log-loss 0.395
+unitig           25/27  bal-acc 0.91  log-loss 0.163
+random_groups    23/27  bal-acc 0.85  log-loss 0.277
+sgc_r1           25/27  bal-acc 0.91  log-loss 0.156
+sgc_perm_r1      25/27  bal-acc 0.91  log-loss 0.159
+sgc_r4           25/27  bal-acc 0.91  log-loss 0.159
+sgc_perm_r4      25/27  bal-acc 0.91  log-loss 0.157
+component        17/27  bal-acc 0.55  log-loss 0.515
+component_rand   25/27  bal-acc 0.91  log-loss 0.223
+unitig vs random_groups: +7.4 pp [+0.0, +19.8]
+unitig vs kmer31: +7.4 pp [+0.0, +16.3]
+sgc_r1 vs sgc_perm_r1: +0.0 pp [+0.0, +0.0]
+sgc_r4 vs sgc_perm_r4: +0.0 pp [+0.0, +0.0]
+component vs component_rand: -29.6 pp [-37.3, -20.4]
+presence_12 vs counts_12: +0.0 pp [+0.0, +0.0]

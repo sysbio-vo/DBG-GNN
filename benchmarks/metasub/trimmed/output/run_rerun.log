@@ -1,0 +1,166 @@
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+58/64 libraries certified; waiting for acquisition
+SRR27257528: 100000 read pairs; exact edge/spectrum match; saved /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/graphs/SRR27257528.npz
+59/64 libraries certified; waiting for acquisition
+59/64 libraries certified; waiting for acquisition
+59/64 libraries certified; waiting for acquisition
+SRR27257802: 100000 read pairs; exact edge/spectrum match; saved /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/graphs/SRR27257802.npz
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+60/64 libraries certified; waiting for acquisition
+SRR27257546: 100000 read pairs; exact edge/spectrum match; saved /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/graphs/SRR27257546.npz
+61/64 libraries certified; waiting for acquisition
+61/64 libraries certified; waiting for acquisition
+61/64 libraries certified; waiting for acquisition
+61/64 libraries certified; waiting for acquisition
+61/64 libraries certified; waiting for acquisition
+SRR27258001: 100000 read pairs; exact edge/spectrum match; saved /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/graphs/SRR27258001.npz
+62/64 libraries certified; waiting for acquisition
+62/64 libraries certified; waiting for acquisition
+62/64 libraries certified; waiting for acquisition
+62/64 libraries certified; waiting for acquisition
+SRR27257413: 100000 read pairs; exact edge/spectrum match; saved /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/graphs/SRR27257413.npz
+63/64 libraries certified; waiting for acquisition
+63/64 libraries certified; waiting for acquisition
+63/64 libraries certified; waiting for acquisition
+SRR27257637: 100000 read pairs; exact edge/spectrum match; saved /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/graphs/SRR27257637.npz
++ /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/work/runtime/venv/bin/python -B /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/src/metasub_benchmark.py --data /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data --out /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/results --device cuda
+counts_4mer__fold0: finished in 0.0 seconds
+counts_4mer__fold1: finished in 0.0 seconds
+counts_4mer__fold2: finished in 0.0 seconds
+counts_4mer__fold3: finished in 0.0 seconds
+counts_4mer__fold4: finished in 0.0 seconds
+counts_5mer__fold0: finished in 0.1 seconds
+counts_5mer__fold1: finished in 0.1 seconds
+counts_5mer__fold2: finished in 0.0 seconds
+counts_5mer__fold3: finished in 0.0 seconds
+counts_5mer__fold4: finished in 0.1 seconds
+counts_6mer__fold0: finished in 0.2 seconds
+counts_6mer__fold1: finished in 0.2 seconds
+counts_6mer__fold2: finished in 0.2 seconds
+counts_6mer__fold3: finished in 0.2 seconds
+counts_6mer__fold4: finished in 0.2 seconds
+gcn_k4_s1__fold0: finished in 3.1 seconds
+gcn_k4_s1__fold1: finished in 2.6 seconds
+gcn_k4_s1__fold2: finished in 2.6 seconds
+gcn_k4_s1__fold3: finished in 2.4 seconds
+gcn_k4_s1__fold4: finished in 2.4 seconds
+gcn_k4_s2__fold0: finished in 2.6 seconds
+gcn_k4_s2__fold1: finished in 2.4 seconds
+gcn_k4_s2__fold2: finished in 2.6 seconds
+gcn_k4_s2__fold3: finished in 2.7 seconds
+gcn_k4_s2__fold4: finished in 2.6 seconds
+gcn_k5_s1__fold0: finished in 5.6 seconds
+gcn_k5_s1__fold1: finished in 5.6 seconds
+gcn_k5_s1__fold2: finished in 5.4 seconds
+gcn_k5_s1__fold3: finished in 5.5 seconds
+gcn_k5_s1__fold4: finished in 5.7 seconds
+gcn_k5_s2__fold0: finished in 5.5 seconds
+gcn_k5_s2__fold1: finished in 5.5 seconds
+gcn_k5_s2__fold2: finished in 5.4 seconds
+gcn_k5_s2__fold3: finished in 5.5 seconds
+gcn_k5_s2__fold4: finished in 5.7 seconds
+gat_k4_s1__fold0: finished in 9.7 seconds
+gat_k4_s1__fold1: finished in 9.8 seconds
+gat_k4_s1__fold2: finished in 9.7 seconds
+gat_k4_s1__fold3: finished in 9.6 seconds
+gat_k4_s1__fold4: finished in 10.0 seconds
+gat_k4_s2__fold0: finished in 10.0 seconds
+gat_k4_s2__fold1: finished in 10.0 seconds
+gat_k4_s2__fold2: finished in 9.6 seconds
+gat_k4_s2__fold3: finished in 9.7 seconds
+gat_k4_s2__fold4: finished in 10.0 seconds
+gat_k5_s1__fold0: finished in 42.4 seconds
+gat_k5_s1__fold1: finished in 42.5 seconds
+gat_k5_s1__fold2: finished in 41.7 seconds
+gat_k5_s1__fold3: finished in 42.5 seconds
+gat_k5_s1__fold4: finished in 44.1 seconds
+gat_k5_s2__fold0: finished in 42.5 seconds
+gat_k5_s2__fold1: finished in 42.5 seconds
+gat_k5_s2__fold2: finished in 41.7 seconds
+gat_k5_s2__fold3: finished in 42.5 seconds
+gat_k5_s2__fold4: finished in 44.1 seconds
+gcn_unit_k4_s2__fold0: finished in 2.8 seconds
+gcn_unit_k4_s2__fold1: finished in 2.4 seconds
+gcn_unit_k4_s2__fold2: finished in 2.5 seconds
+gcn_unit_k4_s2__fold3: finished in 2.4 seconds
+gcn_unit_k4_s2__fold4: finished in 2.4 seconds
++ /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/work/runtime/venv/bin/python -B /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/compare.py --old-data /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/data --old-results /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/results --new-data /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data --new-results /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/results --out /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/comparison
+{
+  "n_swabs": 64,
+  "retained_pairs_per_swab": 100000,
+  "candidate_pairs_screened": 13139921,
+  "fastp_passing_pairs": 11758600,
+  "host_and_fastp_passing_pairs": 7803384,
+  "median_old_5mer_asymmetry": 0.08597428318759419,
+  "median_new_5mer_asymmetry": 0.0038016815636879135,
+  "old_primary": {
+    "model": "gcn_k4_s2",
+    "reference": "counts_5mer",
+    "diff": -0.171875,
+    "ci_low": -0.3066893646375554,
+    "ci_high": -0.03645023634453793,
+    "model_only_correct": 7,
+    "reference_only_correct": 18,
+    "n": 64,
+    "resamples": 10000,
+    "seed": 2020,
+    "unit": "site within city",
+    "interval": "percentile"
+  },
+  "new_primary": {
+    "model": "gcn_k4_s2",
+    "reference": "counts_5mer",
+    "diff": -0.3125,
+    "ci_low": -0.43229166666666663,
+    "ci_high": -0.19689849624060152,
+    "model_only_correct": 2,
+    "reference_only_correct": 22,
+    "n": 64,
+    "resamples": 10000,
+    "seed": 2020,
+    "unit": "site within city",
+    "interval": "percentile"
+  }
+}
++ /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/work/runtime/venv/bin/python -B /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/work/manuscript/plot_benchmark.py /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/results /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/figures
++ /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/work/runtime/venv/bin/python -B /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/plot_comparison.py /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim
+Adapter-first rerun complete

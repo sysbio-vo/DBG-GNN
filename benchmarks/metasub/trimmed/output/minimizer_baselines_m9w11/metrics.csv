@@ -1,0 +1,5 @@
+model,correct,n,correct_Berlin,correct_New York,correct_Sacramento,correct_Santiago
+nodes_std,50,64,11,14,14,11
+nodes_cos,51,64,11,15,14,11
+edges_cos,51,64,10,16,15,10
+edges2_cos,51,64,11,16,14,10

@@ -1,0 +1,146 @@
+{
+  "depths": [
+    12500,
+    25000,
+    50000,
+    100000
+  ],
+  "agreement": [
+    {
+      "pairs_per_swab": 12500,
+      "distinct_12mers_median": 2500435.5,
+      "fraction_of_all_12mers_median": 0.14903756976127625,
+      "jaccard_same_swab_median": 0.09583725224746378,
+      "jaccard_same_city_median": 0.08288080244203219,
+      "jaccard_diff_city_median": 0.07925003274410541,
+      "jaccard_same_city_mean": 0.08603698362418409,
+      "jaccard_diff_city_mean": 0.07991368536561236,
+      "city_gap": 0.006123298258571733,
+      "noise_gap": 0.0115043599492088,
+      "presence_vs_counts_12_pp": 3.125,
+      "ci_low_pp": -5.134052579365079,
+      "ci_high_pp": 11.683184293454223
+    },
+    {
+      "pairs_per_swab": 25000,
+      "distinct_12mers_median": 4278171.5,
+      "fraction_of_all_12mers_median": 0.2549988925457001,
+      "jaccard_same_swab_median": 0.1569793882827895,
+      "jaccard_same_city_median": 0.13973241782113954,
+      "jaccard_diff_city_median": 0.13367641624168405,
+      "jaccard_same_city_mean": 0.14065719247478262,
+      "jaccard_diff_city_mean": 0.1326769219635924,
+      "city_gap": 0.007980270511190213,
+      "noise_gap": 0.01639229191001454,
+      "presence_vs_counts_12_pp": 0.0,
+      "ci_low_pp": -5.647467320261438,
+      "ci_high_pp": 6.666666666666667
+    },
+    {
+      "pairs_per_swab": 50000,
+      "distinct_12mers_median": 6857007.0,
+      "fraction_of_all_12mers_median": 0.40870946645736694,
+      "jaccard_same_swab_median": 0.24815043716058974,
+      "jaccard_same_city_median": 0.22586811016287864,
+      "jaccard_diff_city_median": 0.2159314913254931,
+      "jaccard_same_city_mean": 0.22235251828955604,
+      "jaccard_diff_city_mean": 0.2129008830772389,
+      "city_gap": 0.00945163521231715,
+      "noise_gap": 0.02178298390886446,
+      "presence_vs_counts_12_pp": -1.5625,
+      "ci_low_pp": -6.8277310924369745,
+      "ci_high_pp": 3.8461538461538463
+    },
+    {
+      "pairs_per_swab": 100000,
+      "distinct_12mers_median": 10009598.5,
+      "fraction_of_all_12mers_median": 0.5966185629367828,
+      "jaccard_same_swab_median": 0.36830199957916465,
+      "jaccard_same_city_median": 0.3481064946211423,
+      "jaccard_diff_city_median": 0.33476536666902457,
+      "jaccard_same_city_mean": 0.33991791516008735,
+      "jaccard_diff_city_mean": 0.32992468069661884,
+      "city_gap": 0.009993234463468503,
+      "noise_gap": 0.02630813947703331,
+      "presence_vs_counts_12_pp": -6.25,
+      "ci_low_pp": -12.723214285714285,
+      "ci_high_pp": -1.4705882352941175
+    }
+  ],
+  "metrics": [
+    {
+      "pairs_per_swab": 12500,
+      "model": "counts_6",
+      "correct": 53,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 12500,
+      "model": "counts_12",
+      "correct": 41,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 12500,
+      "model": "presence_12",
+      "correct": 43,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 25000,
+      "model": "counts_6",
+      "correct": 53,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 25000,
+      "model": "counts_12",
+      "correct": 44,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 25000,
+      "model": "presence_12",
+      "correct": 44,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 50000,
+      "model": "counts_6",
+      "correct": 53,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 50000,
+      "model": "counts_12",
+      "correct": 46,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 50000,
+      "model": "presence_12",
+      "correct": 45,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 100000,
+      "model": "counts_6",
+      "correct": 53,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 100000,
+      "model": "counts_12",
+      "correct": 49,
+      "n": 64
+    },
+    {
+      "pairs_per_swab": 100000,
+      "model": "presence_12",
+      "correct": 45,
+      "n": 64
+    }
+  ],
+  "seed": 2020,
+  "script_sha256": "81b0cf8ce5441ea0fb51d67a1d7d20e462a431dd21100415c8769c4ae18125b2"
+}

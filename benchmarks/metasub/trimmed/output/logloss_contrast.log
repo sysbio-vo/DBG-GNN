@@ -1,0 +1,5 @@
+benchmark  unitig         - kmer31_full  log-loss diff -0.103 [-0.175, -0.035]
+benchmark  unitig         - random_groups log-loss diff -0.354 [-0.620, -0.159]
+benchmark  random_groups  - kmer31_full  log-loss diff +0.251 [+0.038, +0.535]
+flowcell   unitig         - kmer31       log-loss diff -0.232 [-0.326, -0.119]
+flowcell   unitig         - random_groups log-loss diff -0.114 [-0.192, -0.064]

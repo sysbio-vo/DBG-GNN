@@ -1,0 +1,50 @@
+fold 0: 4,414,922 unitigs, 236,412,365 solid 31-mers, 3,139,429 links (118s)
+fold 0: counted 64 swabs (2042s); median mapped fraction 0.495
+fold 0 done (2102s): {'unitigs': 4414922, 'solid_kmers': 236412365, 'links': 3128028, 'components': 3096828, 'largest_component_unitigs': 257620, 'unitigs_in_singletons': 3012071, 'median_mapped_fraction': 0.4950057022007297}
+  sgc_cv->unitig, sgc_perm_cv->unitig
+fold 1: 4,432,332 unitigs, 241,562,863 solid 31-mers, 3,054,556 links (121s)
+fold 1: counted 64 swabs (2034s); median mapped fraction 0.487
+fold 1 done (2095s): {'unitigs': 4432332, 'solid_kmers': 241562863, 'links': 3042728, 'components': 3159723, 'largest_component_unitigs': 299988, 'unitigs_in_singletons': 3071196, 'median_mapped_fraction': 0.48732046558483266}
+  sgc_cv->sgc_r1, sgc_perm_cv->sgc_perm_r1
+fold 2: 4,340,861 unitigs, 236,323,454 solid 31-mers, 3,041,254 links (117s)
+fold 2: counted 64 swabs (2084s); median mapped fraction 0.480
+fold 2 done (2148s): {'unitigs': 4340861, 'solid_kmers': 236323454, 'links': 3029194, 'components': 3065000, 'largest_component_unitigs': 246936, 'unitigs_in_singletons': 2979305, 'median_mapped_fraction': 0.48041954654651225}
+  sgc_cv->unitig, sgc_perm_cv->unitig
+fold 3: 4,483,301 unitigs, 238,708,892 solid 31-mers, 3,256,326 links (127s)
+fold 3: counted 64 swabs (2145s); median mapped fraction 0.474
+fold 3 done (2208s): {'unitigs': 4483301, 'solid_kmers': 238708892, 'links': 3244654, 'components': 3117473, 'largest_component_unitigs': 253410, 'unitigs_in_singletons': 3031336, 'median_mapped_fraction': 0.4735178873424549}
+  sgc_cv->unitig, sgc_perm_cv->unitig
+fold 4: 4,622,149 unitigs, 248,864,515 solid 31-mers, 3,275,117 links (129s)
+fold 4: counted 64 swabs (2119s); median mapped fraction 0.496
+fold 4 done (2184s): {'unitigs': 4622149, 'solid_kmers': 248864515, 'links': 3262992, 'components': 3252110, 'largest_component_unitigs': 303651, 'unitigs_in_singletons': 3158582, 'median_mapped_fraction': 0.4960369805090383}
+  sgc_cv->unitig, sgc_perm_cv->unitig
+kmer31           58/64  log-loss 0.333  brier 0.165
+unitig           57/64  log-loss 0.235  brier 0.148
+random_groups    53/64  log-loss 0.590  brier 0.251
+sgc_r1           57/64  log-loss 0.254  brier 0.158
+sgc_perm_r1      57/64  log-loss 0.236  brier 0.149
+sgc_r2           57/64  log-loss 0.261  brier 0.161
+sgc_perm_r2      57/64  log-loss 0.236  brier 0.149
+sgc_r4           57/64  log-loss 0.271  brier 0.166
+sgc_perm_r4      57/64  log-loss 0.235  brier 0.148
+sgc_r8           57/64  log-loss 0.281  brier 0.171
+sgc_perm_r8      57/64  log-loss 0.234  brier 0.147
+component        56/64  log-loss 0.492  brier 0.229
+component_rand   57/64  log-loss 0.248  brier 0.129
+sgc_cv           57/64  log-loss 0.238  brier 0.148
+sgc_perm_cv      57/64  log-loss 0.236  brier 0.148
+ref_counts_5     54/64  log-loss 0.469  brier 0.216
+ref_counts_6     53/64  log-loss 0.470  brier 0.222
+ref_cosine_21    56/64  log-loss 0.716  brier 0.361
+unitig vs kmer31 (compaction vs its own 31-mers): -1.6 pp [-6.1, +3.1]
+unitig vs random_groups (real unitigs vs random same-size groups): +6.2 pp [+1.5, +12.5]
+sgc_cv vs sgc_perm_cv (smoothing on the real vs a permuted graph): +0.0 pp [+0.0, +0.0]
+sgc_cv vs unitig (does smoothing add to unitig coverage?): +0.0 pp [+0.0, +0.0]
+component vs component_rand (graph components vs random groups): -1.6 pp [-10.9, +7.6]
+component vs unitig: -1.6 pp [-12.0, +8.0]
+unitig vs ref_counts_6: +6.2 pp [-1.8, +15.3]
+sgc_cv vs ref_counts_6: +6.2 pp [-1.8, +15.3]
+component vs ref_counts_6: +4.7 pp [-7.0, +16.2]
+unitig vs ref_cosine_21: +1.6 pp [-7.4, +11.0]
+sgc_cv vs ref_cosine_21: +1.6 pp [-7.4, +11.0]
+component vs ref_cosine_21: +0.0 pp [-10.4, +9.9]

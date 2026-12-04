@@ -1,0 +1,14 @@
+{
+  "cohort_sha256": "4d6bf369c167cc3046af2c222530158eb20dd5937ffe6756adf1ac8f19f675d3",
+  "source": "original ENA paired FASTQ, MD5 verified",
+  "order": "fastp then strict GRCh38 host screen then 100000 retained pairs",
+  "fastp_version": "fastp 1.4.0",
+  "fastp_options": [
+    "--detect_adapter_for_pe",
+    "--trim_poly_g",
+    "--trim_poly_x",
+    "--disable_quality_filtering",
+    "--disable_length_filtering"
+  ],
+  "reference_index_sha256s": "2014c1378f48603d2db63c9e3d514d8330cfe0395d03580a168746319383f7c3"
+}

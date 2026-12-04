@@ -1,0 +1,85 @@
+12/01/2026 01:31:34 AM - kneaddata.knead_data - INFO: Running kneaddata v0.12.0
+12/01/2026 01:31:34 AM - kneaddata.knead_data - INFO: Output files will be written to: /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5
+12/01/2026 01:31:34 AM - kneaddata.knead_data - DEBUG: Running with the following arguments: 
+verbose = False
+input1 = /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed1.fastq
+input2 = /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed2.fastq
+unpaired = None
+output_dir = /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5
+scratch_dir = 
+reference_db = /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/data/reference/GRCh38_noalt_as
+bypass_trim = True
+output_prefix = screened
+threads = 4
+processes = 1
+trimmomatic_quality_scores = -phred33
+bmtagger = False
+bypass_trf = True
+run_trf = False
+fastqc_start = False
+fastqc_end = False
+store_temp_output = False
+remove_intermediate_output = True
+cat_final_output = False
+log_level = DEBUG
+log = /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/logs/SRR27257637.kneaddata.1.log
+trimmomatic_path = None
+run_trim_repetitive = False
+max_memory = 500m
+trimmomatic_options = None
+sequencer_source = NexteraPE
+bowtie2_path = /home/sysbio/miniforge3/envs/darkqtl/bin/bowtie2
+bowtie2_options = --very-sensitive-local --phred33
+decontaminate_pairs = strict
+reorder = False
+serial = False
+bmtagger_path = None
+trf_path = None
+match = 2
+mismatch = 7
+delta = 7
+pm = 80
+pi = 10
+minscore = 50
+maxperiod = 500
+fastqc_path = None
+remove_temp_output = True
+input = /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed1.fastq /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed2.fastq
+discordant = True
+
+12/01/2026 01:31:34 AM - kneaddata.utilities - INFO: READ COUNT: raw pair1 : Initial number of reads ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed1.fastq ): 143029.0
+12/01/2026 01:31:34 AM - kneaddata.utilities - INFO: READ COUNT: raw pair2 : Initial number of reads ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed2.fastq ): 143029.0
+12/01/2026 01:31:34 AM - kneaddata.knead_data - INFO: Bypass trimming
+12/01/2026 01:31:34 AM - kneaddata.utilities - INFO: READ COUNT: trimmed single : Total reads after trimming ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed1.fastq ): 143029.0
+12/01/2026 01:31:34 AM - kneaddata.utilities - INFO: READ COUNT: trimmed single : Total reads after trimming ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed2.fastq ): 143029.0
+12/01/2026 01:31:34 AM - kneaddata.run - INFO: Decontaminating ...
+12/01/2026 01:31:34 AM - kneaddata.utilities - DEBUG: Checking input file to bowtie2 : /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed1.fastq
+12/01/2026 01:31:34 AM - kneaddata.utilities - DEBUG: Checking input file to bowtie2 : /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed2.fastq
+12/01/2026 01:31:34 AM - kneaddata.utilities - INFO: Running bowtie2 ... 
+12/01/2026 01:31:34 AM - kneaddata.utilities - INFO: Execute command: kneaddata_bowtie2_discordant_pairs --bowtie2 /home/sysbio/miniforge3/envs/darkqtl/bin/bowtie2 --threads 4 -x /home/sysbio/metagenomics-feasibility/DBG-GNN-Manuscript/MetaSUB-benchmark/data/reference/GRCh38_noalt_as --mode strict --bowtie2-options "--very-sensitive-local --phred33" -1 /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed1.fastq -2 /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/trimmed2.fastq --un-pair /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_clean_%.fastq --al-pair /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_contam_%.fastq --un-single /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_%_clean.fastq --al-single /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_%_contam.fastq -S /dev/null
+12/01/2026 01:31:50 AM - kneaddata.utilities - DEBUG: b"Warning: skipping read 'SRR27257637.21994591/1' because length (1) <= # seed mismatches (0)\nWarning: skipping read 'SRR27257637.21994591/1' because it was < 2 characters long\nWarning: skipping read 'SRR27257637.35993748/1' because length (1) <= # seed mismatches (0)\nWarning: skipping read 'SRR27257637.35993748/1' because it was < 2 characters long\nWarning: skipping read 'SRR27257637.43879003/1' because length (1) <= # seed mismatches (0)\nWarning: skipping read 'SRR27257637.43879003/1' because it was < 2 characters long\nWarning: skipping read 'SRR27257637.4956720/2' because length (1) <= # seed mismatches (0)\nWarning: skipping read 'SRR27257637.4956720/2' because it was < 2 characters long\nWarning: skipping read 'SRR27257637.10389803/2' because length (1) <= # seed mismatches (0)\nWarning: skipping read 'SRR27257637.10389803/2' because it was < 2 characters long\nWarning: skipping read 'SRR27257637.19776155/2' because length (1) <= # seed mismatches (0)\nWarning: skipping read 'SRR27257637.19776155/2' because it was < 2 characters long\nWarning: skipping read 'SRR27257637.35893143/2' because length (1) <= # seed mismatches (0)\nWarning: skipping read 'SRR27257637.35893143/2' because it was < 2 characters long\n286058 reads; of these:\n  286058 (100.00%) were unpaired; of these:\n    203405 (71.11%) aligned 0 times\n    44346 (15.50%) aligned exactly 1 time\n    38307 (13.39%) aligned >1 times\n28.89% overall alignment rate\npair1_aligned : 43594\npair2_aligned : 43594\npair1_unaligned : 99435\npair2_unaligned : 99435\norphan1_aligned : 0\norphan2_aligned : 0\norphan1_unaligned : 0\norphan2_unaligned : 0\n"
+12/01/2026 01:31:50 AM - kneaddata.utilities - DEBUG: Checking output file from bowtie2 : /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_clean_1.fastq
+12/01/2026 01:31:50 AM - kneaddata.utilities - DEBUG: Checking output file from bowtie2 : /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_clean_2.fastq
+12/01/2026 01:31:50 AM - kneaddata.run - INFO: Total contaminate sequences in file ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_contam_1.fastq ) : 43594.0
+12/01/2026 01:31:50 AM - kneaddata.run - INFO: Total contaminate sequences in file ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_contam_2.fastq ) : 43594.0
+12/01/2026 01:31:50 AM - kneaddata.run - INFO: Total contaminate sequences in file ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_1_contam.fastq ) : 0.0
+12/01/2026 01:31:50 AM - kneaddata.run - INFO: Total contaminate sequences in file ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_2_contam.fastq ) : 0.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: decontaminated GRCh38_noalt_as pair1 : Total reads after removing those found in reference database ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_clean_1.fastq ): 99435.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: decontaminated GRCh38_noalt_as pair2 : Total reads after removing those found in reference database ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_clean_2.fastq ): 99435.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: final pair1 : Total reads after merging results from multiple databases ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_paired_1.fastq ): 99435.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: final pair2 : Total reads after merging results from multiple databases ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_paired_2.fastq ): 99435.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - WARNING: Unable to remove file: /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_clean_1.fastq
+12/01/2026 01:31:50 AM - kneaddata.utilities - WARNING: Unable to remove file: /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_paired_clean_2.fastq
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: decontaminated GRCh38_noalt_as orphan1 : Total reads after removing those found in reference database ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_1_clean.fastq ): 0.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: final orphan1 : Total reads after merging results from multiple databases ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_unmatched_1.fastq ): 0.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - WARNING: Unable to remove file: /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_1_clean.fastq
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: decontaminated GRCh38_noalt_as orphan2 : Total reads after removing those found in reference database ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_2_clean.fastq ): 0.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - INFO: READ COUNT: final orphan2 : Total reads after merging results from multiple databases ( /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_unmatched_2.fastq ): 0.0
+12/01/2026 01:31:50 AM - kneaddata.utilities - WARNING: Unable to remove file: /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_GRCh38_noalt_as_bowtie2_unmatched_2_clean.fastq
+12/01/2026 01:31:50 AM - kneaddata.knead_data - INFO: 
+Final output files created: 
+/home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_paired_1.fastq
+/home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_paired_2.fastq
+/home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_unmatched_1.fastq
+/home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257637_giad_9y5/screened_unmatched_2.fastq
+

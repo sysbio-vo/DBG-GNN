@@ -1,0 +1,97 @@
+{
+  "benchmark": {
+    "kmer31_full": {
+      "correct": 58,
+      "n": 64,
+      "log_loss": 0.33821341265593674,
+      "C": [
+        100000.0,
+        100000.0,
+        100000.0,
+        100000.0,
+        100000.0
+      ]
+    },
+    "kmer31": {
+      "correct": 58,
+      "log_loss": 0.3331316033187268
+    },
+    "kmer31 vs kmer31_full": {
+      "diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "a_only_correct": 0,
+      "b_only_correct": 0
+    },
+    "unitig": {
+      "correct": 57,
+      "log_loss": 0.23529215914022006
+    },
+    "unitig vs kmer31_full": {
+      "diff": -0.015625,
+      "ci_low": -0.06066176470588235,
+      "ci_high": 0.03125,
+      "a_only_correct": 1,
+      "b_only_correct": 2
+    },
+    "random_groups": {
+      "correct": 53,
+      "log_loss": 0.5896120878992954
+    },
+    "random_groups vs kmer31_full": {
+      "diff": -0.078125,
+      "ci_low": -0.14131944444444444,
+      "ci_high": -0.016666666666666666,
+      "a_only_correct": 1,
+      "b_only_correct": 6
+    }
+  },
+  "within_flowcell": {
+    "kmer31_full": {
+      "correct": 23,
+      "n": 27,
+      "log_loss": 0.39626571117410136,
+      "C": [
+        10,
+        10,
+        100,
+        10,
+        100000.0
+      ]
+    },
+    "kmer31": {
+      "correct": 23,
+      "log_loss": 0.3954130271119595
+    },
+    "kmer31 vs kmer31_full": {
+      "diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "a_only_correct": 0,
+      "b_only_correct": 0
+    },
+    "unitig": {
+      "correct": 25,
+      "log_loss": 0.16335202888731942
+    },
+    "unitig vs kmer31_full": {
+      "diff": 0.07407407407407407,
+      "ci_low": 0.0,
+      "ci_high": 0.16296296296296295,
+      "a_only_correct": 2,
+      "b_only_correct": 0
+    },
+    "random_groups": {
+      "correct": 23,
+      "log_loss": 0.2768967292224882
+    },
+    "random_groups vs kmer31_full": {
+      "diff": 0.0,
+      "ci_low": -0.13800705467372132,
+      "ci_high": 0.1222222222222222,
+      "a_only_correct": 2,
+      "b_only_correct": 2
+    }
+  },
+  "script_sha256": "456e7f17383a4fb2e7805ee4f8b706127be3e9d27ccb1765eeb487f3651250cd"
+}

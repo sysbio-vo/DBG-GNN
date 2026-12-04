@@ -1,0 +1,55 @@
+Detecting adapter sequence for read1...
+>Illumina Paired End Adapter 2
+GATCGGAAGAGCGGTTCAGCAGGAATGCCGAG
+
+Detecting adapter sequence for read2...
+>Nextera_LMP_Read2_External_Adapter
+GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 20780
+total bases: 3137780
+Q20 bases: 3137780(100%)
+Q30 bases: 3137780(100%)
+Q40 bases: 0(0%)
+
+Read2 before filtering:
+total reads: 20780
+total bases: 3137780
+Q20 bases: 3137780(100%)
+Q30 bases: 3137780(100%)
+Q40 bases: 0(0%)
+
+Read1 after filtering:
+total reads: 17263
+total bases: 2114131
+Q20 bases: 2114131(100%)
+Q30 bases: 2114131(100%)
+Q40 bases: 0(0%)
+
+Read2 after filtering:
+total reads: 17263
+total bases: 2110289
+Q20 bases: 2110289(100%)
+Q30 bases: 2110289(100%)
+Q40 bases: 0(0%)
+
+Filtering result:
+reads passed filter: 34526
+reads failed due to low quality: 0
+reads failed due to too many N: 0
+reads failed due to adapter dimer: 5534
+reads with adapter trimmed: 20712
+bases trimmed due to adapters: 1929736
+reads with polyX in 3' end: 163
+bases trimmed in polyX tail: 2291
+
+Duplication rate: 0.0240616%
+
+Insert size peak (evaluated by paired-end reads): 139
+
+JSON report: /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/logs/SRR27257729.fastp.2.json
+HTML report: /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257729_0z1ls037/fastp.html
+
+fastp -i /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257729_0z1ls037/in1.fastq -I /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257729_0z1ls037/in2.fastq -o /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257729_0z1ls037/trimmed1.fastq -O /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257729_0z1ls037/trimmed2.fastq --detect_adapter_for_pe --trim_poly_g --trim_poly_x --disable_quality_filtering --disable_length_filtering --thread 2 --json /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/logs/SRR27257729.fastp.2.json --html /home/sysbio/metagenomics-feasibility/adapter_trim_rerun/raw_then_trim/data/downloads/SRR27257729_0z1ls037/fastp.html 
+fastp v1.4.0, time used: 1 seconds

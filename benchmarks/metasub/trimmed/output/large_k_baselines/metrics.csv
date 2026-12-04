@@ -1,0 +1,25 @@
+model,classifier,correct,n,accuracy,correct_Berlin,correct_New York,correct_Sacramento,correct_Santiago
+paper_counts_5,klr,46,64,0.71875,10,13,14,9
+paper_counts_6,klr,52,64,0.8125,13,14,14,11
+counts_4,klr,54,64,0.84375,14,14,13,13
+counts_4,1nn,52,64,0.8125,12,15,13,12
+counts_5,klr,54,64,0.84375,14,14,13,13
+counts_5,1nn,52,64,0.8125,12,15,13,12
+counts_6,klr,53,64,0.828125,13,14,13,13
+counts_6,1nn,53,64,0.828125,12,15,13,13
+counts_8,klr,54,64,0.84375,14,14,13,13
+counts_8,1nn,52,64,0.8125,12,15,13,12
+counts_10,klr,54,64,0.84375,13,14,14,13
+counts_10,1nn,48,64,0.75,8,14,14,12
+counts_12,klr,49,64,0.765625,9,15,15,10
+counts_12,1nn,46,64,0.71875,9,14,14,9
+presence_10,klr,27,64,0.421875,9,4,10,4
+presence_10,1nn,26,64,0.40625,3,3,14,6
+presence_12,klr,45,64,0.703125,7,15,14,9
+presence_12,1nn,49,64,0.765625,9,14,14,12
+counts_12+presence_12,klr,47,64,0.734375,8,15,14,10
+counts_12+presence_12,1nn,47,64,0.734375,9,14,14,10
+jaccard_21,klr,51,64,0.796875,11,12,15,13
+jaccard_21,1nn,51,64,0.796875,15,14,10,12
+cosine_21,klr,56,64,0.875,12,15,16,13
+cosine_21,1nn,50,64,0.78125,13,16,7,14

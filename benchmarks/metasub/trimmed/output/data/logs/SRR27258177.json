@@ -1,0 +1,36 @@
+{
+  "run_id": "SRR27258177",
+  "source_pairs": 2853723,
+  "screened_pairs": 249866,
+  "passed_pairs": 115369,
+  "retained_pairs": 100000,
+  "batches": [
+    {
+      "screened": 150000,
+      "passed": 69259,
+      "log": "SRR27258177.kneaddata.1.log",
+      "fastp_report": "SRR27258177.fastp.1.json",
+      "fastp_passing_pairs": 149008,
+      "adapter_trimmed_reads": 143361
+    },
+    {
+      "screened": 99866,
+      "passed": 46110,
+      "log": "SRR27258177.kneaddata.2.log",
+      "fastp_report": "SRR27258177.fastp.2.json",
+      "fastp_passing_pairs": 99189,
+      "adapter_trimmed_reads": 95738
+    }
+  ],
+  "seed": "294236568255542389097085434268323745721",
+  "rng": "NumPy PCG64; shuffled source ordinal array",
+  "numpy": "2.4.6",
+  "reference": "GRCh38_noalt_as",
+  "bowtie2_options": "--very-sensitive-local",
+  "preprocessing": "fastp 1.4.0: paired adapter detection, polyG/polyX tail trimming, no quality filter; then KneadData strict GRCh38 host screen",
+  "host_filter": "KneadData --decontaminate-pairs strict --bypass-trim --bypass-trf",
+  "sha256_r1": "896b8db0b8b7077f80fb6c9f4a766ca9237a88254f00ffe426dc211d40976504",
+  "sha256_r2": "95efff9866db373b04f43f47eb8db8627bddc4ba5da0af61dca950404698d604",
+  "wall_seconds": 54.94,
+  "max_child_rss_kib": 3430876
+}

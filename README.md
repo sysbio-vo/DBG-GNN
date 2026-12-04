@@ -44,3 +44,5 @@ Explore other parameters via `python train_gnn_cli.py --help`.
 ## Four-city geolocation benchmark
 
 [Reproduce the four-city MetaSUB benchmark](benchmarks/metasub/README.md) for the public cohort, host screening, fixed GCN/GAT sweep and matched sequence-count baselines.
+
+The manuscript analysis (adapter-trimmed reads, graph-structure tests, and the scripts for every figure and table) is in [benchmarks/metasub/trimmed](benchmarks/metasub/trimmed/README.md) and [benchmarks/metasub/manuscript](benchmarks/metasub/manuscript/README.md).

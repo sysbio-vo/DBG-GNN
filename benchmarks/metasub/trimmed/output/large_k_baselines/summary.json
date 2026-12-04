@@ -1,0 +1,89 @@
+{
+  "anchor_matching_predictions_of_64": {
+    "counts_5mer": 64,
+    "counts_6mer": 64
+  },
+  "contrasts": {
+    "presence_12 vs counts_12 (k=11 topology vs its edge weights)": {
+      "a": "presence_12/klr",
+      "b": "counts_12/klr",
+      "diff": -0.0625,
+      "ci_low": -0.12723214285714285,
+      "ci_high": -0.014705882352941176,
+      "a_only_correct": 0,
+      "b_only_correct": 4
+    },
+    "counts_12+presence_12 vs counts_12 (topology added to counts)": {
+      "a": "counts_12+presence_12/klr",
+      "b": "counts_12/klr",
+      "diff": -0.03125,
+      "ci_low": -0.08298319327731092,
+      "ci_high": 0.0,
+      "a_only_correct": 0,
+      "b_only_correct": 2
+    },
+    "presence_10 vs counts_10 (k=9 topology vs its edge weights)": {
+      "a": "presence_10/klr",
+      "b": "counts_10/klr",
+      "diff": -0.421875,
+      "ci_low": -0.564500831582633,
+      "ci_high": -0.2779258578431375,
+      "a_only_correct": 4,
+      "b_only_correct": 31
+    },
+    "counts_12 vs counts_6 (k=11 edge weights vs 6-mers)": {
+      "a": "counts_12/klr",
+      "b": "counts_6/klr",
+      "diff": -0.0625,
+      "ci_low": -0.14479166666666665,
+      "ci_high": 0.024702380952380955,
+      "a_only_correct": 4,
+      "b_only_correct": 8
+    },
+    "counts_6 tuned vs paper_counts_6": {
+      "a": "counts_6/klr",
+      "b": "paper_counts_6/klr",
+      "diff": 0.015625,
+      "ci_low": -0.06496991175856308,
+      "ci_high": 0.09402471021303256,
+      "a_only_correct": 5,
+      "b_only_correct": 4
+    },
+    "jaccard_21 vs counts_6": {
+      "a": "jaccard_21/klr",
+      "b": "counts_6/klr",
+      "diff": -0.03125,
+      "ci_low": -0.13392857142857142,
+      "ci_high": 0.078125,
+      "a_only_correct": 6,
+      "b_only_correct": 8
+    },
+    "cosine_21 vs counts_6": {
+      "a": "cosine_21/klr",
+      "b": "counts_6/klr",
+      "diff": 0.046875,
+      "ci_low": -0.05300551470588234,
+      "ci_high": 0.14791666666666664,
+      "a_only_correct": 7,
+      "b_only_correct": 4
+    }
+  },
+  "sketch": {
+    "k": 21,
+    "scaled": 50,
+    "median_hashes": 460912.5
+  },
+  "C_grid": [
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000.0,
+    10000.0,
+    100000.0
+  ],
+  "seed": 2020,
+  "cohort_sha256": "4d6bf369c167cc3046af2c222530158eb20dd5937ffe6756adf1ac8f19f675d3",
+  "script_sha256": "715a24b7bc2797ff9ea50edc9dc156f8c46adbec53e52ed2de544f73b9212839"
+}

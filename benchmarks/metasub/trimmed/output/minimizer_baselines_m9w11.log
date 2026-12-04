@@ -1,0 +1,28 @@
+|U| = 164,005 minimizers; median edges (>=2) per swab 310,581
+kernels built in 48s
+fold 0 nodes_std: C=10000
+fold 0 nodes_cos: C=100000
+fold 0 edges_cos: C=100000
+fold 0 edges2_cos: C=100000
+fold 1 nodes_std: C=10000
+fold 1 nodes_cos: C=100000
+fold 1 edges_cos: C=100000
+fold 1 edges2_cos: C=100000
+fold 2 nodes_std: C=1000
+fold 2 nodes_cos: C=100000
+fold 2 edges_cos: C=100000
+fold 2 edges2_cos: C=100000
+fold 3 nodes_std: C=1000
+fold 3 nodes_cos: C=10000
+fold 3 edges_cos: C=100000
+fold 3 edges2_cos: C=10000
+fold 4 nodes_std: C=10000
+fold 4 nodes_cos: C=100000
+fold 4 edges_cos: C=100000
+fold 4 edges2_cos: C=100000
+nodes_std                50/64
+nodes_cos                51/64
+edges_cos                51/64
+edges2_cos               51/64
+edges_cos vs nodes_cos (adjacency counts vs node counts, linear): +0.0 pp [-8.2, +8.6]
+edges2_cos vs nodes_cos: +0.0 pp [-6.0, +6.2]

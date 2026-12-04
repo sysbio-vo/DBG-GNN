@@ -1,0 +1,13 @@
+pairs_per_swab,model,correct,n
+12500,counts_6,53,64
+12500,counts_12,41,64
+12500,presence_12,43,64
+25000,counts_6,53,64
+25000,counts_12,44,64
+25000,presence_12,44,64
+50000,counts_6,53,64
+50000,counts_12,46,64
+50000,presence_12,45,64
+100000,counts_6,53,64
+100000,counts_12,49,64
+100000,presence_12,45,64

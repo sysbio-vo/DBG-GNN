@@ -1,0 +1,482 @@
+/home/sysbio/metagenomics-feasibility/adapter_trim_rerun/dbg_gcn_fixed.py:64: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  return prob, float(loss), train_acc
+gcn_real_k4 fold 0 seed 0: loss 0.220 train acc 1.00 (3.8s)
+gcn_real_k4 fold 0 seed 1: loss 0.201 train acc 0.96 (3.1s)
+gcn_real_k4 fold 0 seed 2: loss 0.650 train acc 0.98 (3.5s)
+gcn_real_k4 fold 0 seed 3: loss 0.118 train acc 0.98 (2.9s)
+gcn_real_k4 fold 0 seed 4: loss 0.363 train acc 0.82 (3.3s)
+gcn_real_k4 fold 0 seed 5: loss 0.310 train acc 0.88 (3.0s)
+gcn_real_k4 fold 0 seed 6: loss 0.142 train acc 1.00 (3.2s)
+gcn_real_k4 fold 0 seed 7: loss 0.236 train acc 0.90 (3.1s)
+gcn_real_k4 fold 0 seed 8: loss 0.550 train acc 0.78 (3.3s)
+gcn_real_k4 fold 0 seed 9: loss 0.202 train acc 0.90 (3.2s)
+gcn_perm_k4 fold 0 seed 0: loss 0.349 train acc 0.88 (3.4s)
+gcn_perm_k4 fold 0 seed 1: loss 0.299 train acc 0.86 (3.5s)
+gcn_perm_k4 fold 0 seed 2: loss 0.437 train acc 0.92 (3.3s)
+gcn_perm_k4 fold 0 seed 3: loss 0.455 train acc 0.76 (3.4s)
+gcn_perm_k4 fold 0 seed 4: loss 0.243 train acc 0.92 (3.3s)
+gcn_perm_k4 fold 0 seed 5: loss 0.322 train acc 0.86 (3.3s)
+gcn_perm_k4 fold 0 seed 6: loss 0.261 train acc 0.86 (3.3s)
+gcn_perm_k4 fold 0 seed 7: loss 0.278 train acc 0.82 (3.3s)
+gcn_perm_k4 fold 0 seed 8: loss 0.228 train acc 0.96 (3.1s)
+gcn_perm_k4 fold 0 seed 9: loss 0.756 train acc 0.69 (3.3s)
+gcn_noedge_k4 fold 0 seed 0: loss 0.215 train acc 0.92 (3.4s)
+gcn_noedge_k4 fold 0 seed 1: loss 0.195 train acc 0.96 (2.9s)
+gcn_noedge_k4 fold 0 seed 2: loss 0.092 train acc 0.94 (3.0s)
+gcn_noedge_k4 fold 0 seed 3: loss 0.330 train acc 0.88 (3.0s)
+gcn_noedge_k4 fold 0 seed 4: loss 0.071 train acc 0.96 (2.8s)
+gcn_noedge_k4 fold 0 seed 5: loss 0.259 train acc 0.92 (3.0s)
+gcn_noedge_k4 fold 0 seed 6: loss 0.048 train acc 1.00 (2.8s)
+gcn_noedge_k4 fold 0 seed 7: loss 0.092 train acc 0.98 (2.8s)
+gcn_noedge_k4 fold 0 seed 8: loss 0.009 train acc 1.00 (3.0s)
+gcn_noedge_k4 fold 0 seed 9: loss 0.216 train acc 0.86 (3.0s)
+gcn_real_k4 fold 1 seed 0: loss 0.170 train acc 0.96 (3.3s)
+gcn_real_k4 fold 1 seed 1: loss 0.245 train acc 0.84 (3.4s)
+gcn_real_k4 fold 1 seed 2: loss 0.226 train acc 0.92 (3.3s)
+gcn_real_k4 fold 1 seed 3: loss 0.245 train acc 0.94 (3.3s)
+gcn_real_k4 fold 1 seed 4: loss 0.090 train acc 0.96 (3.4s)
+gcn_real_k4 fold 1 seed 5: loss 0.184 train acc 0.94 (3.2s)
+gcn_real_k4 fold 1 seed 6: loss 0.219 train acc 0.86 (3.1s)
+gcn_real_k4 fold 1 seed 7: loss 0.139 train acc 0.94 (3.4s)
+gcn_real_k4 fold 1 seed 8: loss 0.258 train acc 0.92 (3.6s)
+gcn_real_k4 fold 1 seed 9: loss 0.137 train acc 0.94 (3.3s)
+gcn_perm_k4 fold 1 seed 0: loss 0.307 train acc 0.82 (3.4s)
+gcn_perm_k4 fold 1 seed 1: loss 0.451 train acc 0.86 (3.3s)
+gcn_perm_k4 fold 1 seed 2: loss 0.381 train acc 0.86 (3.2s)
+gcn_perm_k4 fold 1 seed 3: loss 0.408 train acc 0.90 (3.3s)
+gcn_perm_k4 fold 1 seed 4: loss 0.285 train acc 0.88 (3.2s)
+gcn_perm_k4 fold 1 seed 5: loss 0.306 train acc 0.84 (3.4s)
+gcn_perm_k4 fold 1 seed 6: loss 0.234 train acc 0.92 (3.5s)
+gcn_perm_k4 fold 1 seed 7: loss 0.356 train acc 0.90 (3.4s)
+gcn_perm_k4 fold 1 seed 8: loss 0.465 train acc 0.82 (3.5s)
+gcn_perm_k4 fold 1 seed 9: loss 0.408 train acc 0.84 (3.4s)
+gcn_noedge_k4 fold 1 seed 0: loss 0.773 train acc 0.80 (2.8s)
+gcn_noedge_k4 fold 1 seed 1: loss 0.140 train acc 0.96 (3.0s)
+gcn_noedge_k4 fold 1 seed 2: loss 0.287 train acc 0.84 (3.1s)
+gcn_noedge_k4 fold 1 seed 3: loss 0.312 train acc 0.94 (3.1s)
+gcn_noedge_k4 fold 1 seed 4: loss 0.135 train acc 0.94 (2.8s)
+gcn_noedge_k4 fold 1 seed 5: loss 0.158 train acc 0.96 (4.0s)
+gcn_noedge_k4 fold 1 seed 6: loss 0.185 train acc 0.96 (3.9s)
+gcn_noedge_k4 fold 1 seed 7: loss 0.169 train acc 0.98 (3.3s)
+gcn_noedge_k4 fold 1 seed 8: loss 0.162 train acc 0.96 (3.0s)
+gcn_noedge_k4 fold 1 seed 9: loss 0.138 train acc 0.96 (2.7s)
+gcn_real_k4 fold 2 seed 0: loss 0.424 train acc 0.90 (3.3s)
+gcn_real_k4 fold 2 seed 1: loss 0.309 train acc 0.88 (3.8s)
+gcn_real_k4 fold 2 seed 2: loss 0.173 train acc 0.90 (3.4s)
+gcn_real_k4 fold 2 seed 3: loss 0.309 train acc 0.88 (3.5s)
+gcn_real_k4 fold 2 seed 4: loss 0.312 train acc 0.80 (3.5s)
+gcn_real_k4 fold 2 seed 5: loss 0.722 train acc 0.90 (3.6s)
+gcn_real_k4 fold 2 seed 6: loss 0.361 train acc 0.86 (3.6s)
+gcn_real_k4 fold 2 seed 7: loss 0.367 train acc 0.86 (3.5s)
+gcn_real_k4 fold 2 seed 8: loss 0.339 train acc 0.92 (3.3s)
+gcn_real_k4 fold 2 seed 9: loss 0.509 train acc 0.82 (3.4s)
+gcn_perm_k4 fold 2 seed 0: loss 0.427 train acc 0.80 (3.7s)
+gcn_perm_k4 fold 2 seed 1: loss 0.482 train acc 0.88 (3.6s)
+gcn_perm_k4 fold 2 seed 2: loss 0.735 train acc 0.70 (3.3s)
+gcn_perm_k4 fold 2 seed 3: loss 0.536 train acc 0.74 (3.6s)
+gcn_perm_k4 fold 2 seed 4: loss 0.480 train acc 0.80 (3.9s)
+gcn_perm_k4 fold 2 seed 5: loss 0.541 train acc 0.78 (3.6s)
+gcn_perm_k4 fold 2 seed 6: loss 0.442 train acc 0.90 (3.4s)
+gcn_perm_k4 fold 2 seed 7: loss 0.406 train acc 0.86 (3.5s)
+gcn_perm_k4 fold 2 seed 8: loss 0.540 train acc 0.74 (3.5s)
+gcn_perm_k4 fold 2 seed 9: loss 0.500 train acc 0.70 (3.4s)
+gcn_noedge_k4 fold 2 seed 0: loss 0.328 train acc 0.88 (2.9s)
+gcn_noedge_k4 fold 2 seed 1: loss 0.383 train acc 0.86 (3.2s)
+gcn_noedge_k4 fold 2 seed 2: loss 0.153 train acc 0.98 (2.9s)
+gcn_noedge_k4 fold 2 seed 3: loss 0.269 train acc 0.94 (2.9s)
+gcn_noedge_k4 fold 2 seed 4: loss 0.539 train acc 0.78 (3.0s)
+gcn_noedge_k4 fold 2 seed 5: loss 0.224 train acc 0.94 (2.9s)
+gcn_noedge_k4 fold 2 seed 6: loss 0.223 train acc 0.90 (3.0s)
+gcn_noedge_k4 fold 2 seed 7: loss 0.277 train acc 0.90 (2.9s)
+gcn_noedge_k4 fold 2 seed 8: loss 0.393 train acc 0.84 (2.9s)
+gcn_noedge_k4 fold 2 seed 9: loss 0.352 train acc 0.90 (3.0s)
+gcn_real_k4 fold 3 seed 0: loss 0.370 train acc 0.80 (4.2s)
+gcn_real_k4 fold 3 seed 1: loss 0.230 train acc 0.86 (3.7s)
+gcn_real_k4 fold 3 seed 2: loss 0.426 train acc 0.82 (3.6s)
+gcn_real_k4 fold 3 seed 3: loss 0.312 train acc 0.84 (4.0s)
+gcn_real_k4 fold 3 seed 4: loss 0.330 train acc 0.86 (3.9s)
+gcn_real_k4 fold 3 seed 5: loss 0.509 train acc 0.75 (4.4s)
+gcn_real_k4 fold 3 seed 6: loss 0.385 train acc 0.86 (4.3s)
+gcn_real_k4 fold 3 seed 7: loss 0.398 train acc 0.84 (4.0s)
+gcn_real_k4 fold 3 seed 8: loss 0.294 train acc 0.90 (3.8s)
+gcn_real_k4 fold 3 seed 9: loss 0.400 train acc 0.88 (4.1s)
+gcn_perm_k4 fold 3 seed 0: loss 0.330 train acc 0.82 (3.9s)
+gcn_perm_k4 fold 3 seed 1: loss 0.367 train acc 0.84 (4.1s)
+gcn_perm_k4 fold 3 seed 2: loss 0.380 train acc 0.88 (3.9s)
+gcn_perm_k4 fold 3 seed 3: loss 0.628 train acc 0.76 (3.6s)
+gcn_perm_k4 fold 3 seed 4: loss 0.535 train acc 0.86 (3.5s)
+gcn_perm_k4 fold 3 seed 5: loss 0.250 train acc 0.90 (3.6s)
+gcn_perm_k4 fold 3 seed 6: loss 0.431 train acc 0.86 (3.8s)
+gcn_perm_k4 fold 3 seed 7: loss 0.452 train acc 0.86 (3.9s)
+gcn_perm_k4 fold 3 seed 8: loss 0.494 train acc 0.78 (4.0s)
+gcn_perm_k4 fold 3 seed 9: loss 0.462 train acc 0.82 (3.6s)
+gcn_noedge_k4 fold 3 seed 0: loss 0.304 train acc 0.90 (3.3s)
+gcn_noedge_k4 fold 3 seed 1: loss 0.257 train acc 0.92 (3.2s)
+gcn_noedge_k4 fold 3 seed 2: loss 0.329 train acc 0.80 (3.2s)
+gcn_noedge_k4 fold 3 seed 3: loss 0.354 train acc 0.84 (3.1s)
+gcn_noedge_k4 fold 3 seed 4: loss 0.415 train acc 0.86 (3.1s)
+gcn_noedge_k4 fold 3 seed 5: loss 0.281 train acc 0.94 (3.1s)
+gcn_noedge_k4 fold 3 seed 6: loss 0.430 train acc 0.82 (3.5s)
+gcn_noedge_k4 fold 3 seed 7: loss 0.237 train acc 0.92 (3.5s)
+gcn_noedge_k4 fold 3 seed 8: loss 0.374 train acc 0.94 (3.4s)
+gcn_noedge_k4 fold 3 seed 9: loss 0.575 train acc 0.82 (3.5s)
+gcn_real_k4 fold 4 seed 0: loss 0.201 train acc 0.92 (3.9s)
+gcn_real_k4 fold 4 seed 1: loss 0.132 train acc 0.94 (3.7s)
+gcn_real_k4 fold 4 seed 2: loss 0.183 train acc 0.94 (3.6s)
+gcn_real_k4 fold 4 seed 3: loss 0.341 train acc 0.91 (3.7s)
+gcn_real_k4 fold 4 seed 4: loss 0.251 train acc 0.96 (3.8s)
+gcn_real_k4 fold 4 seed 5: loss 0.397 train acc 0.96 (3.9s)
+gcn_real_k4 fold 4 seed 6: loss 0.174 train acc 0.89 (3.7s)
+gcn_real_k4 fold 4 seed 7: loss 0.274 train acc 0.92 (3.7s)
+gcn_real_k4 fold 4 seed 8: loss 0.514 train acc 0.94 (3.9s)
+gcn_real_k4 fold 4 seed 9: loss 0.258 train acc 0.92 (4.0s)
+gcn_perm_k4 fold 4 seed 0: loss 0.210 train acc 0.89 (4.1s)
+gcn_perm_k4 fold 4 seed 1: loss 0.243 train acc 0.89 (3.8s)
+gcn_perm_k4 fold 4 seed 2: loss 0.300 train acc 0.89 (3.7s)
+gcn_perm_k4 fold 4 seed 3: loss 0.376 train acc 0.85 (3.8s)
+gcn_perm_k4 fold 4 seed 4: loss 0.415 train acc 0.81 (3.5s)
+gcn_perm_k4 fold 4 seed 5: loss 0.297 train acc 0.89 (3.6s)
+gcn_perm_k4 fold 4 seed 6: loss 0.378 train acc 0.87 (3.6s)
+gcn_perm_k4 fold 4 seed 7: loss 0.273 train acc 0.92 (3.9s)
+gcn_perm_k4 fold 4 seed 8: loss 0.327 train acc 0.92 (3.5s)
+gcn_perm_k4 fold 4 seed 9: loss 0.292 train acc 0.91 (3.9s)
+gcn_noedge_k4 fold 4 seed 0: loss 0.301 train acc 0.89 (3.2s)
+gcn_noedge_k4 fold 4 seed 1: loss 0.164 train acc 0.94 (3.2s)
+gcn_noedge_k4 fold 4 seed 2: loss 0.110 train acc 0.96 (3.3s)
+gcn_noedge_k4 fold 4 seed 3: loss 0.160 train acc 0.92 (3.1s)
+gcn_noedge_k4 fold 4 seed 4: loss 0.228 train acc 0.96 (3.4s)
+gcn_noedge_k4 fold 4 seed 5: loss 0.174 train acc 0.91 (3.4s)
+gcn_noedge_k4 fold 4 seed 6: loss 0.178 train acc 0.94 (3.5s)
+gcn_noedge_k4 fold 4 seed 7: loss 0.287 train acc 0.89 (3.7s)
+gcn_noedge_k4 fold 4 seed 8: loss 0.131 train acc 0.96 (3.5s)
+gcn_noedge_k4 fold 4 seed 9: loss 0.250 train acc 0.92 (4.2s)
+gcn_real_k5 fold 0 seed 0: loss 0.236 train acc 0.92 (6.9s)
+gcn_real_k5 fold 0 seed 1: loss 0.191 train acc 0.96 (7.1s)
+gcn_real_k5 fold 0 seed 2: loss 0.129 train acc 0.92 (6.6s)
+gcn_real_k5 fold 0 seed 3: loss 0.305 train acc 0.96 (6.6s)
+gcn_real_k5 fold 0 seed 4: loss 0.428 train acc 0.86 (6.2s)
+gcn_real_k5 fold 0 seed 5: loss 0.384 train acc 0.96 (6.3s)
+gcn_real_k5 fold 0 seed 6: loss 0.201 train acc 0.96 (6.2s)
+gcn_real_k5 fold 0 seed 7: loss 0.146 train acc 0.98 (6.7s)
+gcn_real_k5 fold 0 seed 8: loss 0.402 train acc 0.84 (6.2s)
+gcn_real_k5 fold 0 seed 9: loss 0.273 train acc 1.00 (6.4s)
+gcn_perm_k5 fold 0 seed 0: loss 0.233 train acc 0.88 (6.3s)
+gcn_perm_k5 fold 0 seed 1: loss 0.198 train acc 0.92 (6.5s)
+gcn_perm_k5 fold 0 seed 2: loss 0.131 train acc 0.94 (6.6s)
+gcn_perm_k5 fold 0 seed 3: loss 0.324 train acc 0.94 (6.2s)
+gcn_perm_k5 fold 0 seed 4: loss 0.259 train acc 0.92 (6.3s)
+gcn_perm_k5 fold 0 seed 5: loss 0.222 train acc 0.86 (6.2s)
+gcn_perm_k5 fold 0 seed 6: loss 0.405 train acc 0.90 (6.2s)
+gcn_perm_k5 fold 0 seed 7: loss 0.305 train acc 0.88 (6.5s)
+gcn_perm_k5 fold 0 seed 8: loss 0.109 train acc 0.88 (6.4s)
+gcn_perm_k5 fold 0 seed 9: loss 0.470 train acc 0.90 (6.3s)
+gcn_noedge_k5 fold 0 seed 0: loss 0.311 train acc 0.88 (4.1s)
+gcn_noedge_k5 fold 0 seed 1: loss 0.186 train acc 0.96 (3.1s)
+gcn_noedge_k5 fold 0 seed 2: loss 0.153 train acc 0.92 (3.2s)
+gcn_noedge_k5 fold 0 seed 3: loss 0.293 train acc 0.90 (3.5s)
+gcn_noedge_k5 fold 0 seed 4: loss 0.451 train acc 0.92 (3.1s)
+gcn_noedge_k5 fold 0 seed 5: loss 0.213 train acc 0.96 (3.3s)
+gcn_noedge_k5 fold 0 seed 6: loss 0.161 train acc 0.90 (3.4s)
+gcn_noedge_k5 fold 0 seed 7: loss 0.167 train acc 0.94 (3.5s)
+gcn_noedge_k5 fold 0 seed 8: loss 0.107 train acc 0.96 (3.8s)
+gcn_noedge_k5 fold 0 seed 9: loss 0.230 train acc 0.82 (3.8s)
+gcn_real_k5 fold 1 seed 0: loss 0.235 train acc 0.92 (6.3s)
+gcn_real_k5 fold 1 seed 1: loss 1.124 train acc 0.86 (6.4s)
+gcn_real_k5 fold 1 seed 2: loss 0.243 train acc 0.94 (6.6s)
+gcn_real_k5 fold 1 seed 3: loss 0.240 train acc 0.92 (6.2s)
+gcn_real_k5 fold 1 seed 4: loss 0.302 train acc 0.92 (6.3s)
+gcn_real_k5 fold 1 seed 5: loss 0.268 train acc 0.92 (6.2s)
+gcn_real_k5 fold 1 seed 6: loss 0.287 train acc 0.92 (6.8s)
+gcn_real_k5 fold 1 seed 7: loss 0.172 train acc 0.92 (6.4s)
+gcn_real_k5 fold 1 seed 8: loss 0.191 train acc 0.94 (6.7s)
+gcn_real_k5 fold 1 seed 9: loss 0.173 train acc 0.94 (6.4s)
+gcn_perm_k5 fold 1 seed 0: loss 0.182 train acc 0.90 (6.4s)
+gcn_perm_k5 fold 1 seed 1: loss 0.255 train acc 0.82 (6.6s)
+gcn_perm_k5 fold 1 seed 2: loss 0.346 train acc 0.84 (7.2s)
+gcn_perm_k5 fold 1 seed 3: loss 0.356 train acc 0.86 (6.5s)
+gcn_perm_k5 fold 1 seed 4: loss 0.489 train acc 0.82 (6.3s)
+gcn_perm_k5 fold 1 seed 5: loss 0.283 train acc 0.86 (6.4s)
+gcn_perm_k5 fold 1 seed 6: loss 0.451 train acc 0.82 (6.3s)
+gcn_perm_k5 fold 1 seed 7: loss 0.253 train acc 0.88 (6.2s)
+gcn_perm_k5 fold 1 seed 8: loss 0.276 train acc 0.90 (6.3s)
+gcn_perm_k5 fold 1 seed 9: loss 0.410 train acc 0.84 (6.3s)
+gcn_noedge_k5 fold 1 seed 0: loss 0.273 train acc 0.84 (3.3s)
+gcn_noedge_k5 fold 1 seed 1: loss 0.124 train acc 0.98 (3.3s)
+gcn_noedge_k5 fold 1 seed 2: loss 0.164 train acc 0.96 (3.5s)
+gcn_noedge_k5 fold 1 seed 3: loss 0.247 train acc 0.90 (3.5s)
+gcn_noedge_k5 fold 1 seed 4: loss 0.253 train acc 0.94 (3.6s)
+gcn_noedge_k5 fold 1 seed 5: loss 0.278 train acc 0.98 (3.6s)
+gcn_noedge_k5 fold 1 seed 6: loss 0.755 train acc 0.94 (3.6s)
+gcn_noedge_k5 fold 1 seed 7: loss 0.244 train acc 0.92 (3.5s)
+gcn_noedge_k5 fold 1 seed 8: loss 0.297 train acc 0.88 (3.9s)
+gcn_noedge_k5 fold 1 seed 9: loss 0.302 train acc 0.90 (3.3s)
+gcn_real_k5 fold 2 seed 0: loss 0.466 train acc 0.78 (6.5s)
+gcn_real_k5 fold 2 seed 1: loss 0.359 train acc 0.80 (6.1s)
+gcn_real_k5 fold 2 seed 2: loss 0.434 train acc 0.90 (6.1s)
+gcn_real_k5 fold 2 seed 3: loss 0.606 train acc 0.70 (6.0s)
+gcn_real_k5 fold 2 seed 4: loss 0.316 train acc 0.90 (6.3s)
+gcn_real_k5 fold 2 seed 5: loss 0.482 train acc 0.80 (6.3s)
+gcn_real_k5 fold 2 seed 6: loss 0.327 train acc 0.88 (6.2s)
+gcn_real_k5 fold 2 seed 7: loss 0.294 train acc 0.90 (6.2s)
+gcn_real_k5 fold 2 seed 8: loss 0.397 train acc 0.84 (6.1s)
+gcn_real_k5 fold 2 seed 9: loss 0.393 train acc 0.86 (6.4s)
+gcn_perm_k5 fold 2 seed 0: loss 0.416 train acc 0.88 (6.4s)
+gcn_perm_k5 fold 2 seed 1: loss 0.415 train acc 0.74 (6.2s)
+gcn_perm_k5 fold 2 seed 2: loss 0.949 train acc 0.64 (6.3s)
+gcn_perm_k5 fold 2 seed 3: loss 0.537 train acc 0.74 (6.3s)
+gcn_perm_k5 fold 2 seed 4: loss 0.385 train acc 0.86 (6.5s)
+gcn_perm_k5 fold 2 seed 5: loss 0.435 train acc 0.84 (6.1s)
+gcn_perm_k5 fold 2 seed 6: loss 0.351 train acc 0.86 (6.2s)
+gcn_perm_k5 fold 2 seed 7: loss 0.313 train acc 0.88 (6.1s)
+gcn_perm_k5 fold 2 seed 8: loss 0.499 train acc 0.68 (6.1s)
+gcn_perm_k5 fold 2 seed 9: loss 0.538 train acc 0.80 (6.3s)
+gcn_noedge_k5 fold 2 seed 0: loss 0.276 train acc 0.88 (3.2s)
+gcn_noedge_k5 fold 2 seed 1: loss 0.481 train acc 0.78 (3.5s)
+gcn_noedge_k5 fold 2 seed 2: loss 0.393 train acc 0.80 (3.6s)
+gcn_noedge_k5 fold 2 seed 3: loss 0.269 train acc 0.88 (3.4s)
+gcn_noedge_k5 fold 2 seed 4: loss 0.264 train acc 0.90 (3.2s)
+gcn_noedge_k5 fold 2 seed 5: loss 0.226 train acc 0.92 (3.1s)
+gcn_noedge_k5 fold 2 seed 6: loss 0.423 train acc 0.84 (3.4s)
+gcn_noedge_k5 fold 2 seed 7: loss 0.274 train acc 0.96 (3.5s)
+gcn_noedge_k5 fold 2 seed 8: loss 0.510 train acc 0.72 (3.5s)
+gcn_noedge_k5 fold 2 seed 9: loss 0.404 train acc 0.80 (3.4s)
+gcn_real_k5 fold 3 seed 0: loss 0.360 train acc 0.82 (6.3s)
+gcn_real_k5 fold 3 seed 1: loss 0.290 train acc 0.90 (6.3s)
+gcn_real_k5 fold 3 seed 2: loss 0.384 train acc 0.90 (6.3s)
+gcn_real_k5 fold 3 seed 3: loss 0.329 train acc 0.80 (6.3s)
+gcn_real_k5 fold 3 seed 4: loss 0.296 train acc 0.84 (6.4s)
+gcn_real_k5 fold 3 seed 5: loss 0.625 train acc 0.80 (6.3s)
+gcn_real_k5 fold 3 seed 6: loss 0.308 train acc 0.94 (6.2s)
+gcn_real_k5 fold 3 seed 7: loss 0.348 train acc 0.84 (6.2s)
+gcn_real_k5 fold 3 seed 8: loss 0.367 train acc 0.84 (6.6s)
+gcn_real_k5 fold 3 seed 9: loss 0.265 train acc 0.92 (6.2s)
+gcn_perm_k5 fold 3 seed 0: loss 0.413 train acc 0.80 (6.2s)
+gcn_perm_k5 fold 3 seed 1: loss 0.443 train acc 0.88 (6.2s)
+gcn_perm_k5 fold 3 seed 2: loss 0.508 train acc 0.78 (6.4s)
+gcn_perm_k5 fold 3 seed 3: loss 0.354 train acc 0.84 (6.4s)
+gcn_perm_k5 fold 3 seed 4: loss 0.453 train acc 0.80 (6.2s)
+gcn_perm_k5 fold 3 seed 5: loss 0.418 train acc 0.84 (6.1s)
+gcn_perm_k5 fold 3 seed 6: loss 0.333 train acc 0.84 (6.1s)
+gcn_perm_k5 fold 3 seed 7: loss 0.496 train acc 0.80 (6.2s)
+gcn_perm_k5 fold 3 seed 8: loss 0.566 train acc 0.73 (6.2s)
+gcn_perm_k5 fold 3 seed 9: loss 0.350 train acc 0.86 (6.2s)
+gcn_noedge_k5 fold 3 seed 0: loss 0.320 train acc 0.88 (3.3s)
+gcn_noedge_k5 fold 3 seed 1: loss 0.273 train acc 0.88 (3.4s)
+gcn_noedge_k5 fold 3 seed 2: loss 0.496 train acc 0.78 (3.4s)
+gcn_noedge_k5 fold 3 seed 3: loss 0.301 train acc 0.90 (4.0s)
+gcn_noedge_k5 fold 3 seed 4: loss 0.302 train acc 0.76 (3.6s)
+gcn_noedge_k5 fold 3 seed 5: loss 0.394 train acc 0.88 (3.2s)
+gcn_noedge_k5 fold 3 seed 6: loss 0.228 train acc 0.92 (3.1s)
+gcn_noedge_k5 fold 3 seed 7: loss 0.429 train acc 0.80 (3.0s)
+gcn_noedge_k5 fold 3 seed 8: loss 0.341 train acc 0.86 (3.1s)
+gcn_noedge_k5 fold 3 seed 9: loss 0.351 train acc 0.84 (3.0s)
+gcn_real_k5 fold 4 seed 0: loss 0.322 train acc 0.87 (6.3s)
+gcn_real_k5 fold 4 seed 1: loss 0.152 train acc 0.92 (6.4s)
+gcn_real_k5 fold 4 seed 2: loss 0.160 train acc 0.92 (6.5s)
+gcn_real_k5 fold 4 seed 3: loss 0.254 train acc 0.91 (6.6s)
+gcn_real_k5 fold 4 seed 4: loss 0.302 train acc 0.92 (6.4s)
+gcn_real_k5 fold 4 seed 5: loss 0.187 train acc 0.91 (6.4s)
+gcn_real_k5 fold 4 seed 6: loss 0.087 train acc 0.94 (6.5s)
+gcn_real_k5 fold 4 seed 7: loss 0.296 train acc 0.94 (6.5s)
+gcn_real_k5 fold 4 seed 8: loss 0.258 train acc 0.89 (6.3s)
+gcn_real_k5 fold 4 seed 9: loss 0.252 train acc 0.91 (6.4s)
+gcn_perm_k5 fold 4 seed 0: loss 0.305 train acc 0.87 (6.4s)
+gcn_perm_k5 fold 4 seed 1: loss 0.186 train acc 0.85 (6.4s)
+gcn_perm_k5 fold 4 seed 2: loss 0.374 train acc 0.89 (6.4s)
+gcn_perm_k5 fold 4 seed 3: loss 0.383 train acc 0.87 (6.3s)
+gcn_perm_k5 fold 4 seed 4: loss 0.363 train acc 0.83 (6.4s)
+gcn_perm_k5 fold 4 seed 5: loss 0.510 train acc 0.89 (6.4s)
+gcn_perm_k5 fold 4 seed 6: loss 0.207 train acc 0.89 (6.4s)
+gcn_perm_k5 fold 4 seed 7: loss 0.221 train acc 0.92 (6.4s)
+gcn_perm_k5 fold 4 seed 8: loss 0.370 train acc 0.91 (6.4s)
+gcn_perm_k5 fold 4 seed 9: loss 0.458 train acc 0.81 (6.3s)
+gcn_noedge_k5 fold 4 seed 0: loss 0.227 train acc 0.91 (3.1s)
+gcn_noedge_k5 fold 4 seed 1: loss 0.263 train acc 0.94 (3.1s)
+gcn_noedge_k5 fold 4 seed 2: loss 0.253 train acc 0.92 (3.1s)
+gcn_noedge_k5 fold 4 seed 3: loss 0.375 train acc 0.91 (3.1s)
+gcn_noedge_k5 fold 4 seed 4: loss 0.214 train acc 0.94 (3.0s)
+gcn_noedge_k5 fold 4 seed 5: loss 0.280 train acc 0.92 (3.0s)
+gcn_noedge_k5 fold 4 seed 6: loss 0.411 train acc 0.89 (3.0s)
+gcn_noedge_k5 fold 4 seed 7: loss 0.373 train acc 0.87 (3.1s)
+gcn_noedge_k5 fold 4 seed 8: loss 0.499 train acc 0.91 (3.0s)
+gcn_noedge_k5 fold 4 seed 9: loss 0.213 train acc 0.91 (3.0s)
+{
+  "summary": {
+    "gcn_noedge_k4": {
+      "per_seed_correct": [
+        39,
+        42,
+        40,
+        41,
+        41,
+        45,
+        44,
+        43,
+        45,
+        44
+      ],
+      "mean_correct": 42.4,
+      "ensemble_correct": 44,
+      "ensemble_log_loss": 1.5931740701160855,
+      "median_final_train_loss": 0.2369873970746994,
+      "median_train_accuracy": 0.9245283007621765
+    },
+    "gcn_noedge_k5": {
+      "per_seed_correct": [
+        41,
+        40,
+        41,
+        45,
+        42,
+        41,
+        43,
+        42,
+        44,
+        44
+      ],
+      "mean_correct": 42.3,
+      "ensemble_correct": 43,
+      "ensemble_log_loss": 1.5556766785376557,
+      "median_final_train_loss": 0.2766355574131012,
+      "median_train_accuracy": 0.9019607901573181
+    },
+    "gcn_perm_k4": {
+      "per_seed_correct": [
+        42,
+        41,
+        41,
+        40,
+        42,
+        45,
+        44,
+        44,
+        39,
+        37
+      ],
+      "mean_correct": 41.5,
+      "ensemble_correct": 42,
+      "ensemble_log_loss": 1.067443664642852,
+      "median_final_train_loss": 0.3936668783426285,
+      "median_train_accuracy": 0.8627451062202454
+    },
+    "gcn_perm_k5": {
+      "per_seed_correct": [
+        40,
+        42,
+        37,
+        42,
+        39,
+        38,
+        38,
+        35,
+        37,
+        43
+      ],
+      "mean_correct": 39.1,
+      "ensemble_correct": 40,
+      "ensemble_log_loss": 1.6201353165275354,
+      "median_final_train_loss": 0.3700332045555115,
+      "median_train_accuracy": 0.8627451062202454
+    },
+    "gcn_real_k4": {
+      "per_seed_correct": [
+        45,
+        43,
+        41,
+        41,
+        40,
+        41,
+        42,
+        39,
+        45,
+        40
+      ],
+      "mean_correct": 41.7,
+      "ensemble_correct": 43,
+      "ensemble_log_loss": 1.2704046482543139,
+      "median_final_train_loss": 0.2937593162059784,
+      "median_train_accuracy": 0.9019607901573181
+    },
+    "gcn_real_k5": {
+      "per_seed_correct": [
+        46,
+        42,
+        41,
+        41,
+        40,
+        44,
+        41,
+        40,
+        42,
+        43
+      ],
+      "mean_correct": 42.0,
+      "ensemble_correct": 44,
+      "ensemble_log_loss": 1.3233717104672242,
+      "median_final_train_loss": 0.29577282071113586,
+      "median_train_accuracy": 0.9056603908538818
+    },
+    "counts_4 (tuned regression)": {
+      "correct": 54
+    },
+    "counts_5 (tuned regression)": {
+      "correct": 54
+    }
+  },
+  "contrasts": {
+    "gcn_real_k4 vs gcn_perm_k4": {
+      "diff": 0.015625,
+      "ci_low": -0.08693218570322865,
+      "ci_high": 0.11552327509951349,
+      "a_only_correct": 6,
+      "b_only_correct": 5
+    },
+    "gcn_real_k4 vs gcn_noedge_k4": {
+      "diff": -0.015625,
+      "ci_low": -0.07084821428571426,
+      "ci_high": 0.047619047619047616,
+      "a_only_correct": 2,
+      "b_only_correct": 3
+    },
+    "gcn_real_k4 vs counts_4": {
+      "diff": -0.171875,
+      "ci_low": -0.29563587454212453,
+      "ci_high": -0.046875,
+      "a_only_correct": 3,
+      "b_only_correct": 14
+    },
+    "gcn_real_k5 vs gcn_perm_k5": {
+      "diff": 0.0625,
+      "ci_low": 0.0,
+      "ci_high": 0.12431324174406594,
+      "a_only_correct": 5,
+      "b_only_correct": 1
+    },
+    "gcn_real_k5 vs gcn_noedge_k5": {
+      "diff": 0.015625,
+      "ci_low": -0.06562911184210526,
+      "ci_high": 0.09453781512605042,
+      "a_only_correct": 4,
+      "b_only_correct": 3
+    },
+    "gcn_real_k5 vs counts_5": {
+      "diff": -0.15625,
+      "ci_low": -0.2611111111111111,
+      "ci_high": -0.05350661810776945,
+      "a_only_correct": 2,
+      "b_only_correct": 12
+    }
+  },
+  "settings": {
+    "ks": [
+      4,
+      5
+    ],
+    "sub_k": 2,
+    "seeds": 10,
+    "epochs": 500,
+    "lr": 0.01
+  },
+  "script_sha256": "6749fe7f83932f731bf68224c565410843b878da6a8b2b041af339c5877e218a"
+}

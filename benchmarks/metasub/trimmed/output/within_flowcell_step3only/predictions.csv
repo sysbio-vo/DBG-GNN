@@ -1,0 +1,136 @@
+model,fold,run_id,city,site,p_Santiago
+counts_6,0,SRR27257301,Sacramento,watt i 80 east,0.004024111045791867
+counts_6,0,SRR27258003,Sacramento,university 65th street,0.0745142658821038
+counts_6,0,SRR27257767,Sacramento,29th street,0.041260054055953316
+counts_6,0,SRR27257445,Santiago,hospital sotero del rio,0.9998219544724992
+counts_6,0,SRR27257922,Santiago,hospital sotero del rio,0.999906032616466
+counts_6,0,SRR27257354,Santiago,hospital sotero del rio,0.4515348401175101
+counts_6,1,SRR27257313,Sacramento,59th street,1.0128496075504734e-12
+counts_6,1,SRR27257535,Sacramento,college greens,0.7417082779982141
+counts_6,1,SRR27257938,Sacramento,59th street,1.1687692790430477e-06
+counts_6,1,SRR27257834,Santiago,del sol,1.0
+counts_6,1,SRR27258085,Santiago,lo ovalle,0.9999977588345669
+counts_6,1,SRR27257675,Santiago,lo ovalle,0.9999091202392788
+counts_6,2,SRR27257766,Sacramento,39th street,1.2391240388632338e-06
+counts_6,2,SRR27257913,Sacramento,alkali flat la valentina,0.00011275854594086265
+counts_6,2,SRR27257929,Sacramento,st rose of lima park ib,0.3594222348141731
+counts_6,2,SRR27257575,Sacramento,39th street,7.893110492205089e-10
+counts_6,2,SRR27257567,Santiago,plaza de puente alto,0.9999991933492247
+counts_6,2,SRR27257360,Santiago,plaza de puente alto,0.9996595674281115
+counts_6,3,SRR27257660,Sacramento,butterfield,0.0005475426685728814
+counts_6,3,SRR27257601,Sacramento,royal oaks,0.0044003260508710925
+counts_6,3,SRR27257363,Sacramento,butterfield,0.001921827181775098
+counts_6,3,SRR27257475,Santiago,la cisterna,0.9789813162799529
+counts_6,3,SRR27257512,Santiago,la moneda,0.9970270677637162
+counts_6,3,SRR27257597,Santiago,la moneda,0.8024404892828593
+counts_6,4,SRR27257257,Sacramento,iron point,0.0012899985738890828
+counts_6,4,SRR27258126,Sacramento,cathedral square ob,0.01733340211494226
+counts_6,4,SRR27257959,Sacramento,13th street ib,0.030474284009669346
+counts_12,0,SRR27257301,Sacramento,watt i 80 east,0.13891298936358012
+counts_12,0,SRR27258003,Sacramento,university 65th street,0.260604166727745
+counts_12,0,SRR27257767,Sacramento,29th street,0.07816900225659065
+counts_12,0,SRR27257445,Santiago,hospital sotero del rio,0.9296120806562062
+counts_12,0,SRR27257922,Santiago,hospital sotero del rio,0.8524978226866753
+counts_12,0,SRR27257354,Santiago,hospital sotero del rio,0.07210608014139358
+counts_12,1,SRR27257313,Sacramento,59th street,0.09456709429379298
+counts_12,1,SRR27257535,Sacramento,college greens,0.23798733919288032
+counts_12,1,SRR27257938,Sacramento,59th street,0.05833529097449942
+counts_12,1,SRR27257834,Santiago,del sol,0.47494461107062574
+counts_12,1,SRR27258085,Santiago,lo ovalle,0.842363787649867
+counts_12,1,SRR27257675,Santiago,lo ovalle,0.20187704602199877
+counts_12,2,SRR27257766,Sacramento,39th street,0.09185050688439317
+counts_12,2,SRR27257913,Sacramento,alkali flat la valentina,0.09833565363935438
+counts_12,2,SRR27257929,Sacramento,st rose of lima park ib,0.11863496465252892
+counts_12,2,SRR27257575,Sacramento,39th street,0.11393584778323194
+counts_12,2,SRR27257567,Santiago,plaza de puente alto,0.9490614139078218
+counts_12,2,SRR27257360,Santiago,plaza de puente alto,0.21236959592325613
+counts_12,3,SRR27257660,Sacramento,butterfield,0.08444717752626195
+counts_12,3,SRR27257601,Sacramento,royal oaks,0.1428994279580146
+counts_12,3,SRR27257363,Sacramento,butterfield,0.08968406771654286
+counts_12,3,SRR27257475,Santiago,la cisterna,0.39823442926288255
+counts_12,3,SRR27257512,Santiago,la moneda,0.8066429398679702
+counts_12,3,SRR27257597,Santiago,la moneda,0.13779164633873167
+counts_12,4,SRR27257257,Sacramento,iron point,0.06599736804404371
+counts_12,4,SRR27258126,Sacramento,cathedral square ob,0.04472245425974686
+counts_12,4,SRR27257959,Sacramento,13th street ib,0.04378078746848197
+presence_12,0,SRR27257301,Sacramento,watt i 80 east,0.240486157851305
+presence_12,0,SRR27258003,Sacramento,university 65th street,0.276457570739721
+presence_12,0,SRR27257767,Sacramento,29th street,0.22405233705383884
+presence_12,0,SRR27257445,Santiago,hospital sotero del rio,0.713263381002148
+presence_12,0,SRR27257922,Santiago,hospital sotero del rio,0.574182776469915
+presence_12,0,SRR27257354,Santiago,hospital sotero del rio,0.24320192382726186
+presence_12,1,SRR27257313,Sacramento,59th street,0.19855200266786427
+presence_12,1,SRR27257535,Sacramento,college greens,0.26647016124548123
+presence_12,1,SRR27257938,Sacramento,59th street,0.20887749559413932
+presence_12,1,SRR27257834,Santiago,del sol,0.3872251220374448
+presence_12,1,SRR27258085,Santiago,lo ovalle,0.6673236685273986
+presence_12,1,SRR27257675,Santiago,lo ovalle,0.28008403878349536
+presence_12,2,SRR27257766,Sacramento,39th street,0.23014924683118562
+presence_12,2,SRR27257913,Sacramento,alkali flat la valentina,0.21279518668493305
+presence_12,2,SRR27257929,Sacramento,st rose of lima park ib,0.22368295033309027
+presence_12,2,SRR27257575,Sacramento,39th street,0.1385637517604125
+presence_12,2,SRR27257567,Santiago,plaza de puente alto,0.9231512269529955
+presence_12,2,SRR27257360,Santiago,plaza de puente alto,0.2605919154090896
+presence_12,3,SRR27257660,Sacramento,butterfield,0.09054837162437598
+presence_12,3,SRR27257601,Sacramento,royal oaks,0.1323292519393142
+presence_12,3,SRR27257363,Sacramento,butterfield,0.1034392299555581
+presence_12,3,SRR27257475,Santiago,la cisterna,0.2830212878921297
+presence_12,3,SRR27257512,Santiago,la moneda,0.6720381636235782
+presence_12,3,SRR27257597,Santiago,la moneda,0.15030547429622815
+presence_12,4,SRR27257257,Sacramento,iron point,0.10030395401888384
+presence_12,4,SRR27258126,Sacramento,cathedral square ob,0.11782177178637546
+presence_12,4,SRR27257959,Sacramento,13th street ib,0.13538665397161742
+cosine_21,0,SRR27257301,Sacramento,watt i 80 east,0.27655807654978526
+cosine_21,0,SRR27258003,Sacramento,university 65th street,0.3042948677818827
+cosine_21,0,SRR27257767,Sacramento,29th street,0.3062147614586738
+cosine_21,0,SRR27257445,Santiago,hospital sotero del rio,0.4523009619775133
+cosine_21,0,SRR27257922,Santiago,hospital sotero del rio,0.43580948393911073
+cosine_21,0,SRR27257354,Santiago,hospital sotero del rio,0.3015734400326412
+cosine_21,1,SRR27257313,Sacramento,59th street,0.26109102246319077
+cosine_21,1,SRR27257535,Sacramento,college greens,0.273001073265633
+cosine_21,1,SRR27257938,Sacramento,59th street,0.27916949171127453
+cosine_21,1,SRR27257834,Santiago,del sol,0.2976334255129037
+cosine_21,1,SRR27258085,Santiago,lo ovalle,0.4403504897826127
+cosine_21,1,SRR27257675,Santiago,lo ovalle,0.322094103917149
+cosine_21,2,SRR27257766,Sacramento,39th street,0.27527802736074974
+cosine_21,2,SRR27257913,Sacramento,alkali flat la valentina,0.2813911209509054
+cosine_21,2,SRR27257929,Sacramento,st rose of lima park ib,0.28714746295785126
+cosine_21,2,SRR27257575,Sacramento,39th street,0.2366764473718493
+cosine_21,2,SRR27257567,Santiago,plaza de puente alto,0.5901405811575607
+cosine_21,2,SRR27257360,Santiago,plaza de puente alto,0.3574755827698196
+cosine_21,3,SRR27257660,Sacramento,butterfield,0.28233473357802663
+cosine_21,3,SRR27257601,Sacramento,royal oaks,0.31321021024514967
+cosine_21,3,SRR27257363,Sacramento,butterfield,0.27115150992792597
+cosine_21,3,SRR27257475,Santiago,la cisterna,0.37687360551687027
+cosine_21,3,SRR27257512,Santiago,la moneda,0.4284853521981282
+cosine_21,3,SRR27257597,Santiago,la moneda,0.31782072013695867
+cosine_21,4,SRR27257257,Sacramento,iron point,0.13507348593584875
+cosine_21,4,SRR27258126,Sacramento,cathedral square ob,0.11797210818533126
+cosine_21,4,SRR27257959,Sacramento,13th street ib,0.13159968462868687
+jaccard_21,0,SRR27257301,Sacramento,watt i 80 east,0.36761579313123743
+jaccard_21,0,SRR27258003,Sacramento,university 65th street,0.3696510837420649
+jaccard_21,0,SRR27257767,Sacramento,29th street,0.37030124202557707
+jaccard_21,0,SRR27257445,Santiago,hospital sotero del rio,0.3783126329905914
+jaccard_21,0,SRR27257922,Santiago,hospital sotero del rio,0.3778039180515544
+jaccard_21,0,SRR27257354,Santiago,hospital sotero del rio,0.37118406319270825
+jaccard_21,1,SRR27257313,Sacramento,59th street,0.36637324997290666
+jaccard_21,1,SRR27257535,Sacramento,college greens,0.3679164765898689
+jaccard_21,1,SRR27257938,Sacramento,59th street,0.3682737644609404
+jaccard_21,1,SRR27257834,Santiago,del sol,0.37111276969224544
+jaccard_21,1,SRR27258085,Santiago,lo ovalle,0.3778576376441575
+jaccard_21,1,SRR27257675,Santiago,lo ovalle,0.3719541351862008
+jaccard_21,2,SRR27257766,Sacramento,39th street,0.4198675972625709
+jaccard_21,2,SRR27257913,Sacramento,alkali flat la valentina,0.4201772172742167
+jaccard_21,2,SRR27257929,Sacramento,st rose of lima park ib,0.42085514198485136
+jaccard_21,2,SRR27257575,Sacramento,39th street,0.41705096351754506
+jaccard_21,2,SRR27257567,Santiago,plaza de puente alto,0.4301982710747261
+jaccard_21,2,SRR27257360,Santiago,plaza de puente alto,0.42369330782937586
+jaccard_21,3,SRR27257660,Sacramento,butterfield,0.3684701705101825
+jaccard_21,3,SRR27257601,Sacramento,royal oaks,0.36988620797374455
+jaccard_21,3,SRR27257363,Sacramento,butterfield,0.3672698103163931
+jaccard_21,3,SRR27257475,Santiago,la cisterna,0.3750647014570937
+jaccard_21,3,SRR27257512,Santiago,la moneda,0.37751931796547245
+jaccard_21,3,SRR27257597,Santiago,la moneda,0.37178519614036265
+jaccard_21,4,SRR27257257,Sacramento,iron point,0.4197464704179228
+jaccard_21,4,SRR27258126,Sacramento,cathedral square ob,0.4197130237459885
+jaccard_21,4,SRR27257959,Sacramento,13th street ib,0.4216511247551112

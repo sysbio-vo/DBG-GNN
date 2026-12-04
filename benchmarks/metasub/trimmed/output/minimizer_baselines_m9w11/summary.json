@@ -1,0 +1,40 @@
+{
+  "contrasts": {
+    "edges_cos vs nodes_cos (adjacency counts vs node counts, linear)": {
+      "a": "edges_cos",
+      "b": "nodes_cos",
+      "diff": 0.0,
+      "ci_low": -0.08229166666666667,
+      "ci_high": 0.08612011416408659,
+      "a_only_correct": 4,
+      "b_only_correct": 4
+    },
+    "edges2_cos vs nodes_cos": {
+      "a": "edges2_cos",
+      "b": "nodes_cos",
+      "diff": 0.0,
+      "ci_low": -0.059869388544891634,
+      "ci_high": 0.0625,
+      "a_only_correct": 2,
+      "b_only_correct": 2
+    }
+  },
+  "universe": 164005,
+  "hyperparameters": {
+    "hidden": 32,
+    "layers": 3,
+    "epochs": 200,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.5,
+    "graphs_per_step": 8,
+    "seeds": 3,
+    "min_edge_count": 2,
+    "m": 9,
+    "w": 11,
+    "identity": false
+  },
+  "torch": "2.13.0+cu130",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "script_sha256": "fa1aea117a6e66d5ef09b1f9dce17032236f01be0f0071407ac3c04f5f10b3b5"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "model": "gcn_k4_s2",
+    "accession": "SRR27257261",
+    "seconds": 0.6128395119994821,
+    "loss": 1.3794645071029663,
+    "device": "cuda",
+    "probability_sum": 1.0
+  },
+  {
+    "model": "gat_k5_s2",
+    "accession": "SRR27257261",
+    "seconds": 0.0796569689991884,
+    "loss": 1.3030226230621338,
+    "device": "cuda",
+    "probability_sum": 1.0
+  }
+]

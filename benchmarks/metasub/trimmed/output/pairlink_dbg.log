@@ -1,0 +1,168 @@
+fold 0: 865,377 fragment links seen in >= 2 training swabs (767s)
+fold 0 graphs: {'unitigs': 4414922, 'fragment_links': 865377, 'isolated_fraction': 0.6607222052847139, 'median_degree': 0.0, 'coverage_eligible': 78048, 'coverage_links': 779252, 'coverage_linked_fraction': 0.01767709599399491}
+fold 0 done (919s): {'unitigs': 4414922, 'fragment_links': 865377, 'isolated_fraction': 0.6607222052847139, 'median_degree': 0.0, 'coverage_eligible': 78048, 'coverage_links': 779252, 'coverage_linked_fraction': 0.01767709599399491}; benchmark:pairlink_cv->unitig, benchmark:pairlink_perm_cv->unitig, benchmark:covlink_cv->covlink_r2, benchmark:covlink_perm_cv->covlink_perm_r8, benchmark:both_cv->both_r1, benchmark:both_perm_cv->unitig, flowcell:pairlink_cv->pairlink_r1, flowcell:pairlink_perm_cv->pairlink_perm_r8, flowcell:covlink_cv->covlink_r4, flowcell:covlink_perm_cv->covlink_perm_r8, flowcell:both_cv->both_r2, flowcell:both_perm_cv->both_perm_r8
+fold 1: 816,035 fragment links seen in >= 2 training swabs (787s)
+fold 1 graphs: {'unitigs': 4432332, 'fragment_links': 816035, 'isolated_fraction': 0.6723029773040468, 'median_degree': 0.0, 'coverage_eligible': 79564, 'coverage_links': 794440, 'coverage_linked_fraction': 0.01795037014375277}
+fold 1 done (939s): {'unitigs': 4432332, 'fragment_links': 816035, 'isolated_fraction': 0.6723029773040468, 'median_degree': 0.0, 'coverage_eligible': 79564, 'coverage_links': 794440, 'coverage_linked_fraction': 0.01795037014375277}; benchmark:pairlink_cv->pairlink_r1, benchmark:pairlink_perm_cv->pairlink_perm_r1, benchmark:covlink_cv->covlink_r2, benchmark:covlink_perm_cv->covlink_perm_r2, benchmark:both_cv->both_r1, benchmark:both_perm_cv->both_perm_r4, flowcell:pairlink_cv->pairlink_r8, flowcell:pairlink_perm_cv->pairlink_perm_r4, flowcell:covlink_cv->covlink_r4, flowcell:covlink_perm_cv->covlink_perm_r1, flowcell:both_cv->both_r8, flowcell:both_perm_cv->both_perm_r8
+fold 2: 807,470 fragment links seen in >= 2 training swabs (819s)
+fold 2 graphs: {'unitigs': 4340861, 'fragment_links': 807470, 'isolated_fraction': 0.6666159086872397, 'median_degree': 0.0, 'coverage_eligible': 77661, 'coverage_links': 775477, 'coverage_linked_fraction': 0.017890229611130144}
+fold 2 done (966s): {'unitigs': 4340861, 'fragment_links': 807470, 'isolated_fraction': 0.6666159086872397, 'median_degree': 0.0, 'coverage_eligible': 77661, 'coverage_links': 775477, 'coverage_linked_fraction': 0.017890229611130144}; benchmark:pairlink_cv->unitig, benchmark:pairlink_perm_cv->unitig, benchmark:covlink_cv->covlink_r4, benchmark:covlink_perm_cv->covlink_perm_r8, benchmark:both_cv->both_r1, benchmark:both_perm_cv->unitig, flowcell:pairlink_cv->pairlink_r8, flowcell:pairlink_perm_cv->pairlink_perm_r2, flowcell:covlink_cv->covlink_r8, flowcell:covlink_perm_cv->covlink_perm_r1, flowcell:both_cv->both_r8, flowcell:both_perm_cv->both_perm_r8
+fold 3: 880,487 fragment links seen in >= 2 training swabs (851s)
+fold 3 graphs: {'unitigs': 4483301, 'fragment_links': 880487, 'isolated_fraction': 0.6574153731815018, 'median_degree': 0.0, 'coverage_eligible': 75619, 'coverage_links': 754924, 'coverage_linked_fraction': 0.016866143941707237}
+fold 3 done (1002s): {'unitigs': 4483301, 'fragment_links': 880487, 'isolated_fraction': 0.6574153731815018, 'median_degree': 0.0, 'coverage_eligible': 75619, 'coverage_links': 754924, 'coverage_linked_fraction': 0.016866143941707237}; benchmark:pairlink_cv->unitig, benchmark:pairlink_perm_cv->unitig, benchmark:covlink_cv->covlink_r2, benchmark:covlink_perm_cv->unitig, benchmark:both_cv->unitig, benchmark:both_perm_cv->unitig, flowcell:pairlink_cv->pairlink_r4, flowcell:pairlink_perm_cv->pairlink_perm_r8, flowcell:covlink_cv->covlink_r8, flowcell:covlink_perm_cv->covlink_perm_r1, flowcell:both_cv->both_r4, flowcell:both_perm_cv->both_perm_r8
+fold 4: 871,623 fragment links seen in >= 2 training swabs (874s)
+fold 4 graphs: {'unitigs': 4622149, 'fragment_links': 871623, 'isolated_fraction': 0.6617683679171744, 'median_degree': 0.0, 'coverage_eligible': 91559, 'coverage_links': 913964, 'coverage_linked_fraction': 0.01980788589896172}
+fold 4 done (1034s): {'unitigs': 4622149, 'fragment_links': 871623, 'isolated_fraction': 0.6617683679171744, 'median_degree': 0.0, 'coverage_eligible': 91559, 'coverage_links': 913964, 'coverage_linked_fraction': 0.01980788589896172}; benchmark:pairlink_cv->unitig, benchmark:pairlink_perm_cv->unitig, benchmark:covlink_cv->covlink_r2, benchmark:covlink_perm_cv->covlink_perm_r8, benchmark:both_cv->both_r1, benchmark:both_perm_cv->unitig, flowcell:pairlink_cv->pairlink_r8, flowcell:pairlink_perm_cv->pairlink_perm_r1, flowcell:covlink_cv->covlink_r4, flowcell:covlink_perm_cv->covlink_perm_r8, flowcell:both_cv->both_r4, flowcell:both_perm_cv->both_perm_r8
+benchmark unitig               57/64  log-loss 0.235
+benchmark pairlink_r1          57/64  log-loss 0.248
+benchmark pairlink_r2          57/64  log-loss 0.254
+benchmark pairlink_r4          57/64  log-loss 0.263
+benchmark pairlink_r8          57/64  log-loss 0.273
+benchmark pairlink_perm_r1     57/64  log-loss 0.236
+benchmark pairlink_perm_r2     57/64  log-loss 0.236
+benchmark pairlink_perm_r4     57/64  log-loss 0.235
+benchmark pairlink_perm_r8     57/64  log-loss 0.234
+benchmark covlink_r1           57/64  log-loss 0.245
+benchmark covlink_r2           57/64  log-loss 0.246
+benchmark covlink_r4           57/64  log-loss 0.248
+benchmark covlink_r8           57/64  log-loss 0.260
+benchmark covlink_perm_r1      57/64  log-loss 0.235
+benchmark covlink_perm_r2      57/64  log-loss 0.235
+benchmark covlink_perm_r4      57/64  log-loss 0.234
+benchmark covlink_perm_r8      57/64  log-loss 0.233
+benchmark both_r1              57/64  log-loss 0.253
+benchmark both_r2              57/64  log-loss 0.263
+benchmark both_r4              57/64  log-loss 0.280
+benchmark both_r8              55/64  log-loss 0.295
+benchmark both_perm_r1         57/64  log-loss 0.236
+benchmark both_perm_r2         57/64  log-loss 0.235
+benchmark both_perm_r4         57/64  log-loss 0.234
+benchmark both_perm_r8         57/64  log-loss 0.232
+benchmark pairlink_cv          57/64  log-loss 0.238
+benchmark pairlink_perm_cv     57/64  log-loss 0.236
+benchmark covlink_cv           57/64  log-loss 0.248
+benchmark covlink_perm_cv      57/64  log-loss 0.234
+benchmark both_cv              57/64  log-loss 0.251
+benchmark both_perm_cv         57/64  log-loss 0.236
+flowcell  unitig               25/27  log-loss 0.163
+flowcell  pairlink_r1          25/27  log-loss 0.155
+flowcell  pairlink_r2          25/27  log-loss 0.156
+flowcell  pairlink_r4          25/27  log-loss 0.155
+flowcell  pairlink_r8          25/27  log-loss 0.154
+flowcell  pairlink_perm_r1     25/27  log-loss 0.158
+flowcell  pairlink_perm_r2     25/27  log-loss 0.157
+flowcell  pairlink_perm_r4     25/27  log-loss 0.157
+flowcell  pairlink_perm_r8     25/27  log-loss 0.158
+flowcell  covlink_r1           25/27  log-loss 0.156
+flowcell  covlink_r2           25/27  log-loss 0.153
+flowcell  covlink_r4           25/27  log-loss 0.152
+flowcell  covlink_r8           25/27  log-loss 0.152
+flowcell  covlink_perm_r1      25/27  log-loss 0.163
+flowcell  covlink_perm_r2      25/27  log-loss 0.163
+flowcell  covlink_perm_r4      25/27  log-loss 0.163
+flowcell  covlink_perm_r8      25/27  log-loss 0.163
+flowcell  both_r1              25/27  log-loss 0.157
+flowcell  both_r2              25/27  log-loss 0.158
+flowcell  both_r4              25/27  log-loss 0.157
+flowcell  both_r8              25/27  log-loss 0.164
+flowcell  both_perm_r1         25/27  log-loss 0.160
+flowcell  both_perm_r2         25/27  log-loss 0.159
+flowcell  both_perm_r4         25/27  log-loss 0.158
+flowcell  both_perm_r8         25/27  log-loss 0.158
+flowcell  pairlink_cv          25/27  log-loss 0.157
+flowcell  pairlink_perm_cv     25/27  log-loss 0.157
+flowcell  covlink_cv           25/27  log-loss 0.152
+flowcell  covlink_perm_cv      25/27  log-loss 0.163
+flowcell  both_cv              25/27  log-loss 0.159
+flowcell  both_perm_cv         25/27  log-loss 0.158
+{
+ "benchmark": {
+  "pairlink_cv vs pairlink_perm_cv": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "covlink_cv vs covlink_perm_cv": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "both_cv vs both_perm_cv": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "pairlink_cv vs unitig": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "covlink_cv vs unitig": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "both_cv vs unitig": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  }
+ },
+ "flowcell": {
+  "pairlink_cv vs pairlink_perm_cv": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "covlink_cv vs covlink_perm_cv": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "both_cv vs both_perm_cv": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "pairlink_cv vs unitig": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "covlink_cv vs unitig": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  },
+  "both_cv vs unitig": {
+   "diff": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 0.0,
+   "a_only_correct": 0,
+   "b_only_correct": 0
+  }
+ }
+}
+criterion met: {'pairlink': False, 'covlink': False, 'both': False}

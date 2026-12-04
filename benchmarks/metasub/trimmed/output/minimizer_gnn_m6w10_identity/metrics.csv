@@ -1,0 +1,17 @@
+model,correct,n,correct_Berlin,correct_New York,correct_Sacramento,correct_Santiago
+nodes_std,52,64,13,14,12,13
+nodes_cos,50,64,12,14,12,12
+edges_cos,50,64,11,15,14,10
+edges2_cos,50,64,11,15,14,10
+gcn_real/seed0,33,64,1,15,6,11
+gcn_real/seed1,38,64,6,13,8,11
+gcn_real/seed2,34,64,5,13,10,6
+gcn_real/ensemble,39,64,5,14,9,11
+gcn_shuffled/seed0,38,64,5,13,9,11
+gcn_shuffled/seed1,43,64,6,13,11,13
+gcn_shuffled/seed2,37,64,7,13,8,9
+gcn_shuffled/ensemble,43,64,6,14,10,13
+gcn_noedge/seed0,35,64,4,16,5,10
+gcn_noedge/seed1,31,64,3,13,4,11
+gcn_noedge/seed2,37,64,6,12,10,9
+gcn_noedge/ensemble,32,64,2,14,5,11

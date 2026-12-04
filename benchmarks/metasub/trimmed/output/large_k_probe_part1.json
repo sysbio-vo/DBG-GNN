@@ -1,0 +1,234 @@
+{
+  "graphs": [
+    {
+      "city": "Berlin",
+      "k": 11,
+      "solid": 1,
+      "nodes": 3946819,
+      "edges": 10373680,
+      "node_universe_frac": 0.9409949779510498,
+      "singleton_node_frac": 0.11769123438394312,
+      "mean_outdeg": 2.6307069831017382,
+      "branching_node_frac": 0.8232208769040184,
+      "unitigs": 3837662,
+      "compaction_factor": 1.0284436200999463
+    },
+    {
+      "city": "Berlin",
+      "k": 13,
+      "solid": 1,
+      "nodes": 17163300,
+      "edges": 21421909,
+      "node_universe_frac": 0.2557530999183655,
+      "singleton_node_frac": 0.7096607878438296,
+      "mean_outdeg": 1.254881725635482,
+      "branching_node_frac": 0.20559791396554797,
+      "unitigs": 7564548,
+      "compaction_factor": 2.2689128286316644
+    },
+    {
+      "city": "Berlin",
+      "k": 15,
+      "solid": 1,
+      "nodes": 23389260,
+      "edges": 24075388,
+      "node_universe_frac": 0.021782945841550827,
+      "singleton_node_frac": 0.916355711980627,
+      "mean_outdeg": 1.0366520231612102,
+      "branching_node_frac": 0.03434752795309198,
+      "unitigs": 2286108,
+      "compaction_factor": 10.231038953540253
+    },
+    {
+      "city": "Berlin",
+      "k": 21,
+      "solid": 1,
+      "nodes": 23743158,
+      "edges": 23577586,
+      "node_universe_frac": 5.398569101089379e-06,
+      "singleton_node_frac": 0.9663518222807598,
+      "mean_outdeg": 1.0008037812013846,
+      "branching_node_frac": 0.000781623734806536,
+      "unitigs": 237527,
+      "compaction_factor": 99.95982772484813
+    },
+    {
+      "city": "New York",
+      "k": 11,
+      "solid": 1,
+      "nodes": 3907435,
+      "edges": 9937608,
+      "node_universe_frac": 0.9316051006317139,
+      "singleton_node_frac": 0.13457651886723643,
+      "mean_outdeg": 2.5458688203308633,
+      "branching_node_frac": 0.8044642845706015,
+      "unitigs": 3778349,
+      "compaction_factor": 1.0341646576322092
+    },
+    {
+      "city": "New York",
+      "k": 13,
+      "solid": 1,
+      "nodes": 15820349,
+      "edges": 19250450,
+      "node_universe_frac": 0.23574157059192657,
+      "singleton_node_frac": 0.7513580768666988,
+      "mean_outdeg": 1.223907303618491,
+      "branching_node_frac": 0.18426158121439665,
+      "unitigs": 6442659,
+      "compaction_factor": 2.4555620590815064
+    },
+    {
+      "city": "New York",
+      "k": 15,
+      "solid": 1,
+      "nodes": 20757946,
+      "edges": 21262633,
+      "node_universe_frac": 0.019332343712449074,
+      "singleton_node_frac": 0.9452352366655159,
+      "mean_outdeg": 1.0319230965972983,
+      "branching_node_frac": 0.029926480458835395,
+      "unitigs": 1806731,
+      "compaction_factor": 11.489228889081994
+    },
+    {
+      "city": "New York",
+      "k": 21,
+      "solid": 1,
+      "nodes": 20921161,
+      "edges": 20775975,
+      "node_universe_frac": 4.756921271109604e-06,
+      "singleton_node_frac": 0.988380663960284,
+      "mean_outdeg": 1.0011465782801336,
+      "branching_node_frac": 0.0010637436132616615,
+      "unitigs": 230745,
+      "compaction_factor": 90.66788446120177
+    },
+    {
+      "city": "Sacramento",
+      "k": 11,
+      "solid": 1,
+      "nodes": 3738381,
+      "edges": 8888699,
+      "node_universe_frac": 0.8912994861602783,
+      "singleton_node_frac": 0.19173326635246649,
+      "mean_outdeg": 2.3811000845963406,
+      "branching_node_frac": 0.7396720405076638,
+      "unitigs": 3517434,
+      "compaction_factor": 1.0628148246704843
+    },
+    {
+      "city": "Sacramento",
+      "k": 13,
+      "solid": 1,
+      "nodes": 14552104,
+      "edges": 19111707,
+      "node_universe_frac": 0.21684324741363525,
+      "singleton_node_frac": 0.7012804471435883,
+      "mean_outdeg": 1.3202912505461,
+      "branching_node_frac": 0.23464467787080015,
+      "unitigs": 6634183,
+      "compaction_factor": 2.1935035557505724
+    },
+    {
+      "city": "Sacramento",
+      "k": 15,
+      "solid": 1,
+      "nodes": 22023324,
+      "edges": 23433657,
+      "node_universe_frac": 0.02051081880927086,
+      "singleton_node_frac": 0.9045150495901527,
+      "mean_outdeg": 1.0714251031160025,
+      "branching_node_frac": 0.06318501296025456,
+      "unitigs": 3477197,
+      "compaction_factor": 6.333642873843501
+    },
+    {
+      "city": "Sacramento",
+      "k": 21,
+      "solid": 1,
+      "nodes": 23674354,
+      "edges": 23498736,
+      "node_universe_frac": 5.382924882724183e-06,
+      "singleton_node_frac": 0.9930093129468285,
+      "mean_outdeg": 1.0005024921515937,
+      "branching_node_frac": 0.0004887824013130024,
+      "unitigs": 220464,
+      "compaction_factor": 107.38421692430511
+    },
+    {
+      "city": "Santiago",
+      "k": 11,
+      "solid": 1,
+      "nodes": 3738965,
+      "edges": 8743710,
+      "node_universe_frac": 0.8914387226104736,
+      "singleton_node_frac": 0.18694424794027223,
+      "mean_outdeg": 2.3417774744817064,
+      "branching_node_frac": 0.7424079863045397,
+      "unitigs": 3530910,
+      "compaction_factor": 1.0589239034696438
+    },
+    {
+      "city": "Santiago",
+      "k": 13,
+      "solid": 1,
+      "nodes": 13059230,
+      "edges": 15295446,
+      "node_universe_frac": 0.19459769129753113,
+      "singleton_node_frac": 0.7919822991095187,
+      "mean_outdeg": 1.1783978355400588,
+      "branching_node_frac": 0.15231050921481007,
+      "unitigs": 4629285,
+      "compaction_factor": 2.821003675513605
+    },
+    {
+      "city": "Santiago",
+      "k": 15,
+      "solid": 1,
+      "nodes": 16169027,
+      "edges": 16422379,
+      "node_universe_frac": 0.015058579854667187,
+      "singleton_node_frac": 0.9588094571182298,
+      "mean_outdeg": 1.023293630888772,
+      "branching_node_frac": 0.022012331332114117,
+      "unitigs": 1091541,
+      "compaction_factor": 14.813027637074558
+    },
+    {
+      "city": "Santiago",
+      "k": 21,
+      "solid": 1,
+      "nodes": 16108333,
+      "edges": 16002779,
+      "node_universe_frac": 3.6626108794735046e-06,
+      "singleton_node_frac": 0.9893705326305335,
+      "mean_outdeg": 1.0014968526229748,
+      "branching_node_frac": 0.0013091045725975086,
+      "unitigs": 186010,
+      "compaction_factor": 86.59928498467825
+    }
+  ],
+  "noise": [
+    {
+      "k": 9,
+      "edge_jaccard_same_swab_halves": 0.9724769170853691,
+      "edge_jaccard_different_cities": 0.971194865750404
+    },
+    {
+      "k": 10,
+      "edge_jaccard_same_swab_halves": 0.7004690743278337,
+      "edge_jaccard_different_cities": 0.6848396127147313
+    },
+    {
+      "k": 11,
+      "edge_jaccard_same_swab_halves": 0.3498554088377242,
+      "edge_jaccard_different_cities": 0.3250689428487511
+    },
+    {
+      "k": 13,
+      "edge_jaccard_same_swab_halves": 0.07788382580673563,
+      "edge_jaccard_different_cities": 0.06120791938096792
+    }
+  ]
+}

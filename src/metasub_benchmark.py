@@ -272,6 +272,8 @@ def main():
                             "edges": nedges, "possible_edges": 4**(k+1), "edge_support": nedges/4**(k+1)})
     provenance = {
         "cohort_sha256": digest(args.data / "cohort.csv"), "graph_sha256": {p.name: digest(p) for p in paths},
+        **({"preprocessing_protocol_sha256": digest(args.data / "preprocessing_protocol.json")}
+           if (args.data / "preprocessing_protocol.json").exists() else {}),
         "source_sha256": {p.name: digest(p) for p in (Path(__file__), Path(model_zoo.__file__),
             Path(__file__).with_name("metasub_graphs.py"), Path(__file__).parent / "node_embedding_methods/sub_k_mer_freq.py")},
         "seed": SEED, "epochs": args.epochs, "device": args.device,
