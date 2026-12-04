@@ -11,6 +11,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 # Usage: make_fig3.py [FIGURE_DIR] [OUTPUT_DIR]; defaults: manuscript/figures and the committed trimmed/output
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2] / "manuscript" / "figures"
 R = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).resolve().parents[1] / "output"
+WIDTH_MM = 170
 BLUE, ORANGE, AQUA, YELLOW, INK, MUTED, GRID = "#257de0", "#f47230", "#00b894", "#f2a600", "#222222", "#6b6b6b", "#e4e4e4"
 ROLE = {"counts": (BLUE, "o", "Counts, no graph"), "real": (ORANGE, "D", "Real graph"),
         "perm": (AQUA, "s", "Permuted graph"), "none": (YELLOW, "^", "Graph network, no edges")}
@@ -44,7 +45,7 @@ def panel_a(ax):
         ax.scatter(n, y, s=22, color=BLUE if r["model"].startswith("counts") else ORANGE, zorder=3)
     ax.set_yticks(range(len(m)), [label(r["model"]) for r in m[::-1]])
     ax.set_xlim(8, 58)
-    ax.set_xlabel("Correct of 64 (open: untrimmed reads; filled: trimmed)")
+    ax.set_xlabel("Correct of 64")
     tidy(ax)
 
 
@@ -56,15 +57,15 @@ def panel_b(ax):
     pooled = {r["model"]: int(r["correct"]) for r in rows(R / "pooled_dbg/metrics.csv")} \
         if (R / "pooled_dbg/metrics.csv").exists() else {}
     groups = [
-        ("De Bruijn GCN, k = 5\n(standardised inputs)", [("counts", big["counts_5"]),
+        ("De Bruijn GCN, $k$ = 5\n(standardised inputs)", [("counts", big["counts_5"]),
             ("real", fixed["gcn_real_k5"]["ensemble_correct"]), ("perm", fixed["gcn_perm_k5"]["ensemble_correct"]),
             ("none", fixed["gcn_noedge_k5"]["ensemble_correct"])]),
-        ("k = 11 topology\nvs edge counts", [("counts", big["counts_12"]), ("real", big["presence_12"])]),
+        ("$k$ = 11 topology\nvs edge counts", [("counts", big["counts_12"]), ("real", big["presence_12"])]),
         ("Minimizer-graph GCN", [("counts", mini["nodes_std"]), ("real", mini["gcn_real/ensemble"]),
                                  ("perm", mini["gcn_shuffled/ensemble"]), ("none", mini["gcn_noedge/ensemble"])]),
-        ("Shared k = 31 graph,\nde Bruijn links", [("counts", pooled.get("unitig", 57)),
+        ("Shared $k$ = 31 graph,\nde Bruijn links", [("counts", pooled.get("unitig", 57)),
             ("real", pooled.get("sgc_cv", 57)), ("perm", pooled.get("sgc_perm_cv", 57))]),
-        ("Shared k = 31 graph,\nread-pair + coverage links", [("counts", 57), ("real", 57), ("perm", 57)]),
+        ("Shared $k$ = 31 graph,\nread-pair + coverage links", [("counts", 57), ("real", 57), ("perm", 57)]),
     ]
     off = {"counts": 0.24, "real": 0.08, "perm": -0.08, "none": -0.24}
     for y, (name, pts) in enumerate(groups[::-1]):
@@ -82,18 +83,19 @@ def panel_b(ax):
 def panel_c(ax_overlap, ax_acc):
     a = rows(R / "depth_curve/agreement.csv")
     d = [int(r["pairs_per_swab"]) / 1000 for r in a]
-    for key, c, mk, lab in (("noise_gap", MUTED, "o", "Same sample − same city"),
-                            ("city_gap", ORANGE, "D", "Same city − different city")):
-        ax_overlap.plot(d, [float(r[key]) for r in a], color=c, marker=mk, ms=4, lw=1.5, label=lab)
-    ax_overlap.set_ylabel("Excess edge overlap\n(Jaccard, k = 11)")
+    for key, c, mk, lab, dy in (("noise_gap", MUTED, "o", "Same sample", 0.004),
+                                ("city_gap", ORANGE, "D", "Same city", -0.009)):
+        ys = [float(r[key]) for r in a]
+        ax_overlap.plot(d, ys, color=c, marker=mk, ms=4, lw=1.5)
+        ax_overlap.text(d[-1], ys[-1] + dy, lab, fontsize=7, color=INK, ha="right")
+    ax_overlap.set_ylabel("Excess edge\noverlap ($k$ = 11)")
     ax_overlap.set_ylim(0, 0.042)
-    ax_overlap.legend(frameon=False, fontsize=7, loc="upper left")
     m = rows(R / "depth_curve/metrics.csv")
     for model, c, mk, lab in (("counts_6", BLUE, "o", "6-mer counts"), ("counts_12", BLUE, "s", "12-mer counts"),
-                              ("presence_12", ORANGE, "D", "12-mer presence (topology)")):
+                              ("presence_12", ORANGE, "D", "12-mer presence")):
         pts = [(int(r["pairs_per_swab"]) / 1000, int(r["correct"])) for r in m if r["model"] == model]
         ax_acc.plot(*zip(*pts), color=c, marker=mk, ms=4, lw=1.5, ls="-" if model != "counts_12" else "--")
-        dy = {"counts_6": 1.2, "counts_12": 1.2, "presence_12": -2.8}[model]
+        dy = {"counts_6": 1.2, "counts_12": 1.2, "presence_12": -3.2}[model]
         ax_acc.text(pts[-1][0], pts[-1][1] + dy, lab, fontsize=7, color=INK, ha="right")
     ax_acc.set_ylabel("Correct of 64")
     ax_acc.set_xlabel("Read pairs per sample (thousands)")
@@ -108,41 +110,44 @@ def panel_c(ax_overlap, ax_acc):
 
 def panel_d(ax):
     w = {r["model"]: int(r["correct"]) for r in rows(R / "within_flowcell/metrics.csv")}
-    items = [("6-mer counts", w["counts_6"], "counts"), ("Unitig coverage (k = 31)", w["unitig"], "counts"),
+    items = [("6-mer counts", w["counts_6"], "counts"), ("Unitigs ($k$ = 31)", w["unitig"], "counts"),
              ("All 31-mers", 23, "counts"), ("12-mer counts", w["counts_12"], "counts"),
-             ("12-mer presence (topology)", w["presence_12"], "real"),
-             ("Graph components (k = 31)", w["component"], "real"),
-             ("21-mer sketch, cosine", w["cosine_21"], "counts"), ("21-mer sketch, Jaccard", w["jaccard_21"], "counts")]
+             ("12-mer presence", w["presence_12"], "real"),
+             ("Components ($k$ = 31)", w["component"], "real"),
+             ("21-mer cosine", w["cosine_21"], "counts"), ("21-mer Jaccard", w["jaccard_21"], "counts")]
     for y, (lab, v, role) in enumerate(items[::-1]):
         ax.barh(y, v, height=0.6, color=ROLE[role][0])
         ax.text(v + 0.3, y, f"{v}", va="center", fontsize=7, color=INK)
     ax.axvline(16, color=INK, lw=1, ls=":")
-    ax.text(16.3, -0.75, "all Sacramento (16)", fontsize=7, color=MUTED, ha="left", va="center")
     ax.set_yticks(range(len(items)), [i[0] for i in items[::-1]])
     ax.set_xlim(0, 28)
-    ax.set_ylim(-1.1, len(items) - 0.5)
-    ax.set_xlabel("Correct of 27, Sacramento vs Santiago, one flowcell")
+    ax.set_ylim(-0.6, len(items) - 0.5)
+    ax.set_xlabel("Correct of 27 (one flowcell)")
     tidy(ax)
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    fig = plt.figure(figsize=(7.1, 7.4))
-    gs = fig.add_gridspec(4, 2, width_ratios=(1, 1.05), hspace=0.75, wspace=0.75)
+    # Journal limits: at most 170 mm wide; panels A-D run clockwise from the top left.
+    fig = plt.figure(figsize=(WIDTH_MM / 25.4, 6.9))
+    gs = fig.add_gridspec(4, 2, width_ratios=(1, 1.05), hspace=0.75, wspace=0.8)
     axa, axb = fig.add_subplot(gs[0:2, 0]), fig.add_subplot(gs[0:2, 1])
-    axc1, axc2, axd = fig.add_subplot(gs[2, 0]), fig.add_subplot(gs[3, 0]), fig.add_subplot(gs[2:4, 1])
+    axc1, axc2, axd = fig.add_subplot(gs[2, 1]), fig.add_subplot(gs[3, 1]), fig.add_subplot(gs[2:4, 0])
     panel_a(axa)
     panel_b(axb)
     panel_c(axc1, axc2)
     panel_d(axd)
     for ax, letter in ((axa, "A"), (axb, "B"), (axc1, "C"), (axd, "D")):
         ax.text(-0.02, 1.02, letter, transform=ax.transAxes, fontsize=11, fontweight="bold", ha="right", va="bottom")
-    fig.legend(handles=[plt.Line2D([], [], ls="", marker=mk, color=c, label=lab) for c, mk, lab in ROLE.values()],
-               loc="upper center", bbox_to_anchor=(0.5, 0.035), ncol=4, frameon=False, fontsize=7.5,
-               handletextpad=0.2, columnspacing=1.2, title="Panels B and D", title_fontsize=7.5)
-    for ext in ("png", "tif"):
-        fig.savefig(OUT / f"Fig-3-graph-structure-tests.{ext}", dpi=300, bbox_inches="tight",
-                    **({"pil_kwargs": {"compression": "tiff_lzw"}} if ext == "tif" else {}))
+    # Fixed canvas (no tight bbox) so the printed width is exactly WIDTH_MM; legends are in the caption.
+    fig.subplots_adjust(left=0.215, right=0.985, top=0.965, bottom=0.07)
+    fig.savefig(OUT / "Fig-3-graph-structure-tests.png", dpi=300)
+    tif = OUT / "Fig-3-graph-structure-tests.tif"
+    fig.savefig(tif, dpi=600, pil_kwargs={"compression": "tiff_lzw"})
+    from PIL import Image  # flatten to RGB: submission systems reject TIFFs with an alpha channel
+    with Image.open(tif) as im:
+        flat = im.convert("RGB")
+    flat.save(tif, dpi=(600, 600), compression="tiff_lzw")
     print(OUT / "Fig-3-graph-structure-tests.png")
 
 
