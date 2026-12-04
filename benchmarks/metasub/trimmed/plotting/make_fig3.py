@@ -129,7 +129,7 @@ def panel_d(ax):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     # Journal limits: at most 170 mm wide; panels A-D run clockwise from the top left.
-    fig = plt.figure(figsize=(WIDTH_MM / 25.4, 6.9))
+    fig = plt.figure(figsize=(WIDTH_MM / 25.4, 7.3))
     gs = fig.add_gridspec(4, 2, width_ratios=(1, 1.05), hspace=0.75, wspace=0.8)
     axa, axb = fig.add_subplot(gs[0:2, 0]), fig.add_subplot(gs[0:2, 1])
     axc1, axc2, axd = fig.add_subplot(gs[2, 1]), fig.add_subplot(gs[3, 1]), fig.add_subplot(gs[2:4, 0])
@@ -139,8 +139,13 @@ def main():
     panel_d(axd)
     for ax, letter in ((axa, "A"), (axb, "B"), (axc1, "C"), (axd, "D")):
         ax.text(-0.02, 1.02, letter, transform=ax.transAxes, fontsize=11, fontweight="bold", ha="right", va="bottom")
-    # Fixed canvas (no tight bbox) so the printed width is exactly WIDTH_MM; legends are in the caption.
-    fig.subplots_adjust(left=0.215, right=0.985, top=0.965, bottom=0.07)
+    handles = [plt.Line2D([], [], ls="", marker=mk, color=c, label=lab) for c, mk, lab in ROLE.values()]
+    handles += [plt.Line2D([], [], ls="", marker="o", mfc="white", mec=MUTED, label="Untrimmed reads (A)"),
+                plt.Line2D([], [], ls="", marker="o", color=MUTED, label="Trimmed reads (A)")]
+    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.0), ncol=3, frameon=False,
+               fontsize=7.5, handletextpad=0.2, columnspacing=2.0)
+    # Fixed canvas (no tight bbox) so the printed width is exactly WIDTH_MM; symbols are also explained in the caption.
+    fig.subplots_adjust(left=0.215, right=0.985, top=0.965, bottom=0.115)
     fig.savefig(OUT / "Fig-3-graph-structure-tests.png", dpi=300)
     tif = OUT / "Fig-3-graph-structure-tests.tif"
     fig.savefig(tif, dpi=600, pil_kwargs={"compression": "tiff_lzw"})
