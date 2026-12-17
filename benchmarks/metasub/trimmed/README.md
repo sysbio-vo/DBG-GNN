@@ -37,6 +37,7 @@ Manuscript figures and tables are indexed in [`../manuscript/README.md`](../manu
 | `penalty_grid.py` | `penalty_grid/` | Widening the regularisation grid to 1e8 (boundary check) |
 | `dbg_gcn_fixed.py` | `dbg_gcn_fixed/` | Primary de Bruijn GCN with standardised inputs; permuted and no-edge controls, 10 seeds |
 | `logloss_contrast.py` | `logloss_contrast.log` | Paired bootstrap of log-loss differences (unitigs vs 31-mers vs random groups) |
+| `surface_confounding.py` | `surface_confounding/` | How far swabbed surface and flowcell are confounded with city, and city prediction within one surface type |
 | `probe_large_k.py` | `large_k_probe_part*.json` | Exploratory feasibility probe for large k; not used in the manuscript |
 
 `output/within_flowcell_step3only/` is an earlier within-flowcell run without the shared-graph

@@ -1,0 +1,255 @@
+{
+ "n_samples": 64,
+ "n_stations": 54,
+ "nuisance": {
+  "flowcell": {
+   "cramers_v": 0.853,
+   "level_only_ci": [
+    73.5,
+    92.2
+   ],
+   "level_only_correct": 53,
+   "level_only_percent": 82.8,
+   "levels": 6,
+   "levels_shared_by_cities": {
+    "H75CGCCXY": {
+     "Sacramento": 16,
+     "Santiago": 11
+    }
+   },
+   "permutation_p": 9.999000099990002e-05,
+   "samples_in_city_exclusive_levels": 37,
+   "uncertainty_coefficient": 0.794
+  },
+  "material": {
+   "cramers_v": 0.665,
+   "level_only_ci": [
+    51.5,
+    70.3
+   ],
+   "level_only_correct": 39,
+   "level_only_percent": 60.9,
+   "levels": 7,
+   "levels_shared_by_cities": {
+    "concrete": {
+     "Sacramento": 4,
+     "Santiago": 1
+    },
+    "metal": {
+     "Berlin": 2,
+     "New York": 8,
+     "Sacramento": 10,
+     "Santiago": 14
+    },
+    "plastic": {
+     "Berlin": 14,
+     "Sacramento": 1
+    }
+   },
+   "permutation_p": 9.999000099990002e-05,
+   "samples_in_city_exclusive_levels": 10,
+   "uncertainty_coefficient": 0.458
+  },
+  "surface": {
+   "cramers_v": 0.793,
+   "level_only_ci": [
+    52.3,
+    72.9
+   ],
+   "level_only_correct": 40,
+   "level_only_percent": 62.5,
+   "levels": 12,
+   "levels_shared_by_cities": {
+    "bench": {
+     "Sacramento": 5,
+     "Santiago": 1
+    },
+    "ceiling rail": {
+     "Berlin": 5,
+     "Sacramento": 1
+    },
+    "kiosk": {
+     "New York": 9,
+     "Sacramento": 8
+    },
+    "railing": {
+     "New York": 4,
+     "Santiago": 4
+    },
+    "seat": {
+     "Sacramento": 1,
+     "Santiago": 1
+    },
+    "unrecorded": {
+     "New York": 1,
+     "Santiago": 1
+    }
+   },
+   "permutation_p": 9.999000099990002e-05,
+   "samples_in_city_exclusive_levels": 23,
+   "uncertainty_coefficient": 0.713
+  },
+  "surface+material": {
+   "cramers_v": 0.895,
+   "level_only_ci": [
+    51.6,
+    76.1
+   ],
+   "level_only_correct": 41,
+   "level_only_percent": 64.1,
+   "levels": 22,
+   "levels_shared_by_cities": {
+    "bench / concrete": {
+     "Sacramento": 3,
+     "Santiago": 1
+    },
+    "kiosk / metal": {
+     "New York": 3,
+     "Sacramento": 8
+    },
+    "railing / metal": {
+     "New York": 2,
+     "Santiago": 4
+    },
+    "unrecorded / metal": {
+     "New York": 1,
+     "Santiago": 1
+    }
+   },
+   "permutation_p": 9.999000099990002e-05,
+   "samples_in_city_exclusive_levels": 41,
+   "uncertainty_coefficient": 0.843
+  }
+ },
+ "resamples": 10000,
+ "seed": 2020,
+ "surface_and_flowcell_fixed": {
+  "cities": {
+   "Sacramento": 6,
+   "Santiago": 2
+  },
+  "flowcell": "H75CGCCXY",
+  "majority_baseline": 6,
+  "n": 8
+ },
+ "within_surface": {
+  "kiosk": {
+   "cities": {
+    "New York": 9,
+    "Sacramento": 8
+   },
+   "majority_baseline": 9,
+   "models": {
+    "cosine_21": {
+     "correct": 16,
+     "per_sample": 16.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "counts_12": {
+     "correct": 17,
+     "per_sample": 17.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "counts_5": {
+     "correct": 16,
+     "per_sample": 16.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "counts_5mer": {
+     "correct": 16,
+     "per_sample": 16.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "counts_6": {
+     "correct": 16,
+     "per_sample": 16.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "counts_6mer": {
+     "correct": 16,
+     "per_sample": 16.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "gcn_k4_s2": {
+     "correct": 9,
+     "per_sample": 9.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "gcn_noedge_k4": {
+     "correct": 145,
+     "per_sample": 14.5,
+     "scored": 170,
+     "seeds": 10
+    },
+    "gcn_noedge_k5": {
+     "correct": 133,
+     "per_sample": 13.3,
+     "scored": 170,
+     "seeds": 10
+    },
+    "gcn_perm_k4": {
+     "correct": 136,
+     "per_sample": 13.6,
+     "scored": 170,
+     "seeds": 10
+    },
+    "gcn_perm_k5": {
+     "correct": 125,
+     "per_sample": 12.5,
+     "scored": 170,
+     "seeds": 10
+    },
+    "gcn_real_k4": {
+     "correct": 131,
+     "per_sample": 13.1,
+     "scored": 170,
+     "seeds": 10
+    },
+    "gcn_real_k5": {
+     "correct": 134,
+     "per_sample": 13.4,
+     "scored": 170,
+     "seeds": 10
+    },
+    "jaccard_21": {
+     "correct": 15,
+     "per_sample": 15.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "kmer31": {
+     "correct": 15,
+     "per_sample": 15.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "presence_12": {
+     "correct": 17,
+     "per_sample": 17.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "random_groups": {
+     "correct": 15,
+     "per_sample": 15.0,
+     "scored": 17,
+     "seeds": 1
+    },
+    "unitig": {
+     "correct": 16,
+     "per_sample": 16.0,
+     "scored": 17,
+     "seeds": 1
+    }
+   },
+   "n": 17
+  }
+ }
+}

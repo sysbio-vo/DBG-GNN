@@ -200,3 +200,26 @@ Trains now (median train accuracy 0.90; published: loss 1.39 -> 0.96). k=5 contr
 real - no edges +1.6 pp [-6.6, +9.5]; real - permuted +6.2 [0.0, +12.4]; real - tuned counts -15.6
 [-26.1, -5.4]. Our version reaches ~66%, below the colleague's reported ~79% (50.7/64); either way
 the GCN stays below tuned regression and edges add nothing beyond the node-only model.
+
+## Surface and batch confounding (`surface_confounding.py`; 2026-12-17)
+Curated MetaSUB metadata (`surface`, `surface_material`) for the 64 swabs, cohort folds, paired
+site-within-city bootstrap (seed 2020, 10,000 resamples). Output: `output/surface_confounding/`.
+
+| Nuisance variable | Levels | Cramer's V (perm. p) | U(city given it) | That variable alone |
+|---|---|---|---|---|
+| Surface type | 12 | 0.793 (0.0001) | 0.713 | 40/64 (62.5%, 52.3-72.9) |
+| Surface material | 7 | 0.665 (0.0001) | 0.458 | 39/64 (60.9%, 51.5-70.3) |
+| Surface type + material | 22 | 0.895 (0.0001) | 0.843 | 41/64 (64.1%, 51.6-76.1) |
+| Flowcell | 6 | 0.853 (0.0001) | 0.794 | 53/64 (82.8%, 73.5-92.2) |
+
+Surface type alone therefore identifies more cities than the primary GCN (26/64) but fewer than 6-mer
+counts (53/64) or unitig coverage (57/64); the sequencing batch is the stronger nuisance variable.
+41/64 swabs sit in a surface type that occurs in more than one city.
+
+Holding surface fixed (kiosks: 9 New York, 8 Sacramento; guessing the commonest city gives 9/17),
+models fitted on the full benchmark and re-scored on that stratum still identify the city: 5-mer counts
+16/17, 6-mer counts 16/17, unitig coverage 16/17, 12-mer counts and presence 17/17, 21-mer cosine 16/17,
+primary GCN 9/17. So the city signal is not only surface type. Those two cities sit on different
+flowcells, so the stratum controls surface but not batch, and `within_flowcell.py` controls batch but not
+surface: holding both fixed leaves 8 swabs (6 Sacramento, 2 Santiago, baseline 6/8), too few to inform.
+
