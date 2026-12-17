@@ -70,6 +70,17 @@ def cramers_v(rows, key):
     return math.sqrt(chi2 / (n * (min(len(cities), len(levels)) - 1)))
 
 
+def cramers_v_corrected(rows, key):
+    """Bergsma (2013) bias correction: with 64 swabs over 12 surfaces the mean expected cell count is 1.3,
+    so the plain V is inflated (shuffled labels already give about 0.42)."""
+    n = len(rows)
+    r, c = len({x["city"] for x in rows}), len({x[key] for x in rows})
+    phi2 = cramers_v(rows, key) ** 2 * (min(r, c) - 1)
+    phi2_tilde = max(0.0, phi2 - (r - 1) * (c - 1) / (n - 1))
+    r_t, c_t = r - (r - 1) ** 2 / (n - 1), c - (c - 1) ** 2 / (n - 1)
+    return math.sqrt(phi2_tilde / min(r_t - 1, c_t - 1))
+
+
 def uncertainty_coefficient(rows, key):
     n = len(rows)
     h_city = -sum(c / n * math.log(c / n) for c in Counter(r["city"] for r in rows).values())
@@ -80,18 +91,20 @@ def uncertainty_coefficient(rows, key):
     return (h_city - h_cond) / h_city
 
 
-def permutation_p(rows, key, observed, n_perm=N_RESAMPLE):
-    """One-sided p: how often shuffled labels reach the observed association."""
+def permutation_null(rows, key, observed, n_perm=N_RESAMPLE):
+    """One-sided p plus the null mean of V, which is well above zero for a sparse table."""
     rng = random.Random(SEED)
     labels = [r[key] for r in rows]
     shuffled = [dict(r) for r in rows]
-    at_least = 0
+    at_least, draws = 0, []
     for _ in range(n_perm):
         rng.shuffle(labels)
         for r, lab in zip(shuffled, labels):
             r[key] = lab
-        at_least += cramers_v(shuffled, key) >= observed
-    return (at_least + 1) / (n_perm + 1)
+        v = cramers_v(shuffled, key)
+        draws.append(v)
+        at_least += v >= observed
+    return (at_least + 1) / (n_perm + 1), sum(draws) / len(draws)
 
 
 def level_only_predictions(rows, key):
@@ -161,12 +174,14 @@ def main():
     intervals = bootstrap_intervals(rows, correct_by_key)
     for key in NUISANCE:
         v = cramers_v(rows, key)
+        p_value, null_v = permutation_null(rows, key, v)
         shared = {lv: dict(c) for lv, c in contingency(rows, key).items() if len(c) > 1}
         n_shared = sum(sum(c.values()) for c in shared.values())
         hits = sum(correct_by_key[key].values())
         report["nuisance"][key] = {
             "levels": len({r[key] for r in rows}), "cramers_v": round(v, 3),
-            "permutation_p": permutation_p(rows, key, v),
+            "cramers_v_bias_corrected": round(cramers_v_corrected(rows, key), 3),
+            "permutation_p": p_value, "cramers_v_permutation_mean": round(null_v, 3),
             "uncertainty_coefficient": round(uncertainty_coefficient(rows, key), 3),
             "samples_in_city_exclusive_levels": len(rows) - n_shared,
             "levels_shared_by_cities": shared,
@@ -174,7 +189,8 @@ def main():
             "level_only_ci": intervals[key]}
         r = report["nuisance"][key]
         print(f"== city vs {key} ({r['levels']} levels)\n"
-              f"   Cramer's V {r['cramers_v']:.3f} (permutation p = {r['permutation_p']:.4f}), "
+              f"   Cramer's V {r['cramers_v']:.3f} (bias-corrected {r['cramers_v_bias_corrected']:.3f}, "
+              f"shuffled mean {r['cramers_v_permutation_mean']:.3f}, permutation p = {r['permutation_p']:.4f}), "
               f"U(city | {key}) {r['uncertainty_coefficient']:.3f}\n"
               f"   {r['samples_in_city_exclusive_levels']}/{len(rows)} samples in levels seen in one city only\n"
               f"   {key} alone: {hits}/{len(rows)} correct ({r['level_only_percent']}%, "

@@ -4,6 +4,8 @@
  "nuisance": {
   "flowcell": {
    "cramers_v": 0.853,
+   "cramers_v_bias_corrected": 0.826,
+   "cramers_v_permutation_mean": 0.278,
    "level_only_ci": [
     73.5,
     92.2
@@ -23,6 +25,8 @@
   },
   "material": {
    "cramers_v": 0.665,
+   "cramers_v_bias_corrected": 0.604,
+   "cramers_v_permutation_mean": 0.307,
    "level_only_ci": [
     51.5,
     70.3
@@ -52,6 +56,8 @@
   },
   "surface": {
    "cramers_v": 0.793,
+   "cramers_v_bias_corrected": 0.691,
+   "cramers_v_permutation_mean": 0.416,
    "level_only_ci": [
     52.3,
     72.9
@@ -91,6 +97,8 @@
   },
   "surface+material": {
    "cramers_v": 0.895,
+   "cramers_v_bias_corrected": 0.701,
+   "cramers_v_permutation_mean": 0.577,
    "level_only_ci": [
     51.6,
     76.1

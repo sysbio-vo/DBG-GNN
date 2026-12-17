@@ -205,12 +205,17 @@ the GCN stays below tuned regression and edges add nothing beyond the node-only 
 Curated MetaSUB metadata (`surface`, `surface_material`) for the 64 swabs, cohort folds, paired
 site-within-city bootstrap (seed 2020, 10,000 resamples). Output: `output/surface_confounding/`.
 
-| Nuisance variable | Levels | Cramer's V (perm. p) | U(city given it) | That variable alone |
+| Nuisance variable | Levels | Cramer's V (bias-corrected; shuffled mean) | U(city given it) | That variable alone |
 |---|---|---|---|---|
-| Surface type | 12 | 0.793 (0.0001) | 0.713 | 40/64 (62.5%, 52.3-72.9) |
-| Surface material | 7 | 0.665 (0.0001) | 0.458 | 39/64 (60.9%, 51.5-70.3) |
-| Surface type + material | 22 | 0.895 (0.0001) | 0.843 | 41/64 (64.1%, 51.6-76.1) |
-| Flowcell | 6 | 0.853 (0.0001) | 0.794 | 53/64 (82.8%, 73.5-92.2) |
+| Surface type | 12 | 0.793 (0.691; 0.416) | 0.713 | 40/64 (62.5%, 52.3-72.9) |
+| Surface material | 7 | 0.665 (0.604; 0.307) | 0.458 | 39/64 (60.9%, 51.5-70.3) |
+| Surface type + material | 22 | 0.895 (0.701; 0.577) | 0.843 | 41/64 (64.1%, 51.6-76.1) |
+| Flowcell | 6 | 0.853 (0.826; 0.279) | 0.794 | 53/64 (82.8%, 73.5-92.2) |
+
+Permutation p = 0.0001 (the smallest attainable with 10,000 shuffles) for every variable. The table is
+sparse (mean expected cell count 1.3 for surface type), so the plain V is inflated: Bergsma's correction
+and the mean V of shuffled labels are given for scale, and U is a plug-in estimate with the same upward
+bias, which is why surface+material scores highest on V and U while adding almost nothing to accuracy.
 
 Surface type alone therefore identifies more cities than the primary GCN (26/64) but fewer than 6-mer
 counts (53/64) or unitig coverage (57/64); the sequencing batch is the stronger nuisance variable.
