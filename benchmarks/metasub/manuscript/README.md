@@ -14,7 +14,7 @@ city of origin of urban metagenomes? A controlled benchmark*. Paths are relative
 | Fig. S2 | `trimmed/output/figures/Fig-S2-accuracy-original-vs-trimmed.{png,tif}` | `trimmed/plotting/plot_comparison.py` | `trimmed/output/comparison/` |
 | Figs. of the published benchmark | `trimmed/output/figures/Fig-{1,2,S1}-*.tif` (trimmed reads), `figures/` (untrimmed) | `plot_benchmark.py` | `trimmed/output/results/`, `results/` |
 
-All figures are 170 mm wide (two journal columns), with panels A–D ordered clockwise from the top left; legends are given in the figure captions, not in the images. TIFFs are LZW-compressed RGB at 600 dpi; the PNGs are 300 dpi copies for embedding in the manuscript.
+All figures are 170 mm wide (two journal columns), with panels A–D in reading order (A, B top; C, D bottom). TIFFs are LZW-compressed RGB at 600 dpi; the PNGs are 300 dpi copies for embedding in the manuscript.
 
 Numbers quoted in the text come from the `summary.json`, `metrics.csv` and log files listed in
 [`../trimmed/README.md`](../trimmed/README.md); `trimmed/RESULTS.md` collects them per analysis.

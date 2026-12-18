@@ -90,16 +90,22 @@ def panel_c(ax_overlap, ax_acc):
         ax_overlap.text(d[-1], ys[-1] + dy, lab, fontsize=7, color=INK, ha="right")
     ax_overlap.set_ylabel("Excess edge\noverlap ($k$ = 11)")
     ax_overlap.set_ylim(0, 0.042)
+    ax_overlap.set_yticks([0.00, 0.02, 0.04])
     m = rows(R / "depth_curve/metrics.csv")
+    # Labels sit in the clear areas above and below the curves, not at a fixed offset from the last
+    # point, so that they stay legible in the compact grid.
+    place = {"counts_6": ("first", 54.6, "left", "bottom"), "counts_12": ("last", 49.6, "right", "bottom"),
+             "presence_12": ("last", 43.9, "right", "top")}
     for model, c, mk, lab in (("counts_6", BLUE, "o", "6-mer counts"), ("counts_12", BLUE, "s", "12-mer counts"),
                               ("presence_12", ORANGE, "D", "12-mer presence")):
         pts = [(int(r["pairs_per_swab"]) / 1000, int(r["correct"])) for r in m if r["model"] == model]
         ax_acc.plot(*zip(*pts), color=c, marker=mk, ms=4, lw=1.5, ls="-" if model != "counts_12" else "--")
-        dy = {"counts_6": 1.2, "counts_12": 1.2, "presence_12": -3.2}[model]
-        ax_acc.text(pts[-1][0], pts[-1][1] + dy, lab, fontsize=7, color=INK, ha="right")
+        end, y, ha, va = place[model]
+        ax_acc.text(pts[0][0] if end == "first" else pts[-1][0], y, lab, fontsize=7, color=INK, ha=ha, va=va)
     ax_acc.set_ylabel("Correct of 64")
     ax_acc.set_xlabel("Read pairs per sample (thousands)")
-    ax_acc.set_ylim(37, 57)
+    ax_acc.set_ylim(37, 60)
+    ax_acc.set_yticks([40, 45, 50, 55])
     for ax in (ax_overlap, ax_acc):
         ax.set_xscale("log", base=2)
         ax.set_xticks(d, [f"{x:g}" for x in d])
@@ -128,11 +134,13 @@ def panel_d(ax):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    # Journal limits: at most 170 mm wide; panels A-D run clockwise from the top left.
-    fig = plt.figure(figsize=(WIDTH_MM / 25.4, 7.3))
-    gs = fig.add_gridspec(4, 2, width_ratios=(1, 1.05), hspace=0.75, wspace=0.8)
+    # Journal limits: at most 170 mm wide, and at most 234 mm tall including the caption, which the
+    # caption plus a taller panel grid would exceed; panels A-D in reading order (A, B on top; C, D below).
+    fig = plt.figure(figsize=(WIDTH_MM / 25.4, 5.2))
+    gs = fig.add_gridspec(4, 2, width_ratios=(1, 1.05), height_ratios=(1, 1, 0.85, 1.15),
+                          hspace=0.62, wspace=0.8)
     axa, axb = fig.add_subplot(gs[0:2, 0]), fig.add_subplot(gs[0:2, 1])
-    axc1, axc2, axd = fig.add_subplot(gs[2, 1]), fig.add_subplot(gs[3, 1]), fig.add_subplot(gs[2:4, 0])
+    axc1, axc2, axd = fig.add_subplot(gs[2, 0]), fig.add_subplot(gs[3, 0]), fig.add_subplot(gs[2:4, 1])
     panel_a(axa)
     panel_b(axb)
     panel_c(axc1, axc2)
@@ -145,7 +153,7 @@ def main():
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.0), ncol=3, frameon=False,
                fontsize=7.5, handletextpad=0.2, columnspacing=2.0)
     # Fixed canvas (no tight bbox) so the printed width is exactly WIDTH_MM; symbols are also explained in the caption.
-    fig.subplots_adjust(left=0.215, right=0.985, top=0.965, bottom=0.115)
+    fig.subplots_adjust(left=0.215, right=0.985, top=0.955, bottom=0.165)
     fig.savefig(OUT / "Fig-3-graph-structure-tests.png", dpi=300)
     tif = OUT / "Fig-3-graph-structure-tests.tif"
     fig.savefig(tif, dpi=600, pil_kwargs={"compression": "tiff_lzw"})
