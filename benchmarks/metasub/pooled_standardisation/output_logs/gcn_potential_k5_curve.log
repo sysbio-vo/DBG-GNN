@@ -1,0 +1,7 @@
+settings per fold (dropout, edge scaling): [(0.5, 'mean1'), (0.0, 'mean1'), (0.5, 'mean1'), (0.5, 'max'), (0.5, 'mean1')]; regression C per fold: [1.0, 0.01, 0.1, 1.0, 0.01]
+2. LEARNING CURVE (training swabs drawn at random, equal numbers per city; five draws per size)
+   16 training swabs: fixed GCN [31, 33, 40, 39, 37] mean 36.0/64 (56%);  tuned regression [47, 39, 46, 52, 45] mean 45.8/64 (72%);  gap -9.8
+   32 training swabs: fixed GCN [46, 45, 45, 48, 42] mean 45.2/64 (71%);  tuned regression [55, 51, 55, 56, 54] mean 54.2/64 (85%);  gap -9.0
+   48 training swabs: fixed GCN [48, 45, 50, 46, 51] mean 48.0/64 (75%);  tuned regression [54, 53, 54, 56, 54] mean 54.2/64 (85%);  gap -6.2
+   all (~51) training swabs: fixed GCN mean 50.7/64; tuned regression 54/64;  gap -3.3
+saved data/results_fixed/gcn_potential_k5_curve.json

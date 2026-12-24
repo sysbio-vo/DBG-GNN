@@ -1,0 +1,50 @@
+{
+  "run_id": "SRR27257710",
+  "source_pairs": 2169153,
+  "screened_pairs": 180000,
+  "pairs_after_fastp": 166907,
+  "pairs_removed_by_fastp": 13093,
+  "reads_with_adapter_trimmed": 98696,
+  "adapter_dimer_pairs": 8638,
+  "too_short_pairs": 4430,
+  "human_pairs": 39972,
+  "human_fraction_of_trimmed": 0.23949,
+  "retained_pairs": 100000,
+  "retained_bases": 28956838,
+  "mean_retained_read_length": 144.78,
+  "batches": [
+    {
+      "screened": 180000,
+      "pairs_in": 180000,
+      "pairs_out": 166907,
+      "adapters_detected": [
+        "GATCGGAAGAGCGGTTCAGCAGGAATGCCGAG",
+        "GATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT"
+      ],
+      "reads_with_adapter_trimmed": 98696,
+      "adapter_dimer_pairs": 8638,
+      "too_short_pairs": 4430,
+      "adapter_bases_trimmed": 5560302,
+      "mean_length_after": [
+        144,
+        144
+      ],
+      "insert_size_peak": 140,
+      "human_pairs": 39972,
+      "kept_candidates": 126935
+    }
+  ],
+  "seed": "112897506373122137397364119244105803321",
+  "order": "NumPy PCG64 shuffle of source pair indices",
+  "fastp": "fastp 1.4.0",
+  "fastp_options": "--detect_adapter_for_pe --trim_poly_x --length_required 50",
+  "bowtie2": "bowtie2-align-s-v256 version 2.5.5",
+  "bowtie2_options": "--very-sensitive-local, mates aligned as single reads",
+  "host_rule": "pair removed if either mate aligns",
+  "reference": "GRCh38_noalt_as",
+  "strand_asymmetry_5mer": 0.0033,
+  "numpy": "2.3.5",
+  "sha256_r1": "6765c0dc9ad710c0a81e05c4cd576a1ab8ceb3891fd1eb14b7bdf816d926bce1",
+  "sha256_r2": "7ce8a4cc310fdc404709cdf3b6492a94e3e94de567427b2ffbba67abc20d023b",
+  "wall_seconds": 21.9
+}

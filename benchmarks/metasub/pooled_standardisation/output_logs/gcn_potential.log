@@ -1,0 +1,24 @@
+settings per fold (dropout, edge scaling): [(0.5, 'mean1'), (0.0, 'mean1'), (0.5, 'mean1'), (0.5, 'mean1'), (0.5, 'max')]; regression C per fold: [1.0, 0.1, 0.1, 0.1, 1.0]
+1. SHUFFLED WIRING (ten runs each: for the shuffles, two random shuffles x five seeds)
+true de Bruijn wiring (reference)                          [51, 50, 47, 47, 48, 49, 51, 47, 45, 46]  mean 48.1/64 (75%)
+   edge weights moved to random edges, shuffle 1           [53, 50, 50, 50, 50]  mean 50.6/64 (79%)
+   edge weights moved to random edges, shuffle 2           [48, 51, 51, 47, 46]  mean 48.6/64 (76%)
+edge weights moved to random edges                         mean 49.6/64 (78%), range 46-53
+   edges rewired to random target nodes, shuffle 1         [51, 48, 52, 49, 55]  mean 51.0/64 (80%)
+   edges rewired to random target nodes, shuffle 2         [44, 47, 50, 50, 48]  mean 47.8/64 (75%)
+edges rewired to random target nodes                       mean 49.4/64 (77%), range 44-55
+   node features moved to random nodes, shuffle 1          [51, 52, 49, 49, 47]  mean 49.6/64 (78%)
+   node features moved to random nodes, shuffle 2          [47, 51, 48, 47, 50]  mean 48.6/64 (76%)
+node features moved to random nodes                        mean 49.1/64 (77%), range 47-52
+   all node features identical (no k-mer identity), shuffle 1 [27, 32, 29, 26, 25]  mean 27.8/64 (43%)
+   all node features identical (no k-mer identity), shuffle 2 [29, 30, 26, 31, 27]  mean 28.6/64 (45%)
+all node features identical (no k-mer identity)            mean 28.2/64 (44%), range 25-32
+3. ABUNDANCE ON THE NODES (ten seeds each)
+node feature added: k-mer abundance (mean 1)               [52, 49, 52, 54, 52, 49, 47, 47, 53, 51]  mean 50.6/64 (79%)
+node feature added: abundance, log-ratio standardised      [48, 54, 49, 49, 47, 49, 45, 50, 50, 51]  mean 49.2/64 (77%)
+2. LEARNING CURVE (training swabs drawn at random, equal numbers per city; five draws per size)
+   16 training swabs: fixed GCN [32, 31, 41, 40, 38] mean 36.4/64 (57%);  tuned regression [43, 40, 45, 50, 46] mean 44.8/64 (70%);  gap -8.4
+   32 training swabs: fixed GCN [48, 44, 40, 43, 41] mean 43.2/64 (68%);  tuned regression [54, 50, 56, 56, 54] mean 54.0/64 (84%);  gap -10.8
+   48 training swabs: fixed GCN [49, 48, 45, 44, 48] mean 46.8/64 (73%);  tuned regression [56, 54, 55, 56, 54] mean 55.0/64 (86%);  gap -8.2
+   all (~51) training swabs: fixed GCN mean 50.2/64; tuned regression 56/64;  gap -5.8
+saved data/results_fixed/gcn_potential_k4.json
