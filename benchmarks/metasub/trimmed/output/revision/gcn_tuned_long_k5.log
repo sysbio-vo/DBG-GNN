@@ -1,0 +1,70 @@
+inner k=5 fold 0 gcn_real inner 1: 361s, median train acc 1.00
+inner k=5 fold 0 gcn_real inner 2: 352s, median train acc 1.00
+inner k=5 fold 0 gcn_real inner 3: 3816s, median train acc 1.00
+inner k=5 fold 0 gcn_real inner 4: 324s, median train acc 1.00
+inner k=5 fold 0 gcn_perm inner 1: 310s, median train acc 1.00
+inner k=5 fold 0 gcn_perm inner 2: 298s, median train acc 0.99
+inner k=5 fold 0 gcn_perm inner 3: 308s, median train acc 0.97
+inner k=5 fold 0 gcn_perm inner 4: 328s, median train acc 1.00
+inner k=5 fold 0 gcn_noedge inner 1: 304s, median train acc 1.00
+inner k=5 fold 0 gcn_noedge inner 2: 294s, median train acc 1.00
+inner k=5 fold 0 gcn_noedge inner 3: 301s, median train acc 1.00
+inner k=5 fold 0 gcn_noedge inner 4: 319s, median train acc 1.00
+inner k=5 fold 1 gcn_real inner 0: 311s, median train acc 1.00
+inner k=5 fold 1 gcn_real inner 2: 297s, median train acc 1.00
+inner k=5 fold 1 gcn_real inner 3: 308s, median train acc 0.95
+inner k=5 fold 1 gcn_real inner 4: 323s, median train acc 0.98
+inner k=5 fold 1 gcn_perm inner 0: 302s, median train acc 1.00
+inner k=5 fold 1 gcn_perm inner 2: 288s, median train acc 0.96
+inner k=5 fold 1 gcn_perm inner 3: 243s, median train acc 0.92
+inner k=5 fold 1 gcn_perm inner 4: 166s, median train acc 0.98
+inner k=5 fold 1 gcn_noedge inner 0: 152s, median train acc 1.00
+inner k=5 fold 1 gcn_noedge inner 2: 148s, median train acc 1.00
+inner k=5 fold 1 gcn_noedge inner 3: 152s, median train acc 0.95
+inner k=5 fold 1 gcn_noedge inner 4: 160s, median train acc 0.98
+inner k=5 fold 2 gcn_real inner 0: 153s, median train acc 1.00
+inner k=5 fold 2 gcn_real inner 1: 153s, median train acc 1.00
+inner k=5 fold 2 gcn_real inner 3: 153s, median train acc 0.97
+inner k=5 fold 2 gcn_real inner 4: 161s, median train acc 0.97
+inner k=5 fold 2 gcn_perm inner 0: 154s, median train acc 0.97
+inner k=5 fold 2 gcn_perm inner 1: 154s, median train acc 0.96
+inner k=5 fold 2 gcn_perm inner 3: 154s, median train acc 0.92
+inner k=5 fold 2 gcn_perm inner 4: 161s, median train acc 0.96
+inner k=5 fold 2 gcn_noedge inner 0: 148s, median train acc 1.00
+inner k=5 fold 2 gcn_noedge inner 1: 148s, median train acc 1.00
+inner k=5 fold 2 gcn_noedge inner 3: 148s, median train acc 0.97
+inner k=5 fold 2 gcn_noedge inner 4: 156s, median train acc 0.97
+inner k=5 fold 3 gcn_real inner 0: 157s, median train acc 1.00
+inner k=5 fold 3 gcn_real inner 1: 157s, median train acc 0.97
+inner k=5 fold 3 gcn_real inner 2: 153s, median train acc 0.97
+inner k=5 fold 3 gcn_real inner 4: 165s, median train acc 0.98
+inner k=5 fold 3 gcn_perm inner 0: 157s, median train acc 0.97
+inner k=5 fold 3 gcn_perm inner 1: 157s, median train acc 0.92
+inner k=5 fold 3 gcn_perm inner 2: 153s, median train acc 0.95
+inner k=5 fold 3 gcn_perm inner 4: 166s, median train acc 0.96
+inner k=5 fold 3 gcn_noedge inner 0: 152s, median train acc 1.00
+inner k=5 fold 3 gcn_noedge inner 1: 152s, median train acc 0.96
+inner k=5 fold 3 gcn_noedge inner 2: 148s, median train acc 0.97
+inner k=5 fold 3 gcn_noedge inner 4: 160s, median train acc 0.98
+inner k=5 fold 4 gcn_real inner 0: 165s, median train acc 1.00
+inner k=5 fold 4 gcn_real inner 1: 165s, median train acc 0.98
+inner k=5 fold 4 gcn_real inner 2: 160s, median train acc 0.97
+inner k=5 fold 4 gcn_real inner 3: 165s, median train acc 0.98
+inner k=5 fold 4 gcn_perm inner 0: 166s, median train acc 1.00
+inner k=5 fold 4 gcn_perm inner 1: 166s, median train acc 0.98
+inner k=5 fold 4 gcn_perm inner 2: 161s, median train acc 0.95
+inner k=5 fold 4 gcn_perm inner 3: 166s, median train acc 0.95
+inner k=5 fold 4 gcn_noedge inner 0: 159s, median train acc 1.00
+inner k=5 fold 4 gcn_noedge inner 1: 159s, median train acc 0.98
+inner k=5 fold 4 gcn_noedge inner 2: 155s, median train acc 0.97
+inner k=5 fold 4 gcn_noedge inner 3: 160s, median train acc 0.98
+final|5|gcn_real|0|5|2000: train acc 1.00 (70s)
+final|5|gcn_perm|0|4|2000: train acc 0.97 (70s)
+final|5|gcn_noedge|0|3|2000: train acc 1.00 (68s)
+final|5|gcn_real|1|0|2000: train acc 0.98 (70s)
+final|5|gcn_real|2|1|1000: train acc 1.00 (34s)
+final|5|gcn_perm|2|4|1000: train acc 0.88 (35s)
+final|5|gcn_real|3|6|2000: train acc 0.95 (70s)
+final|5|gcn_perm|3|2|2000: train acc 0.94 (70s)
+final|5|gcn_perm|4|2|2000: train acc 0.96 (73s)
+{"gcn_real": 46, "gcn_perm": 41, "gcn_noedge": 45, "regression": 54}

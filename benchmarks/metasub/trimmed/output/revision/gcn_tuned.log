@@ -1,0 +1,754 @@
+inner k=5 fold 0 gcn_real inner 1: 36 fits in 49.3s, median train acc 0.92
+inner k=5 fold 0 gcn_real inner 2: 36 fits in 53.9s, median train acc 0.82
+inner k=5 fold 0 gcn_real inner 3: 36 fits in 105.6s, median train acc 0.82
+inner k=5 fold 0 gcn_real inner 4: 36 fits in 63.7s, median train acc 0.94
+inner k=5 fold 0 gcn_perm inner 1: 36 fits in 45.2s, median train acc 0.87
+inner k=5 fold 0 gcn_perm inner 2: 36 fits in 44.0s, median train acc 0.70
+inner k=5 fold 0 gcn_perm inner 3: 36 fits in 45.2s, median train acc 0.79
+inner k=5 fold 0 gcn_perm inner 4: 36 fits in 47.5s, median train acc 0.91
+inner k=5 fold 0 gcn_noedge inner 1: 36 fits in 44.0s, median train acc 0.89
+inner k=5 fold 0 gcn_noedge inner 2: 36 fits in 42.9s, median train acc 0.81
+inner k=5 fold 0 gcn_noedge inner 3: 36 fits in 44.1s, median train acc 0.86
+inner k=5 fold 0 gcn_noedge inner 4: 36 fits in 46.7s, median train acc 0.95
+inner k=5 fold 1 gcn_real inner 0: 36 fits in 45.1s, median train acc 0.88
+inner k=5 fold 1 gcn_real inner 2: 36 fits in 44.4s, median train acc 0.84
+inner k=5 fold 1 gcn_real inner 3: 36 fits in 46.1s, median train acc 0.82
+inner k=5 fold 1 gcn_real inner 4: 36 fits in 48.3s, median train acc 0.85
+inner k=5 fold 1 gcn_perm inner 0: 36 fits in 45.8s, median train acc 0.84
+inner k=5 fold 1 gcn_perm inner 2: 36 fits in 44.2s, median train acc 0.76
+inner k=5 fold 1 gcn_perm inner 3: 36 fits in 45.2s, median train acc 0.79
+inner k=5 fold 1 gcn_perm inner 4: 36 fits in 47.6s, median train acc 0.82
+inner k=5 fold 1 gcn_noedge inner 0: 36 fits in 44.1s, median train acc 0.91
+inner k=5 fold 1 gcn_noedge inner 2: 36 fits in 43.1s, median train acc 0.82
+inner k=5 fold 1 gcn_noedge inner 3: 36 fits in 44.1s, median train acc 0.79
+inner k=5 fold 1 gcn_noedge inner 4: 36 fits in 46.4s, median train acc 0.84
+inner k=5 fold 2 gcn_real inner 0: 36 fits in 43.9s, median train acc 0.84
+inner k=5 fold 2 gcn_real inner 1: 36 fits in 44.1s, median train acc 0.84
+inner k=5 fold 2 gcn_real inner 3: 36 fits in 43.9s, median train acc 0.78
+inner k=5 fold 2 gcn_real inner 4: 36 fits in 46.3s, median train acc 0.87
+inner k=5 fold 2 gcn_perm inner 0: 36 fits in 44.0s, median train acc 0.69
+inner k=5 fold 2 gcn_perm inner 1: 36 fits in 44.2s, median train acc 0.76
+inner k=5 fold 2 gcn_perm inner 3: 36 fits in 44.0s, median train acc 0.70
+inner k=5 fold 2 gcn_perm inner 4: 36 fits in 46.6s, median train acc 0.82
+inner k=5 fold 2 gcn_noedge inner 0: 36 fits in 43.5s, median train acc 0.82
+inner k=5 fold 2 gcn_noedge inner 1: 36 fits in 43.6s, median train acc 0.84
+inner k=5 fold 2 gcn_noedge inner 3: 36 fits in 43.7s, median train acc 0.80
+inner k=5 fold 2 gcn_noedge inner 4: 36 fits in 45.5s, median train acc 0.87
+inner k=5 fold 3 gcn_real inner 0: 36 fits in 45.2s, median train acc 0.88
+inner k=5 fold 3 gcn_real inner 1: 36 fits in 45.3s, median train acc 0.83
+inner k=5 fold 3 gcn_real inner 2: 36 fits in 44.0s, median train acc 0.78
+inner k=5 fold 3 gcn_real inner 4: 36 fits in 47.5s, median train acc 0.93
+inner k=5 fold 3 gcn_perm inner 0: 36 fits in 45.2s, median train acc 0.82
+inner k=5 fold 3 gcn_perm inner 1: 36 fits in 45.2s, median train acc 0.79
+inner k=5 fold 3 gcn_perm inner 2: 36 fits in 44.0s, median train acc 0.70
+inner k=5 fold 3 gcn_perm inner 4: 36 fits in 47.5s, median train acc 0.88
+inner k=5 fold 3 gcn_noedge inner 0: 36 fits in 44.0s, median train acc 0.87
+inner k=5 fold 3 gcn_noedge inner 1: 36 fits in 44.0s, median train acc 0.82
+inner k=5 fold 3 gcn_noedge inner 2: 36 fits in 43.0s, median train acc 0.76
+inner k=5 fold 3 gcn_noedge inner 4: 36 fits in 46.5s, median train acc 0.93
+inner k=5 fold 4 gcn_real inner 0: 36 fits in 47.5s, median train acc 0.93
+inner k=5 fold 4 gcn_real inner 1: 36 fits in 48.2s, median train acc 0.85
+inner k=5 fold 4 gcn_real inner 2: 36 fits in 47.9s, median train acc 0.87
+inner k=5 fold 4 gcn_real inner 3: 36 fits in 48.5s, median train acc 0.93
+inner k=5 fold 4 gcn_perm inner 0: 36 fits in 48.2s, median train acc 0.88
+inner k=5 fold 4 gcn_perm inner 1: 36 fits in 47.7s, median train acc 0.82
+inner k=5 fold 4 gcn_perm inner 2: 36 fits in 46.4s, median train acc 0.76
+inner k=5 fold 4 gcn_perm inner 3: 36 fits in 47.5s, median train acc 0.88
+inner k=5 fold 4 gcn_noedge inner 0: 36 fits in 46.3s, median train acc 0.93
+inner k=5 fold 4 gcn_noedge inner 1: 36 fits in 46.3s, median train acc 0.88
+inner k=5 fold 4 gcn_noedge inner 2: 36 fits in 45.2s, median train acc 0.85
+inner k=5 fold 4 gcn_noedge inner 3: 36 fits in 46.4s, median train acc 0.93
+final k=5 fold 0 gcn_real inner None: 10 fits in 4.5s, median train acc 0.55
+final k=5 fold 0 gcn_perm inner None: 10 fits in 8.0s, median train acc 0.71
+final k=5 fold 0 gcn_noedge inner None: 10 fits in 4.0s, median train acc 0.53
+final k=5 fold 1 gcn_real inner None: 10 fits in 13.9s, median train acc 0.82
+final k=5 fold 1 gcn_perm inner None: 10 fits in 8.1s, median train acc 0.74
+final k=5 fold 1 gcn_noedge inner None: 10 fits in 7.8s, median train acc 0.75
+final k=5 fold 2 gcn_real inner None: 10 fits in 3.9s, median train acc 0.47
+final k=5 fold 2 gcn_perm inner None: 10 fits in 2.0s, median train acc 0.49
+final k=5 fold 2 gcn_noedge inner None: 10 fits in 2.0s, median train acc 0.55
+final k=5 fold 3 gcn_real inner None: 10 fits in 4.1s, median train acc 0.51
+final k=5 fold 3 gcn_perm inner None: 10 fits in 4.1s, median train acc 0.55
+final k=5 fold 3 gcn_noedge inner None: 10 fits in 2.0s, median train acc 0.54
+final k=5 fold 4 gcn_real inner None: 10 fits in 4.2s, median train acc 0.58
+final k=5 fold 4 gcn_perm inner None: 10 fits in 2.1s, median train acc 0.61
+final k=5 fold 4 gcn_noedge inner None: 10 fits in 2.1s, median train acc 0.64
+{
+  "k": 5,
+  "grid": [
+    {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.001,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.001,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.001,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.001,
+      "dropout": 0.2
+    }
+  ],
+  "epochs": [
+    50,
+    100,
+    200,
+    350,
+    500
+  ],
+  "chosen": {
+    "gcn_real|fold0": {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 1.0447093169446664
+    },
+    "gcn_real|fold1": {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.5,
+      "epochs": 350,
+      "inner_log_loss": 0.8036275299286068
+    },
+    "gcn_real|fold2": {
+      "lr": 0.001,
+      "wd": 0.001,
+      "dropout": 0.5,
+      "epochs": 100,
+      "inner_log_loss": 1.14393005843282
+    },
+    "gcn_real|fold3": {
+      "lr": 0.001,
+      "wd": 0.001,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 1.088431330203628
+    },
+    "gcn_real|fold4": {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 100,
+      "inner_log_loss": 1.001422964259118
+    },
+    "gcn_real|per_seed_correct": [
+      33,
+      32,
+      29,
+      30,
+      33,
+      35,
+      32,
+      33,
+      30,
+      34
+    ],
+    "gcn_perm|fold0": {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.2,
+      "epochs": 200,
+      "inner_log_loss": 1.034428743717586
+    },
+    "gcn_perm|fold1": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 200,
+      "inner_log_loss": 0.7247705960419065
+    },
+    "gcn_perm|fold2": {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 50,
+      "inner_log_loss": 1.1293378483930112
+    },
+    "gcn_perm|fold3": {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 1.0862736733410137
+    },
+    "gcn_perm|fold4": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 50,
+      "inner_log_loss": 1.0565449787017058
+    },
+    "gcn_perm|per_seed_correct": [
+      37,
+      31,
+      36,
+      33,
+      34,
+      34,
+      28,
+      36,
+      31,
+      34
+    ],
+    "gcn_noedge|fold0": {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 1.049162896304948
+    },
+    "gcn_noedge|fold1": {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.5,
+      "epochs": 200,
+      "inner_log_loss": 0.8149323640234966
+    },
+    "gcn_noedge|fold2": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 50,
+      "inner_log_loss": 1.1218581388384232
+    },
+    "gcn_noedge|fold3": {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 50,
+      "inner_log_loss": 1.0902916974336554
+    },
+    "gcn_noedge|fold4": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 50,
+      "inner_log_loss": 0.9703581286165813
+    },
+    "gcn_noedge|per_seed_correct": [
+      33,
+      31,
+      35,
+      33,
+      32,
+      32,
+      33,
+      31,
+      31,
+      32
+    ]
+  },
+  "contrasts": {
+    "gcn_real vs gcn_noedge": {
+      "correct_a": 33,
+      "correct_b": 34,
+      "log_loss_a": 1.3935381512817655,
+      "log_loss_b": 1.1998154928619167,
+      "mcnemar": {
+        "a_only": 3,
+        "b_only": 4,
+        "p_exact": 1.0
+      },
+      "accuracy": {
+        "diff": -0.015625,
+        "ci_low": -0.09215686274509804,
+        "ci_high": 0.06145833333333332
+      },
+      "log_loss": {
+        "diff": 0.19372265841984887,
+        "ci_low": 0.001208767712516515,
+        "ci_high": 0.5188754710820775
+      }
+    },
+    "gcn_real vs gcn_perm": {
+      "correct_a": 33,
+      "correct_b": 33,
+      "log_loss_a": 1.3935381512817655,
+      "log_loss_b": 1.1530233048692113,
+      "mcnemar": {
+        "a_only": 9,
+        "b_only": 9,
+        "p_exact": 1.0
+      },
+      "accuracy": {
+        "diff": 0.0,
+        "ci_low": -0.1264721200980392,
+        "ci_high": 0.1262448208450046
+      },
+      "log_loss": {
+        "diff": 0.24051484641255427,
+        "ci_low": 0.018575433383246024,
+        "ci_high": 0.5894600828922061
+      }
+    },
+    "gcn_real vs regression": {
+      "correct_a": 33,
+      "correct_b": 54,
+      "log_loss_a": 1.3935381512817655,
+      "log_loss_b": 0.4692217394935153,
+      "mcnemar": {
+        "a_only": 2,
+        "b_only": 23,
+        "p_exact": 1.9431114196777344e-05
+      },
+      "accuracy": {
+        "diff": -0.328125,
+        "ci_low": -0.4441975227591036,
+        "ci_high": -0.20581967326404246
+      },
+      "log_loss": {
+        "diff": 0.9243164117882502,
+        "ci_low": 0.4811136743274676,
+        "ci_high": 1.5487918591408543
+      }
+    },
+    "gcn_noedge vs regression": {
+      "correct_a": 34,
+      "correct_b": 54,
+      "log_loss_a": 1.1998154928619167,
+      "log_loss_b": 0.4692217394935153,
+      "mcnemar": {
+        "a_only": 2,
+        "b_only": 22,
+        "p_exact": 3.5881996154785156e-05
+      },
+      "accuracy": {
+        "diff": -0.3125,
+        "ci_low": -0.4217262826183104,
+        "ci_high": -0.19375
+      },
+      "log_loss": {
+        "diff": 0.7305937533684013,
+        "ci_low": 0.42091440958630355,
+        "ci_high": 1.0530299005063988
+      }
+    }
+  },
+  "script_sha256": "bcaab3de2c03a79d48e0b54fe0e538c6c39d2398cfd1c5694c4ae072be02f977"
+}
+inner k=4 fold 0 gcn_real inner 1: 36 fits in 12.2s, median train acc 0.80
+inner k=4 fold 0 gcn_real inner 2: 36 fits in 11.5s, median train acc 0.80
+inner k=4 fold 0 gcn_real inner 3: 36 fits in 11.7s, median train acc 0.76
+inner k=4 fold 0 gcn_real inner 4: 36 fits in 12.4s, median train acc 0.98
+inner k=4 fold 0 gcn_perm inner 1: 36 fits in 11.8s, median train acc 0.76
+inner k=4 fold 0 gcn_perm inner 2: 36 fits in 11.6s, median train acc 0.73
+inner k=4 fold 0 gcn_perm inner 3: 36 fits in 12.2s, median train acc 0.76
+inner k=4 fold 0 gcn_perm inner 4: 36 fits in 12.8s, median train acc 0.93
+inner k=4 fold 0 gcn_noedge inner 1: 36 fits in 12.1s, median train acc 0.91
+inner k=4 fold 0 gcn_noedge inner 2: 36 fits in 11.4s, median train acc 0.84
+inner k=4 fold 0 gcn_noedge inner 3: 36 fits in 11.5s, median train acc 0.82
+inner k=4 fold 0 gcn_noedge inner 4: 36 fits in 12.1s, median train acc 0.98
+inner k=4 fold 1 gcn_real inner 0: 36 fits in 11.8s, median train acc 0.78
+inner k=4 fold 1 gcn_real inner 2: 36 fits in 12.5s, median train acc 0.76
+inner k=4 fold 1 gcn_real inner 3: 36 fits in 13.0s, median train acc 0.76
+inner k=4 fold 1 gcn_real inner 4: 36 fits in 13.6s, median train acc 0.82
+inner k=4 fold 1 gcn_perm inner 0: 36 fits in 12.7s, median train acc 0.74
+inner k=4 fold 1 gcn_perm inner 2: 36 fits in 12.8s, median train acc 0.73
+inner k=4 fold 1 gcn_perm inner 3: 36 fits in 13.7s, median train acc 0.74
+inner k=4 fold 1 gcn_perm inner 4: 36 fits in 13.6s, median train acc 0.80
+inner k=4 fold 1 gcn_noedge inner 0: 36 fits in 12.8s, median train acc 0.87
+inner k=4 fold 1 gcn_noedge inner 2: 36 fits in 12.3s, median train acc 0.81
+inner k=4 fold 1 gcn_noedge inner 3: 36 fits in 12.6s, median train acc 0.79
+inner k=4 fold 1 gcn_noedge inner 4: 36 fits in 13.3s, median train acc 0.86
+inner k=4 fold 2 gcn_real inner 0: 36 fits in 12.7s, median train acc 0.84
+inner k=4 fold 2 gcn_real inner 1: 36 fits in 12.5s, median train acc 0.78
+inner k=4 fold 2 gcn_real inner 3: 36 fits in 12.5s, median train acc 0.76
+inner k=4 fold 2 gcn_real inner 4: 36 fits in 13.4s, median train acc 0.90
+inner k=4 fold 2 gcn_perm inner 0: 36 fits in 12.4s, median train acc 0.78
+inner k=4 fold 2 gcn_perm inner 1: 36 fits in 12.0s, median train acc 0.76
+inner k=4 fold 2 gcn_perm inner 3: 36 fits in 11.8s, median train acc 0.73
+inner k=4 fold 2 gcn_perm inner 4: 36 fits in 12.5s, median train acc 0.85
+inner k=4 fold 2 gcn_noedge inner 0: 36 fits in 11.4s, median train acc 0.86
+inner k=4 fold 2 gcn_noedge inner 1: 36 fits in 11.4s, median train acc 0.88
+inner k=4 fold 2 gcn_noedge inner 3: 36 fits in 11.3s, median train acc 0.77
+inner k=4 fold 2 gcn_noedge inner 4: 36 fits in 12.0s, median train acc 0.90
+inner k=4 fold 3 gcn_real inner 0: 36 fits in 11.8s, median train acc 0.76
+inner k=4 fold 3 gcn_real inner 1: 36 fits in 11.9s, median train acc 0.78
+inner k=4 fold 3 gcn_real inner 2: 36 fits in 11.5s, median train acc 0.73
+inner k=4 fold 3 gcn_real inner 4: 36 fits in 12.5s, median train acc 0.88
+inner k=4 fold 3 gcn_perm inner 0: 36 fits in 11.7s, median train acc 0.74
+inner k=4 fold 3 gcn_perm inner 1: 36 fits in 11.9s, median train acc 0.74
+inner k=4 fold 3 gcn_perm inner 2: 36 fits in 11.5s, median train acc 0.70
+inner k=4 fold 3 gcn_perm inner 4: 36 fits in 12.5s, median train acc 0.88
+inner k=4 fold 3 gcn_noedge inner 0: 36 fits in 11.6s, median train acc 0.84
+inner k=4 fold 3 gcn_noedge inner 1: 36 fits in 11.6s, median train acc 0.82
+inner k=4 fold 3 gcn_noedge inner 2: 36 fits in 11.3s, median train acc 0.77
+inner k=4 fold 3 gcn_noedge inner 4: 36 fits in 12.3s, median train acc 0.90
+inner k=4 fold 4 gcn_real inner 0: 36 fits in 12.5s, median train acc 0.93
+inner k=4 fold 4 gcn_real inner 1: 36 fits in 12.4s, median train acc 0.85
+inner k=4 fold 4 gcn_real inner 2: 36 fits in 12.2s, median train acc 0.90
+inner k=4 fold 4 gcn_real inner 3: 36 fits in 12.4s, median train acc 0.89
+inner k=4 fold 4 gcn_perm inner 0: 36 fits in 12.5s, median train acc 0.88
+inner k=4 fold 4 gcn_perm inner 1: 36 fits in 12.4s, median train acc 0.79
+inner k=4 fold 4 gcn_perm inner 2: 36 fits in 12.1s, median train acc 0.85
+inner k=4 fold 4 gcn_perm inner 3: 36 fits in 12.5s, median train acc 0.89
+inner k=4 fold 4 gcn_noedge inner 0: 36 fits in 12.1s, median train acc 0.98
+inner k=4 fold 4 gcn_noedge inner 1: 36 fits in 12.2s, median train acc 0.86
+inner k=4 fold 4 gcn_noedge inner 2: 36 fits in 11.8s, median train acc 0.87
+inner k=4 fold 4 gcn_noedge inner 3: 36 fits in 12.2s, median train acc 0.93
+final k=4 fold 0 gcn_real inner None: 10 fits in 1.4s, median train acc 0.54
+final k=4 fold 0 gcn_perm inner None: 10 fits in 0.9s, median train acc 0.55
+final k=4 fold 0 gcn_noedge inner None: 10 fits in 0.8s, median train acc 0.55
+final k=4 fold 1 gcn_real inner None: 10 fits in 3.3s, median train acc 0.74
+final k=4 fold 1 gcn_perm inner None: 10 fits in 3.4s, median train acc 0.76
+final k=4 fold 1 gcn_noedge inner None: 10 fits in 4.5s, median train acc 0.88
+final k=4 fold 2 gcn_real inner None: 10 fits in 0.9s, median train acc 0.51
+final k=4 fold 2 gcn_perm inner None: 10 fits in 0.5s, median train acc 0.50
+final k=4 fold 2 gcn_noedge inner None: 10 fits in 0.8s, median train acc 0.66
+final k=4 fold 3 gcn_real inner None: 10 fits in 0.5s, median train acc 0.56
+final k=4 fold 3 gcn_perm inner None: 10 fits in 0.5s, median train acc 0.53
+final k=4 fold 3 gcn_noedge inner None: 10 fits in 0.4s, median train acc 0.51
+final k=4 fold 4 gcn_real inner None: 10 fits in 0.9s, median train acc 0.60
+final k=4 fold 4 gcn_perm inner None: 10 fits in 0.9s, median train acc 0.61
+final k=4 fold 4 gcn_noedge inner None: 10 fits in 0.9s, median train acc 0.74
+{
+  "k": 4,
+  "grid": [
+    {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.001,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.001,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.001,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.001,
+      "wd": 0.001,
+      "dropout": 0.2
+    }
+  ],
+  "epochs": [
+    50,
+    100,
+    200,
+    350,
+    500
+  ],
+  "chosen": {
+    "gcn_real|fold0": {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 1.0464545094582096
+    },
+    "gcn_real|fold1": {
+      "lr": 0.01,
+      "wd": 0.001,
+      "dropout": 0.5,
+      "epochs": 350,
+      "inner_log_loss": 0.811238670279809
+    },
+    "gcn_real|fold2": {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 100,
+      "inner_log_loss": 1.1540966347047221
+    },
+    "gcn_real|fold3": {
+      "lr": 0.003,
+      "wd": 0.001,
+      "dropout": 0.2,
+      "epochs": 50,
+      "inner_log_loss": 1.0822514284392482
+    },
+    "gcn_real|fold4": {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 100,
+      "inner_log_loss": 1.0154770874393673
+    },
+    "gcn_real|per_seed_correct": [
+      30,
+      26,
+      31,
+      34,
+      32,
+      31,
+      28,
+      32,
+      31,
+      32
+    ],
+    "gcn_perm|fold0": {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 1.0392021738720671
+    },
+    "gcn_perm|fold1": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 350,
+      "inner_log_loss": 0.8568178292582781
+    },
+    "gcn_perm|fold2": {
+      "lr": 0.003,
+      "wd": 0.001,
+      "dropout": 0.5,
+      "epochs": 50,
+      "inner_log_loss": 1.132234816421075
+    },
+    "gcn_perm|fold3": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 50,
+      "inner_log_loss": 1.0680842450233943
+    },
+    "gcn_perm|fold4": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 100,
+      "inner_log_loss": 1.0272876054348583
+    },
+    "gcn_perm|per_seed_correct": [
+      29,
+      31,
+      28,
+      33,
+      31,
+      29,
+      29,
+      31,
+      29,
+      35
+    ],
+    "gcn_noedge|fold0": {
+      "lr": 0.001,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 1.0554252750188455
+    },
+    "gcn_noedge|fold1": {
+      "lr": 0.003,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 500,
+      "inner_log_loss": 0.7579792214223305
+    },
+    "gcn_noedge|fold2": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.5,
+      "epochs": 100,
+      "inner_log_loss": 1.070354535401808
+    },
+    "gcn_noedge|fold3": {
+      "lr": 0.003,
+      "wd": 0.001,
+      "dropout": 0.2,
+      "epochs": 50,
+      "inner_log_loss": 1.0700457075374536
+    },
+    "gcn_noedge|fold4": {
+      "lr": 0.01,
+      "wd": 0.0,
+      "dropout": 0.2,
+      "epochs": 100,
+      "inner_log_loss": 0.9425667396261487
+    },
+    "gcn_noedge|per_seed_correct": [
+      32,
+      35,
+      38,
+      33,
+      37,
+      34,
+      33,
+      37,
+      30,
+      37
+    ]
+  },
+  "contrasts": {
+    "gcn_real vs gcn_noedge": {
+      "correct_a": 30,
+      "correct_b": 36,
+      "log_loss_a": 1.3174305954286614,
+      "log_loss_b": 1.1616300931434251,
+      "mcnemar": {
+        "a_only": 3,
+        "b_only": 9,
+        "p_exact": 0.14599609375
+      },
+      "accuracy": {
+        "diff": -0.09375,
+        "ci_low": -0.19642857142857142,
+        "ci_high": 9.1911764704548e-06
+      },
+      "log_loss": {
+        "diff": 0.15580050228523634,
+        "ci_low": -0.007708455813663024,
+        "ci_high": 0.36199103217612594
+      }
+    },
+    "gcn_real vs gcn_perm": {
+      "correct_a": 30,
+      "correct_b": 28,
+      "log_loss_a": 1.3174305954286614,
+      "log_loss_b": 1.3197566313107614,
+      "mcnemar": {
+        "a_only": 3,
+        "b_only": 1,
+        "p_exact": 0.625
+      },
+      "accuracy": {
+        "diff": 0.03125,
+        "ci_low": -0.02055921052631579,
+        "ci_high": 0.09424164731682144
+      },
+      "log_loss": {
+        "diff": -0.0023260358821000603,
+        "ci_low": -0.04071728964995721,
+        "ci_high": 0.03853542626876383
+      }
+    },
+    "gcn_real vs regression": {
+      "correct_a": 30,
+      "correct_b": 54,
+      "log_loss_a": 1.3174305954286614,
+      "log_loss_b": 0.5994517463437686,
+      "mcnemar": {
+        "a_only": 1,
+        "b_only": 25,
+        "p_exact": 8.046627044677734e-07
+      },
+      "accuracy": {
+        "diff": -0.375,
+        "ci_low": -0.470984768907563,
+        "ci_high": -0.26785342261904765
+      },
+      "log_loss": {
+        "diff": 0.7179788490848926,
+        "ci_low": 0.36184226434761657,
+        "ci_high": 1.0453603623996952
+      }
+    },
+    "gcn_noedge vs regression": {
+      "correct_a": 36,
+      "correct_b": 54,
+      "log_loss_a": 1.1616300931434251,
+      "log_loss_b": 0.5994517463437686,
+      "mcnemar": {
+        "a_only": 2,
+        "b_only": 20,
+        "p_exact": 0.00012111663818359375
+      },
+      "accuracy": {
+        "diff": -0.28125,
+        "ci_low": -0.3885416666666667,
+        "ci_high": -0.15595456932773133
+      },
+      "log_loss": {
+        "diff": 0.5621783467996564,
+        "ci_low": 0.24095191698936555,
+        "ci_high": 0.8378362523689437
+      }
+    }
+  },
+  "script_sha256": "bcaab3de2c03a79d48e0b54fe0e538c6c39d2398cfd1c5694c4ae072be02f977"
+}

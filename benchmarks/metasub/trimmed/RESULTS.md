@@ -187,7 +187,7 @@ all 31-mers 0.338 -> 0.319, random groups 0.590 -> 0.820). Conclusions unchanged
 ## Primary GCN with standardised inputs (dbg_gcn_fixed.py)
 
 Output: `output/dbg_gcn_fixed/`. Reimplementation of the colleague's "standardisation fix" (their
-code is not available): node features = [z-scored log1p depth-normalised k-mer count (training-fold
+code is now in `../pooled_standardisation/`; see the revision experiments below): node features = [z-scored log1p depth-normalised k-mer count (training-fold
 stats), sub-2-mer composition z-scored over nodes]; published edges/weights, GCN_MLP, Adam lr 0.01,
 500 full-batch epochs; 10 seeds. Controls: node-label-permuted edges, no edges.
 
@@ -228,3 +228,26 @@ primary GCN 9/17. So the city signal is not only surface type. Those two cities 
 flowcells, so the stratum controls surface but not batch, and `within_flowcell.py` controls batch but not
 surface: holding both fixed leaves 8 swabs (6 Sacramento, 2 Santiago, baseline 6/8), too few to inform.
 
+## Revision experiments (2026-12-23 and 24)
+Output: `output/revision/`; plan and amendments in `PLAN.md` there, all paired tests in `comparisons.csv`.
+Correct of 64; ten-seed ensembles for k = 4-5, three seeds for k = 31.
+
+| GCN | k | Real edges | Permuted | No edges | Regression |
+|---|---|---|---|---|---|
+| Standardised inputs, tuned by log-loss (planned rule) | 5 / 4 | 33 / 30 | 33 / 28 | 34 / 36 | 54 / 54 |
+| Same, tuned by accuracy (post hoc), up to 500 epochs | 5 / 4 | 42 / 43 | 40 / 41 | 44 / 42 | 54 / 54 |
+| Same, up to 2,000 epochs | 5 / 4 | 46 / 46 | 41 / 44 | 45 / 41 | 54 / 54 |
+| Pooled standardisation, edge weights only | 5 / 4 | 52 / 52 | 53 / 54 | - | 53 / 54 on (k+1)-mers |
+| Pooled standardisation, node abundances | 5 / 4 | 48 / 48 | 52 / 52 | 51 / 51 | 53 / 54 on (k+1)-mers |
+| Shared graph, connected unitigs | 31 | 58 | 59 | 61 | 60 on the same unitigs |
+
+- `fixed_gcn.py` unmodified on these graphs: 53 (k = 5) and 52 (k = 4). The pooled-standardisation GCN does not differ
+  detectably from regression in accuracy (p = 1.0 and 0.63) but has higher log-loss (+0.47 [0.07, 1.02], +0.53 [0.08, 1.17]).
+  It was adopted after its held-out scores on these swabs were known, which favours the GCN.
+- No network did detectably better with real edges than with both permuted and absent ones. One partial advantage, lower
+  log-loss than permuted edges at k = 5 with up to 500 epochs (-0.78 [-1.45, -0.21]), was gone with up to 2,000 (+0.43 [-0.02, 0.91]).
+- With up to 2,000 epochs, 15 of 30 chosen settings used 2,000, the longest tested.
+- Unitigs had lower log-loss than all 20 random groupings (difference from their mean -0.349 [-0.606, -0.158]); accuracy
+  57 vs 53-54, not significant for any grouping (p = 0.125-0.25).
+- `k31_gcn_accuracy.py` (settings chosen by accuracy, sensitivity check) gives 58 real, 60 permuted and 61 without links. It retrains on
+  the GPU, which is not bit-for-bit repeatable, so probabilities can shift slightly between runs.

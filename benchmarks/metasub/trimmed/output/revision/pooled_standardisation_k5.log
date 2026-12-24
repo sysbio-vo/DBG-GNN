@@ -1,0 +1,39 @@
+k=5: tuned 6-mer regression (4096 features): C per fold [0.1, 0.01, 0.1, 1.0, 1.0]; held-out 56/64
+k=5: as published on clean reads: 6-mer regression 52/64, GCN 28/64
+k=5: outer fold 0: inner-CV correct for [(0.5, 'max'), (0.5, 'mean1'), (0.0, 'max'), (0.0, 'mean1')] = [36, 42, 33, 42] -> chosen (0.5, 'mean1')
+k=5: outer fold 1: inner-CV correct for [(0.5, 'max'), (0.5, 'mean1'), (0.0, 'max'), (0.0, 'mean1')] = [34, 42, 30, 40] -> chosen (0.5, 'mean1')
+k=5: outer fold 2: inner-CV correct for [(0.5, 'max'), (0.5, 'mean1'), (0.0, 'max'), (0.0, 'mean1')] = [31, 40, 36, 36] -> chosen (0.5, 'mean1')
+k=5: outer fold 3: inner-CV correct for [(0.5, 'max'), (0.5, 'mean1'), (0.0, 'max'), (0.0, 'mean1')] = [30, 39, 33, 32] -> chosen (0.5, 'mean1')
+k=5: outer fold 4: inner-CV correct for [(0.5, 'max'), (0.5, 'mean1'), (0.0, 'max'), (0.0, 'mean1')] = [39, 39, 33, 42] -> chosen (0.0, 'mean1')
+k=5: seed 0: held-out 53/64, training accuracy 0.99
+k=5: seed 1: held-out 54/64, training accuracy 1.00
+k=5: seed 2: held-out 51/64, training accuracy 1.00
+k=5: seed 3: held-out 51/64, training accuracy 0.99
+k=5: seed 4: held-out 50/64, training accuracy 1.00
+k=5: seed 5: held-out 50/64, training accuracy 0.99
+k=5: seed 6: held-out 49/64, training accuracy 0.99
+k=5: seed 7: held-out 49/64, training accuracy 1.00
+k=5: seed 8: held-out 52/64, training accuracy 0.99
+k=5: seed 9: held-out 53/64, training accuracy 0.98
+
+k=5 SUMMARY
+fixed GCN held-out over 10 seeds: [53, 54, 51, 51, 50, 50, 49, 49, 52, 53]  mean 51.2/64 (80.0%), sd 1.8; training accuracy mean 0.99, min fold 0.96
+fixed GCN, seeds averaged into one prediction: 53/64; per city [13, 15, 12, 13] (['Berlin', 'New York', 'Sacramento', 'Santiago'])
+tuned regression per city [15, 14, 13, 14]
+
+versus 6-mer regression as published (52/64):
+  mean difference -1.2 points (95% interval -10.6 to +7.6, stations resampled, seeds averaged)
+  GCN-only correct per seed [7, 6, 6, 5, 5, 5, 7, 4, 6, 7] (mean 5.8); regression-only correct per seed [6, 4, 7, 6, 7, 7, 10, 7, 6, 6] (mean 6.6)
+  expected GCN-only if the two models erred independently: 9.6
+  swabs the regression misses and the GCN gets right in at least 8 of 10 seeds: 5: [('SRR27257977', 'Berlin'), ('SRR27257590', 'Berlin'), ('SRR27257301', 'Sacramento'), ('SRR27257637', 'Santiago'), ('SRR27257597', 'Santiago')]
+  swabs the regression gets right and the GCN misses in at least 8 of 10 seeds: 4
+
+versus 6-mer regression, tuned (56/64):
+  mean difference -7.5 points (95% interval -13.3 to -2.2, stations resampled, seeds averaged)
+  GCN-only correct per seed [2, 2, 1, 0, 1, 1, 2, 0, 1, 2] (mean 1.2); regression-only correct per seed [5, 4, 6, 5, 7, 7, 9, 7, 5, 5] (mean 6.0)
+  expected GCN-only if the two models erred independently: 6.4
+  swabs the regression misses and the GCN gets right in at least 8 of 10 seeds: 0: []
+  swabs the regression gets right and the GCN misses in at least 8 of 10 seeds: 3
+  averaging the two models' probabilities: 54/64 (regression alone 56, GCN alone 53)
+the 3 GCN-only swabs of the published model on clean reads (seeds correct out of 10; tuned regression correct?):
+   [('SRR27257352', 5, False), ('SRR27258001', 2, False), ('SRR27257597', 10, True)]

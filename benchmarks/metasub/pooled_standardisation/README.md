@@ -2,7 +2,10 @@
 
 This folder holds a second way of making the published de Bruijn GCN train, and a set of fast checks
 run with it. It complements `../trimmed/`, which has its own fix (`experiments/dbg_gcn_fixed.py`).
-The manuscript does not cite these numbers; they are kept here as a cross-check of its conclusions.
+The manuscript does not cite the numbers below, which come from a separate read preparation; they are kept
+as a cross-check of its conclusions. The revised manuscript does use this network: `fixed_gcn.py` was run
+unmodified on the graphs of `../trimmed/`, and `../trimmed/experiments/gcn_pooled_std.py` adds edge controls
+(outputs in `../trimmed/output/revision/`).
 
 Everything here was run on a separate preparation of the same 64 libraries (same cohort and folds,
 `data/cohort.csv` is identical to `../cohort.csv`). The scripts also run on the graphs in

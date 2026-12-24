@@ -1,0 +1,615 @@
+fold 0: 1,402,851 nodes, 1,564,014 links
+inner|real|0|1|0: train loss 0.000, train acc 1.00 (29s)
+inner|real|0|1|1: train loss 0.010, train acc 1.00 (28s)
+inner|real|0|1|2: train loss 0.003, train acc 1.00 (29s)
+inner|real|0|1|3: train loss 0.015, train acc 1.00 (29s)
+inner|real|0|2|0: train loss 0.000, train acc 1.00 (29s)
+inner|real|0|2|1: train loss 0.005, train acc 1.00 (29s)
+inner|real|0|2|2: train loss 0.002, train acc 1.00 (29s)
+inner|real|0|2|3: train loss 0.012, train acc 1.00 (29s)
+inner|real|0|3|0: train loss 0.000, train acc 1.00 (29s)
+inner|real|0|3|1: train loss 0.009, train acc 1.00 (29s)
+inner|real|0|3|2: train loss 0.002, train acc 1.00 (29s)
+inner|real|0|3|3: train loss 0.012, train acc 1.00 (29s)
+inner|real|0|4|0: train loss 0.000, train acc 1.00 (31s)
+inner|real|0|4|1: train loss 0.006, train acc 1.00 (31s)
+inner|real|0|4|2: train loss 0.003, train acc 1.00 (31s)
+inner|real|0|4|3: train loss 0.013, train acc 1.00 (31s)
+[W1223 18:29:36.009631631 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 125829120 bytes (free: 95617024, total: 8186822656).
+final|real|0|0: train loss 0.006, train acc 1.00 (37s)
+final|real|0|1: train loss 0.006, train acc 1.00 (37s)
+final|real|0|2: train loss 0.017, train acc 1.00 (37s)
+[W1223 18:31:44.434014365 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 203423744 bytes (free: 87228416, total: 8186822656).
+inner|perm|0|1|0: train loss 0.000, train acc 1.00 (64s)
+inner|perm|0|1|1: train loss 0.008, train acc 1.00 (64s)
+inner|perm|0|1|2: train loss 0.004, train acc 1.00 (64s)
+inner|perm|0|1|3: train loss 0.016, train acc 1.00 (64s)
+inner|perm|0|2|0: train loss 0.000, train acc 1.00 (64s)
+inner|perm|0|2|1: train loss 0.006, train acc 1.00 (64s)
+inner|perm|0|2|2: train loss 0.003, train acc 1.00 (64s)
+inner|perm|0|2|3: train loss 0.013, train acc 1.00 (63s)
+inner|perm|0|3|0: train loss 0.000, train acc 1.00 (64s)
+inner|perm|0|3|1: train loss 0.009, train acc 1.00 (64s)
+inner|perm|0|3|2: train loss 0.003, train acc 1.00 (64s)
+inner|perm|0|3|3: train loss 0.016, train acc 1.00 (64s)
+inner|perm|0|4|0: train loss 0.004, train acc 1.00 (67s)
+inner|perm|0|4|1: train loss 0.006, train acc 1.00 (67s)
+inner|perm|0|4|2: train loss 0.004, train acc 1.00 (67s)
+inner|perm|0|4|3: train loss 0.014, train acc 1.00 (67s)
+final|perm|0|0: train loss 0.007, train acc 1.00 (81s)
+final|perm|0|1: train loss 0.007, train acc 1.00 (81s)
+final|perm|0|2: train loss 0.010, train acc 1.00 (81s)
+inner|noedge|0|1|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|0|1|1: train loss 0.008, train acc 1.00 (8s)
+inner|noedge|0|1|2: train loss 0.004, train acc 1.00 (8s)
+inner|noedge|0|1|3: train loss 0.019, train acc 1.00 (8s)
+inner|noedge|0|2|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|0|2|1: train loss 0.006, train acc 1.00 (8s)
+inner|noedge|0|2|2: train loss 0.003, train acc 1.00 (8s)
+inner|noedge|0|2|3: train loss 0.012, train acc 1.00 (8s)
+inner|noedge|0|3|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|0|3|1: train loss 0.008, train acc 1.00 (8s)
+inner|noedge|0|3|2: train loss 0.003, train acc 1.00 (8s)
+inner|noedge|0|3|3: train loss 0.014, train acc 1.00 (8s)
+inner|noedge|0|4|0: train loss 0.000, train acc 1.00 (9s)
+inner|noedge|0|4|1: train loss 0.006, train acc 1.00 (9s)
+inner|noedge|0|4|2: train loss 0.003, train acc 1.00 (9s)
+inner|noedge|0|4|3: train loss 0.014, train acc 1.00 (9s)
+final|noedge|0|0: train loss 0.025, train acc 1.00 (5s)
+final|noedge|0|1: train loss 0.022, train acc 1.00 (6s)
+final|noedge|0|2: train loss 0.011, train acc 1.00 (6s)
+fold 1: 1,361,136 nodes, 1,521,364 links
+inner|real|1|0|0: train loss 0.000, train acc 1.00 (29s)
+inner|real|1|0|1: train loss 0.013, train acc 1.00 (29s)
+inner|real|1|0|2: train loss 0.002, train acc 1.00 (29s)
+inner|real|1|0|3: train loss 0.011, train acc 1.00 (29s)
+inner|real|1|2|0: train loss 0.000, train acc 1.00 (29s)
+inner|real|1|2|1: train loss 0.009, train acc 1.00 (29s)
+inner|real|1|2|2: train loss 0.001, train acc 1.00 (29s)
+inner|real|1|2|3: train loss 0.009, train acc 1.00 (28s)
+inner|real|1|3|0: train loss 0.000, train acc 1.00 (28s)
+inner|real|1|3|1: train loss 0.008, train acc 1.00 (28s)
+inner|real|1|3|2: train loss 0.001, train acc 1.00 (28s)
+inner|real|1|3|3: train loss 0.010, train acc 1.00 (28s)
+inner|real|1|4|0: train loss 0.000, train acc 1.00 (30s)
+inner|real|1|4|1: train loss 0.004, train acc 1.00 (30s)
+inner|real|1|4|2: train loss 0.002, train acc 1.00 (30s)
+inner|real|1|4|3: train loss 0.011, train acc 1.00 (30s)
+final|real|1|0: train loss 0.000, train acc 1.00 (19s)
+final|real|1|1: train loss 0.001, train acc 1.00 (19s)
+final|real|1|2: train loss 0.000, train acc 1.00 (19s)
+inner|perm|1|0|0: train loss 0.000, train acc 1.00 (62s)
+inner|perm|1|0|1: train loss 0.007, train acc 1.00 (62s)
+inner|perm|1|0|2: train loss 0.002, train acc 1.00 (62s)
+inner|perm|1|0|3: train loss 0.011, train acc 1.00 (62s)
+inner|perm|1|2|0: train loss 0.000, train acc 1.00 (61s)
+inner|perm|1|2|1: train loss 0.006, train acc 1.00 (61s)
+inner|perm|1|2|2: train loss 0.002, train acc 1.00 (61s)
+inner|perm|1|2|3: train loss 0.011, train acc 1.00 (61s)
+inner|perm|1|3|0: train loss 0.000, train acc 1.00 (62s)
+inner|perm|1|3|1: train loss 0.005, train acc 1.00 (62s)
+inner|perm|1|3|2: train loss 0.002, train acc 1.00 (62s)
+inner|perm|1|3|3: train loss 0.010, train acc 1.00 (62s)
+inner|perm|1|4|0: train loss 0.000, train acc 1.00 (65s)
+inner|perm|1|4|1: train loss 0.004, train acc 1.00 (65s)
+inner|perm|1|4|2: train loss 0.002, train acc 1.00 (65s)
+inner|perm|1|4|3: train loss 0.010, train acc 1.00 (65s)
+final|perm|1|0: train loss 0.008, train acc 1.00 (42s)
+final|perm|1|1: train loss 0.008, train acc 1.00 (42s)
+final|perm|1|2: train loss 0.012, train acc 1.00 (42s)
+inner|noedge|1|0|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|1|0|1: train loss 0.008, train acc 1.00 (8s)
+inner|noedge|1|0|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|1|0|3: train loss 0.012, train acc 1.00 (8s)
+inner|noedge|1|2|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|1|2|1: train loss 0.007, train acc 1.00 (8s)
+inner|noedge|1|2|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|1|2|3: train loss 0.010, train acc 1.00 (8s)
+inner|noedge|1|3|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|1|3|1: train loss 0.008, train acc 1.00 (8s)
+inner|noedge|1|3|2: train loss 0.001, train acc 1.00 (8s)
+inner|noedge|1|3|3: train loss 0.009, train acc 1.00 (8s)
+inner|noedge|1|4|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|1|4|1: train loss 0.003, train acc 1.00 (8s)
+inner|noedge|1|4|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|1|4|3: train loss 0.011, train acc 1.00 (8s)
+final|noedge|1|0: train loss 0.000, train acc 1.00 (5s)
+final|noedge|1|1: train loss 0.000, train acc 1.00 (5s)
+final|noedge|1|2: train loss 0.000, train acc 1.00 (5s)
+fold 2: 1,361,556 nodes, 1,514,597 links
+inner|real|2|0|0: train loss 0.002, train acc 1.00 (28s)
+inner|real|2|0|1: train loss 0.012, train acc 1.00 (28s)
+inner|real|2|0|2: train loss 0.003, train acc 1.00 (28s)
+inner|real|2|0|3: train loss 0.013, train acc 1.00 (28s)
+inner|real|2|1|0: train loss 0.000, train acc 1.00 (28s)
+inner|real|2|1|1: train loss 0.010, train acc 1.00 (28s)
+inner|real|2|1|2: train loss 0.003, train acc 1.00 (28s)
+inner|real|2|1|3: train loss 0.013, train acc 1.00 (28s)
+inner|real|2|3|0: train loss 0.000, train acc 1.00 (27s)
+inner|real|2|3|1: train loss 0.008, train acc 1.00 (27s)
+inner|real|2|3|2: train loss 0.003, train acc 1.00 (27s)
+inner|real|2|3|3: train loss 0.014, train acc 1.00 (27s)
+inner|real|2|4|0: train loss 0.011, train acc 1.00 (30s)
+inner|real|2|4|1: train loss 0.005, train acc 1.00 (30s)
+inner|real|2|4|2: train loss 0.002, train acc 1.00 (30s)
+inner|real|2|4|3: train loss 0.011, train acc 1.00 (30s)
+final|real|2|0: train loss 0.012, train acc 1.00 (35s)
+final|real|2|1: train loss 0.013, train acc 1.00 (35s)
+final|real|2|2: train loss 0.011, train acc 1.00 (35s)
+inner|perm|2|0|0: train loss 0.000, train acc 1.00 (60s)
+inner|perm|2|0|1: train loss 0.011, train acc 1.00 (61s)
+inner|perm|2|0|2: train loss 0.004, train acc 1.00 (61s)
+inner|perm|2|0|3: train loss 0.013, train acc 1.00 (61s)
+inner|perm|2|1|0: train loss 0.000, train acc 1.00 (60s)
+inner|perm|2|1|1: train loss 0.011, train acc 1.00 (60s)
+inner|perm|2|1|2: train loss 0.003, train acc 1.00 (60s)
+inner|perm|2|1|3: train loss 0.014, train acc 1.00 (60s)
+inner|perm|2|3|0: train loss 0.001, train acc 1.00 (61s)
+inner|perm|2|3|1: train loss 0.009, train acc 1.00 (61s)
+inner|perm|2|3|2: train loss 0.004, train acc 1.00 (61s)
+inner|perm|2|3|3: train loss 0.015, train acc 1.00 (61s)
+inner|perm|2|4|0: train loss 0.001, train acc 1.00 (64s)
+inner|perm|2|4|1: train loss 0.006, train acc 1.00 (64s)
+inner|perm|2|4|2: train loss 0.002, train acc 1.00 (64s)
+inner|perm|2|4|3: train loss 0.012, train acc 1.00 (64s)
+final|perm|2|0: train loss 0.005, train acc 1.00 (77s)
+final|perm|2|1: train loss 0.012, train acc 1.00 (77s)
+final|perm|2|2: train loss 0.007, train acc 1.00 (77s)
+inner|noedge|2|0|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|2|0|1: train loss 0.019, train acc 1.00 (8s)
+inner|noedge|2|0|2: train loss 0.004, train acc 1.00 (8s)
+inner|noedge|2|0|3: train loss 0.015, train acc 1.00 (8s)
+inner|noedge|2|1|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|2|1|1: train loss 0.012, train acc 1.00 (8s)
+inner|noedge|2|1|2: train loss 0.003, train acc 1.00 (8s)
+inner|noedge|2|1|3: train loss 0.014, train acc 1.00 (8s)
+inner|noedge|2|3|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|2|3|1: train loss 0.009, train acc 1.00 (8s)
+inner|noedge|2|3|2: train loss 0.003, train acc 1.00 (8s)
+inner|noedge|2|3|3: train loss 0.014, train acc 1.00 (8s)
+inner|noedge|2|4|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|2|4|1: train loss 0.005, train acc 1.00 (8s)
+inner|noedge|2|4|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|2|4|3: train loss 0.012, train acc 1.00 (8s)
+final|noedge|2|0: train loss 0.012, train acc 1.00 (10s)
+final|noedge|2|1: train loss 0.016, train acc 1.00 (10s)
+final|noedge|2|2: train loss 0.012, train acc 1.00 (10s)
+fold 3: 1,451,965 nodes, 1,622,327 links
+inner|real|3|0|0: train loss 0.000, train acc 1.00 (28s)
+inner|real|3|0|1: train loss 0.008, train acc 1.00 (28s)
+inner|real|3|0|2: train loss 0.002, train acc 1.00 (28s)
+inner|real|3|0|3: train loss 0.012, train acc 1.00 (28s)
+inner|real|3|1|0: train loss 0.000, train acc 1.00 (28s)
+inner|real|3|1|1: train loss 0.007, train acc 1.00 (28s)
+inner|real|3|1|2: train loss 0.002, train acc 1.00 (28s)
+inner|real|3|1|3: train loss 0.012, train acc 1.00 (28s)
+inner|real|3|2|0: train loss 0.000, train acc 1.00 (28s)
+inner|real|3|2|1: train loss 0.007, train acc 1.00 (28s)
+inner|real|3|2|2: train loss 0.002, train acc 1.00 (28s)
+inner|real|3|2|3: train loss 0.014, train acc 1.00 (28s)
+inner|real|3|4|0: train loss 0.000, train acc 1.00 (30s)
+inner|real|3|4|1: train loss 0.006, train acc 1.00 (30s)
+inner|real|3|4|2: train loss 0.002, train acc 1.00 (30s)
+inner|real|3|4|3: train loss 0.011, train acc 1.00 (30s)
+final|real|3|0: train loss 0.005, train acc 1.00 (36s)
+final|real|3|1: train loss 0.007, train acc 1.00 (36s)
+final|real|3|2: train loss 0.003, train acc 1.00 (36s)
+[W1223 20:07:49.237629140 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 257949696 bytes (free: 219348992, total: 8186822656).
+inner|perm|3|0|0: train loss 0.000, train acc 1.00 (64s)
+inner|perm|3|0|1: train loss 0.008, train acc 1.00 (64s)
+inner|perm|3|0|2: train loss 0.003, train acc 1.00 (65s)
+inner|perm|3|0|3: train loss 0.013, train acc 1.00 (65s)
+inner|perm|3|1|0: train loss 0.000, train acc 1.00 (64s)
+inner|perm|3|1|1: train loss 0.007, train acc 1.00 (64s)
+inner|perm|3|1|2: train loss 0.002, train acc 1.00 (64s)
+inner|perm|3|1|3: train loss 0.013, train acc 1.00 (64s)
+inner|perm|3|2|0: train loss 0.000, train acc 1.00 (64s)
+inner|perm|3|2|1: train loss 0.007, train acc 1.00 (64s)
+inner|perm|3|2|2: train loss 0.002, train acc 1.00 (64s)
+inner|perm|3|2|3: train loss 0.015, train acc 1.00 (64s)
+inner|perm|3|4|0: train loss 0.000, train acc 1.00 (68s)
+inner|perm|3|4|1: train loss 0.006, train acc 1.00 (68s)
+inner|perm|3|4|2: train loss 0.002, train acc 1.00 (68s)
+inner|perm|3|4|3: train loss 0.011, train acc 1.00 (68s)
+final|perm|3|0: train loss 0.008, train acc 1.00 (82s)
+final|perm|3|1: train loss 0.006, train acc 1.00 (82s)
+final|perm|3|2: train loss 0.006, train acc 1.00 (82s)
+inner|noedge|3|0|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|3|0|1: train loss 0.007, train acc 1.00 (8s)
+inner|noedge|3|0|2: train loss 0.003, train acc 1.00 (8s)
+inner|noedge|3|0|3: train loss 0.014, train acc 1.00 (8s)
+inner|noedge|3|1|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|3|1|1: train loss 0.007, train acc 1.00 (8s)
+inner|noedge|3|1|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|3|1|3: train loss 0.013, train acc 1.00 (8s)
+inner|noedge|3|2|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|3|2|1: train loss 0.006, train acc 1.00 (8s)
+inner|noedge|3|2|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|3|2|3: train loss 0.015, train acc 1.00 (8s)
+inner|noedge|3|4|0: train loss 0.000, train acc 1.00 (9s)
+inner|noedge|3|4|1: train loss 0.006, train acc 1.00 (9s)
+inner|noedge|3|4|2: train loss 0.002, train acc 1.00 (9s)
+inner|noedge|3|4|3: train loss 0.011, train acc 1.00 (9s)
+final|noedge|3|0: train loss 0.008, train acc 1.00 (11s)
+final|noedge|3|1: train loss 0.007, train acc 1.00 (10s)
+final|noedge|3|2: train loss 0.008, train acc 1.00 (10s)
+fold 4: 1,463,567 nodes, 1,631,496 links
+inner|real|4|0|0: train loss 0.000, train acc 1.00 (32s)
+inner|real|4|0|1: train loss 0.004, train acc 1.00 (33s)
+inner|real|4|0|2: train loss 0.001, train acc 1.00 (33s)
+inner|real|4|0|3: train loss 0.010, train acc 1.00 (33s)
+inner|real|4|1|0: train loss 0.000, train acc 1.00 (32s)
+inner|real|4|1|1: train loss 0.007, train acc 1.00 (32s)
+inner|real|4|1|2: train loss 0.001, train acc 1.00 (32s)
+inner|real|4|1|3: train loss 0.010, train acc 1.00 (32s)
+inner|real|4|2|0: train loss 0.000, train acc 1.00 (32s)
+inner|real|4|2|1: train loss 0.005, train acc 1.00 (32s)
+inner|real|4|2|2: train loss 0.002, train acc 1.00 (32s)
+inner|real|4|2|3: train loss 0.010, train acc 1.00 (32s)
+inner|real|4|3|0: train loss 0.000, train acc 1.00 (32s)
+inner|real|4|3|1: train loss 0.007, train acc 1.00 (32s)
+inner|real|4|3|2: train loss 0.001, train acc 1.00 (32s)
+inner|real|4|3|3: train loss 0.010, train acc 1.00 (32s)
+final|real|4|0: train loss 0.008, train acc 1.00 (41s)
+final|real|4|1: train loss 0.004, train acc 1.00 (41s)
+final|real|4|2: train loss 0.008, train acc 1.00 (41s)
+inner|perm|4|0|0: train loss 0.000, train acc 1.00 (69s)
+inner|perm|4|0|1: train loss 0.005, train acc 1.00 (69s)
+inner|perm|4|0|2: train loss 0.001, train acc 1.00 (69s)
+inner|perm|4|0|3: train loss 0.011, train acc 1.00 (69s)
+inner|perm|4|1|0: train loss 0.000, train acc 1.00 (69s)
+inner|perm|4|1|1: train loss 0.006, train acc 1.00 (69s)
+inner|perm|4|1|2: train loss 0.002, train acc 1.00 (69s)
+inner|perm|4|1|3: train loss 0.011, train acc 1.00 (69s)
+inner|perm|4|2|0: train loss 0.000, train acc 1.00 (68s)
+inner|perm|4|2|1: train loss 0.005, train acc 1.00 (68s)
+inner|perm|4|2|2: train loss 0.002, train acc 1.00 (68s)
+inner|perm|4|2|3: train loss 0.011, train acc 1.00 (68s)
+inner|perm|4|3|0: train loss 0.000, train acc 1.00 (68s)
+inner|perm|4|3|1: train loss 0.007, train acc 1.00 (68s)
+inner|perm|4|3|2: train loss 0.002, train acc 1.00 (68s)
+inner|perm|4|3|3: train loss 0.010, train acc 1.00 (68s)
+[W1223 21:01:17.866815903 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 260046848 bytes (free: 97714176, total: 8186822656).
+final|perm|4|0: train loss 0.009, train acc 1.00 (86s)
+final|perm|4|1: train loss 0.005, train acc 1.00 (85s)
+final|perm|4|2: train loss 0.007, train acc 1.00 (86s)
+inner|noedge|4|0|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|4|0|1: train loss 0.004, train acc 1.00 (8s)
+inner|noedge|4|0|2: train loss 0.001, train acc 1.00 (9s)
+inner|noedge|4|0|3: train loss 0.011, train acc 1.00 (9s)
+inner|noedge|4|1|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|4|1|1: train loss 0.006, train acc 1.00 (8s)
+inner|noedge|4|1|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|4|1|3: train loss 0.011, train acc 1.00 (8s)
+inner|noedge|4|2|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|4|2|1: train loss 0.005, train acc 1.00 (8s)
+inner|noedge|4|2|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|4|2|3: train loss 0.011, train acc 1.00 (8s)
+inner|noedge|4|3|0: train loss 0.000, train acc 1.00 (8s)
+inner|noedge|4|3|1: train loss 0.006, train acc 1.00 (8s)
+inner|noedge|4|3|2: train loss 0.002, train acc 1.00 (8s)
+inner|noedge|4|3|3: train loss 0.010, train acc 1.00 (9s)
+final|noedge|4|0: train loss 0.011, train acc 1.00 (11s)
+final|noedge|4|1: train loss 0.014, train acc 1.00 (11s)
+final|noedge|4|2: train loss 0.006, train acc 1.00 (11s)
+{
+  "grid": [
+    {
+      "lr": 0.01,
+      "wd": 0.01,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "wd": 0.01,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "wd": 1.0,
+      "dropout": 0.5
+    }
+  ],
+  "epochs": [
+    3,
+    5,
+    10,
+    20
+  ],
+  "chosen": {
+    "real|fold0": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.1568392848328315,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "real|fold1": {
+      "lr": 0.01,
+      "wd": 0.01,
+      "dropout": 0.5,
+      "epochs": 10,
+      "inner_log_loss": 0.11110816849092456,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "real|fold2": {
+      "lr": 0.003,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.23666434203987372,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "real|fold3": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.2508184905686938,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "real|fold4": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.1766021831674126,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "real|per_seed_correct": [
+      57,
+      55,
+      58
+    ],
+    "perm|fold0": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.18547923618730125,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "perm|fold1": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 10,
+      "inner_log_loss": 0.10898123584007081,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "perm|fold2": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.22274774164476885,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "perm|fold3": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.21982367816197995,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "perm|fold4": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.20672559183443615,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "perm|per_seed_correct": [
+      59,
+      60,
+      60
+    ],
+    "noedge|fold0": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 10,
+      "inner_log_loss": 0.19502217915429734,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "noedge|fold1": {
+      "lr": 0.01,
+      "wd": 0.01,
+      "dropout": 0.5,
+      "epochs": 10,
+      "inner_log_loss": 0.09483386907154388,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "noedge|fold2": {
+      "lr": 0.003,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.24581434356448084,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "noedge|fold3": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.2608781026703879,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "noedge|fold4": {
+      "lr": 0.01,
+      "wd": 1.0,
+      "dropout": 0.5,
+      "epochs": 20,
+      "inner_log_loss": 0.16722361601725644,
+      "final_train_accuracy": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "noedge|per_seed_correct": [
+      56,
+      57,
+      60
+    ]
+  },
+  "regression_C": [
+    100000.0,
+    100000.0,
+    100000.0,
+    10000.0,
+    100000.0
+  ],
+  "contrasts": {
+    "real vs perm": {
+      "correct_a": 58,
+      "correct_b": 59,
+      "log_loss_a": 0.30141716149407755,
+      "log_loss_b": 0.19816894411320107,
+      "mcnemar": {
+        "a_only": 1,
+        "b_only": 2,
+        "p_exact": 1.0
+      },
+      "accuracy": {
+        "diff": -0.015625,
+        "ci_low": -0.06875338622291022,
+        "ci_high": 0.029411764705882353
+      },
+      "log_loss": {
+        "diff": 0.10324821738087646,
+        "ci_low": -0.010780618302197332,
+        "ci_high": 0.30347742553789636
+      }
+    },
+    "real vs noedge": {
+      "correct_a": 58,
+      "correct_b": 61,
+      "log_loss_a": 0.30141716149407755,
+      "log_loss_b": 0.2865772584766206,
+      "mcnemar": {
+        "a_only": 1,
+        "b_only": 4,
+        "p_exact": 0.375
+      },
+      "accuracy": {
+        "diff": -0.046875,
+        "ci_low": -0.11250248015873016,
+        "ci_high": 0.014583333333333334
+      },
+      "log_loss": {
+        "diff": 0.014839903017456892,
+        "ci_low": -0.03589867706941207,
+        "ci_high": 0.06400818638936069
+      }
+    },
+    "real vs regression": {
+      "correct_a": 58,
+      "correct_b": 60,
+      "log_loss_a": 0.30141716149407755,
+      "log_loss_b": 0.13876329448612607,
+      "mcnemar": {
+        "a_only": 1,
+        "b_only": 3,
+        "p_exact": 0.625
+      },
+      "accuracy": {
+        "diff": -0.03125,
+        "ci_low": -0.09546634278711483,
+        "ci_high": 0.024999999999999998
+      },
+      "log_loss": {
+        "diff": 0.16265386700795145,
+        "ci_low": 0.03475141340732699,
+        "ci_high": 0.4074435502918989
+      }
+    },
+    "noedge vs regression": {
+      "correct_a": 61,
+      "correct_b": 60,
+      "log_loss_a": 0.2865772584766206,
+      "log_loss_b": 0.13876329448612607,
+      "mcnemar": {
+        "a_only": 1,
+        "b_only": 0,
+        "p_exact": 1.0
+      },
+      "accuracy": {
+        "diff": 0.015625,
+        "ci_low": 0.0,
+        "ci_high": 0.041666666666666664
+      },
+      "log_loss": {
+        "diff": 0.14781396399049454,
+        "ci_low": 0.030101192006030866,
+        "ci_high": 0.3938502575473021
+      }
+    }
+  },
+  "script_sha256": "eda6c6ace2a43c7c2c877932129ba9c9e7ecbba611d071583e1e4b83e50f5e56"
+}

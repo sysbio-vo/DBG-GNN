@@ -1,0 +1,21 @@
+fold 0 real: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 49, 'inner_log_loss': 0.1568392848328315, 'same_as_planned': True}
+[W1223 21:09:25.874726184 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to allocate 182452224 bytes (free: 124977152, total: 8186822656).
+fold 0 perm: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 10, 'inner_correct': 49, 'inner_log_loss': 0.20807082250016853, 'same_as_planned': False}
+fold 0 noedge: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 10, 'inner_correct': 49, 'inner_log_loss': 0.19502217915429734, 'same_as_planned': True}
+fold 1 real: {'lr': 0.01, 'wd': 0.01, 'dropout': 0.5, 'epochs': 10, 'inner_correct': 49, 'inner_log_loss': 0.11110816849092456, 'same_as_planned': True}
+fold 1 perm: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 10, 'inner_correct': 49, 'inner_log_loss': 0.10898123584007081, 'same_as_planned': True}
+fold 1 noedge: {'lr': 0.01, 'wd': 0.01, 'dropout': 0.5, 'epochs': 10, 'inner_correct': 50, 'inner_log_loss': 0.09483386907154388, 'same_as_planned': True}
+fold 2 real: {'lr': 0.003, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 48, 'inner_log_loss': 0.23666434203987372, 'same_as_planned': True}
+fold 2 perm: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 49, 'inner_log_loss': 0.22274774164476885, 'same_as_planned': True}
+fold 2 noedge: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 10, 'inner_correct': 49, 'inner_log_loss': 0.26559581845686886, 'same_as_planned': False}
+fold 3 real: {'lr': 0.003, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 48, 'inner_log_loss': 0.25101278082365963, 'same_as_planned': False}
+fold 3 perm: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 48, 'inner_log_loss': 0.21982367816197995, 'same_as_planned': True}
+fold 3 noedge: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 48, 'inner_log_loss': 0.2608781026703879, 'same_as_planned': True}
+fold 4 real: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 51, 'inner_log_loss': 0.1766021831674126, 'same_as_planned': True}
+fold 4 perm: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 51, 'inner_log_loss': 0.20672559183443615, 'same_as_planned': True}
+fold 4 noedge: {'lr': 0.01, 'wd': 1.0, 'dropout': 0.5, 'epochs': 20, 'inner_correct': 51, 'inner_log_loss': 0.16722361601725644, 'same_as_planned': True}
+{"real": [58, 55, 57], "perm": [59, 60, 60], "noedge": [56, 57, 60]}
+real vs perm 58 60 {'a_only': 0, 'b_only': 2, 'p_exact': 0.5} {'diff': -0.03125, 'ci_low': -0.07319137687969925, 'ci_high': 0.0} {'diff': 0.11493417422260163, 'ci_low': -0.003985609791799613, 'ci_high': 0.31204569051546377}
+real vs noedge 58 61 {'a_only': 0, 'b_only': 3, 'p_exact': 0.25} {'diff': -0.046875, 'ci_low': -0.09950709724679345, 'ci_high': 0.0} {'diff': 0.032201362362663376, 'ci_low': -0.018141288629857047, 'ci_high': 0.08391970057806851}
+real vs regression 58 60 {'a_only': 0, 'b_only': 2, 'p_exact': 0.5} {'diff': -0.03125, 'ci_low': -0.07916666666666666, 'ci_high': 0.0} {'diff': 0.18083658994326773, 'ci_low': 0.05229515465350715, 'ci_high': 0.42804740053702484}
+noedge vs regression 61 60 {'a_only': 1, 'b_only': 0, 'p_exact': 1.0} {'diff': 0.015625, 'ci_low': 0.0, 'ci_high': 0.041666666666666664} {'diff': 0.14863522758060438, 'ci_low': 0.030736456362226574, 'ci_high': 0.3948150888131429}

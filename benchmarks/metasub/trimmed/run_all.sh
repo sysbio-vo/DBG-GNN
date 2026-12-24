@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Reproduce the adapter-trimmed four-city MetaSUB benchmark and every analysis in the manuscript,
-# then regenerate Fig. 3, Fig. S2 and Tables 1-2 from the new outputs.
+# then regenerate Figs. 2-3, Fig. S2 and Tables 1-2 from the new outputs.
 #
 # Usage (from anywhere):  benchmarks/metasub/trimmed/run_all.sh REFERENCE [OUT]
 #   REFERENCE  GRCh38 no-alt Bowtie 2 index basename, e.g. DATA/reference/GRCh38_noalt_as
@@ -71,7 +71,35 @@ step dbg_gcn_fixed "$T/experiments/dbg_gcn_fixed.py" --data "$D" --step3 "$OUT/l
                    --out "$OUT/dbg_gcn_fixed" --device "$DEVICE"
 step logloss_contrast "$T/experiments/logloss_contrast.py" "$OUT"
 
-# 8. Manuscript Fig. 3 and Tables 1-2 from the new outputs
+# 8. Revision: tuned GCNs with edge controls, random groupings, GCN on the shared k = 31 graph, paired comparisons
+V=$OUT/revision; P=$V/pooled_standardisation
+mkdir -p "$P/results"
+for k in 5 4; do
+    for stage in inner final summary; do
+        step "revision/gcn_tuned_k${k}_$stage" "$T/experiments/gcn_tuned.py" --data "$D" --step3 "$OUT/large_k_baselines" \
+             --out "$V/gcn_tuned" --k $k --stage $stage --device "$DEVICE"
+    done
+    step "revision/gcn_tuned_accuracy_k$k" "$T/experiments/gcn_tuned_accuracy.py" --data "$D" --step3 "$OUT/large_k_baselines" \
+         --inner "$V/gcn_tuned" --out "$V/gcn_tuned_accuracy" --k $k --device "$DEVICE"
+    step "revision/gcn_tuned_long_k$k" "$T/experiments/gcn_tuned_long.py" --data "$D" --step3 "$OUT/large_k_baselines" \
+         --inner "$V/gcn_tuned" --accuracy "$V/gcn_tuned_accuracy" --out "$V/gcn_tuned_long" --k $k --device "$DEVICE"
+    step "revision/gcn_pooled_std_k$k" "$T/experiments/gcn_pooled_std.py" --data "$D" --step3 "$OUT/large_k_baselines" \
+         --out "$V/gcn_pooled_std" --k $k --device "$DEVICE"
+done
+step revision/random_groupings "$T/experiments/random_groupings.py" --data "$D" --pooled "$OUT/pooled_dbg" --out "$V/random_groupings"
+step revision/k31_gcn "$T/experiments/k31_gcn.py" --data "$D" --pooled "$OUT/pooled_dbg" --out "$V/k31_gcn" --device "$DEVICE"
+step revision/k31_gcn_accuracy "$T/experiments/k31_gcn_accuracy.py" --data "$D" --pooled "$OUT/pooled_dbg" \
+     --planned "$V/k31_gcn" --out "$V/k31_gcn_accuracy" --device "$DEVICE"
+# fixed_gcn.py unmodified on these graphs (needs CUDA; not resumable, so skipped once its summary exists)
+cp -r "$D/graphs" "$D/cohort.csv" "$P/"; cp "$OUT/results/predictions.csv" "$P/results/"
+for k in 5 4; do
+    [ -f "$P/results_fixed/summary_k$k.json" ] || \
+        step "revision/pooled_standardisation_k$k" "$M/pooled_standardisation/fixed_gcn.py" "$P" "$ROOT/src" $k
+done
+step revision/comparisons "$T/experiments/review_comparisons.py" "$OUT" "$V"
+
+# 9. Manuscript Figs. 2-3 and Tables 1-2 from the new outputs
+step fig2          "$T/plotting/make_fig2.py" "$OUT/manuscript" "$OUT"
 step fig3          "$T/plotting/make_fig3.py" "$OUT/manuscript" "$OUT"
 step tables        "$M/manuscript/make_tables.py" "$OUT/manuscript" "$OUT"
 echo "Done: $OUT"

@@ -12,7 +12,7 @@ and a set of experiments tests whether graph structure adds information beyond k
 |---|---|
 | `acquisition/` | Download with MD5 check, fastp trimming, strict GRCh38 host screen, 100,000 retained pairs per swab |
 | `experiments/` | Count baselines, graph models and controls (one script per analysis; see below) |
-| `plotting/` | `make_fig3.py` (manuscript Fig. 3) and `plot_comparison.py` (Fig. S2, before vs after trimming) |
+| `plotting/` | `make_fig2.py` (Fig. 2 of the revised manuscript), `make_fig3.py` (four-panel version it is drawn from) and `plot_comparison.py` (Fig. S2, before vs after trimming) |
 | `run_all.sh` | Runs every step in order, from raw reads to figures and tables |
 | `output/` | Committed outputs of the reported run: metrics, held-out predictions, summaries, logs |
 | `RESULTS.md` | Analysis log with the numbers behind each result |
@@ -38,7 +38,19 @@ Manuscript figures and tables are indexed in [`../manuscript/README.md`](../manu
 | `dbg_gcn_fixed.py` | `dbg_gcn_fixed/` | Primary de Bruijn GCN with standardised inputs; permuted and no-edge controls, 10 seeds |
 | `logloss_contrast.py` | `logloss_contrast.log` | Paired bootstrap of log-loss differences (unitigs vs 31-mers vs random groups) |
 | `surface_confounding.py` | `surface_confounding/` | How far swabbed surface and flowcell are confounded with city, and city prediction within one surface type |
+| `gcn_tuned.py` | `revision/gcn_tuned/` | GCN with standardised inputs, tuned by inner-fold log-loss; real, permuted and absent edges tuned separately |
+| `gcn_tuned_accuracy.py`, `gcn_tuned_long.py` | `revision/gcn_tuned_accuracy/`, `revision/gcn_tuned_long/` | Same grid, settings chosen by inner-fold accuracy (post hoc); then with up to 2,000 epochs |
+| `../pooled_standardisation/fixed_gcn.py` | `revision/pooled_standardisation/` | GCN with a standardised pooled graph vector, run unmodified on these graphs |
+| `gcn_pooled_std.py` | `revision/gcn_pooled_std/` | The same network with permuted-edge and no-edge controls (the tuned GCN reported in the manuscript) |
+| `random_groupings.py` | `revision/random_groupings/` | Unitigs vs 20 new random groupings of the same 31-mers |
+| `k31_gcn.py`, `k31_gcn_accuracy.py` | `revision/k31_gcn/`, `revision/k31_gcn_accuracy/` | GCN trained on the connected part of the shared k = 31 graph, with permuted and absent links |
+| `review_comparisons.py`, `review_stats.py` | `revision/comparisons.csv` | Every paired comparison quoted in the manuscript: exact McNemar p, station bootstrap, log-loss |
 | `probe_large_k.py` | `large_k_probe_part*.json` | Exploratory feasibility probe for large k; not used in the manuscript |
+
+`output/revision/PLAN.md` records the plan of the revision experiments, fixed before their results, and
+every later change with its time and reason. Not committed because of their size: the inner-fold
+traces (`fits_inner_*.jsonl`, 36 MB) and kernel caches; `run_all.sh` recomputes them. The chosen
+settings and their inner-fold scores are in each `summary*.json`.
 
 `output/within_flowcell_step3only/` is an earlier within-flowcell run without the shared-graph
 models; `output/within_flowcell/` supersedes it. All uncertainty intervals are paired
@@ -76,6 +88,7 @@ python benchmarks/metasub/trimmed/plotting/plot_comparison.py benchmarks/metasub
 
 Each experiment's `summary.json` stores the SHA-256 of the script that produced it; the committed
 scripts match those hashes except `pooled_dbg.py`, whose paths to ggcat and lz4 were changed from a
-local installation to `PATH`/environment variables after the run. `results/protocol.json` records the
+local installation to `PATH`/environment variables after the run. For `gcn_tuned.py`, `k31_gcn.py` and
+`random_groupings.py` only the first docstring line was reworded after the run, so their hashes differ too. `results/protocol.json` records the
 hash of the cohort file and of every graph. The script versions in this folder were moved here from
 the authors' working repository; the run logs in `output/` therefore show the original paths.
